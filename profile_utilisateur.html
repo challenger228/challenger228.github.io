@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil utilisateur - Academia</title>
+    <meta name="description" content="Consultez et gérez votre profil utilisateur sur Academia : informations personnelles, suivi de parcours, abonnements et préférences de compte.">
+    <meta name="keywords" content="profil utilisateur, academia, compte étudiant, abonnement étudiant, paramètres compte">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/profile_utilisateur">
+    <meta property="og:title" content="Profil utilisateur - Academia">
+    <meta property="og:description" content="Gérez votre profil utilisateur sur Academia : informations, suivi de formation, abonnement et préférences.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Profil utilisateur Academia">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Academia">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/profile_utilisateur.css?v=pubSettings1">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <div class="nav-right-actions">
+                <div class="settings-dropdown">
+                    <button type="button" class="settings-btn" id="settings-menu-toggle" aria-label="Paramètres" aria-haspopup="true" aria-expanded="false" aria-controls="settings-menu">
+                        <img src="assets/images/profil utilisateur/parametre.webp" alt="Paramètres" class="settings-icon" loading="lazy" decoding="async">
+                    </button>
+                    <div class="settings-menu" id="settings-menu" role="menu" hidden>
+                        <div class="settings-menu-mobile-top">
+                            <button type="button" class="settings-menu-mobile-user" aria-label="Utilisateur Z">Z</button>
+                            <button type="button" class="settings-menu-mobile-close" id="settings-menu-mobile-close" aria-label="Fermer le menu">Fermer</button>
+                        </div>
+                        <a href="profile_utilisateur.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.4" d="M6.62 15.73C6.29 14.7 6.68 13.43 7.75 13.08C8.32 12.9 9.02 13.05 9.41 13.6C9.78 13.03 10.51 12.9 11.07 13.08C12.15 13.43 12.53 14.7 12.21 15.73C11.7 17.36 9.91 18.21 9.41 18.21C8.92 18.2 7.15 17.37 6.62 15.73Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes favoris</span></span></a>
+                        <a href="concours.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M18 8.5C18 6.57 16.43 5 14.5 5H9.5C7.57 5 6 6.57 6 8.5V10.08C4.83 10.56 4 11.71 4 13.05V14.05C4 15.85 5.31 17.4 7.09 17.7C7.55 19.03 8.81 20 10.3 20H13.7C15.19 20 16.45 19.03 16.91 17.7C18.69 17.4 20 15.85 20 14.05V13.05C20 11.71 19.17 10.56 18 10.08V8.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 13H15M12 10.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><span>Mes alertes</span></span></a>
+                        <a href="formations.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 4.67V16.74C22 17.7 21.22 18.6 20.26 18.72L19.93 18.76C17.75 19.05 14.39 20.16 12.47 21.22C12.21 21.37 11.78 21.37 11.51 21.22L11.47 21.2C9.55 20.15 6.2 19.05 4.03 18.76L3.74 18.72C2.78 18.6 2 17.7 2 16.74V4.66C2 3.47 2.97 2.57 4.16 2.67C6.26 2.84 9.44 3.9 11.22 5.01L11.47 5.16C11.76 5.34 12.24 5.34 12.53 5.16L12.7 5.05C13.33 4.66 14.13 4.27 15 3.92C16.31 3.4 17.77 2.98 19 2.78" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.4" d="M12 5.49V20.49" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes formations</span></span></a>
+                        <a href="concours.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.17L4.03 6.46C2.1 7.72 2.1 10.54 4.03 11.8L10.05 15.73C11.13 16.44 12.91 16.44 13.99 15.73L19.98 11.8C21.9 10.54 21.9 7.73 19.98 6.47L13.99 2.54C12.91 1.83 11.13 1.83 10.05 2.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.63 13.08L5.62 17.77C5.62 19.04 6.6 20.4 7.8 20.8L10.99 21.86C11.54 22.04 12.45 22.04 13.01 21.86L16.2 20.8C17.4 20.4 18.38 19.04 18.38 17.77V13.13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes concours</span></span></a>
+                        <a href="carriere.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 13H13M7 13H9.45M7 17H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 9C2 4 4 2 9 2H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V12.98" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 10C15 10 14 9 14 6V2L22 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes candidatures</span></span></a>
+                        <div class="settings-menu-separator" role="separator" aria-hidden="true"></div>
+                        <a href="legale_aide.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M11.2 14.56L10.06 14.82C9.24 15.01 8.6 15.65 8.41 16.47L8.14 17.61C8.11 17.73 7.94 17.73 7.91 17.61L7.65 16.47C7.46 15.65 6.82 15.01 6 14.82L4.86 14.55C4.74 14.52 4.74 14.35 4.86 14.32L6 14.06C6.82 13.87 7.46 13.23 7.65 12.41L7.92 11.27C7.95 11.15 8.12 11.15 8.15 11.27L8.41 12.41C8.6 13.23 9.24 13.87 10.06 14.06L11.2 14.33C11.32 14.36 11.32 14.53 11.2 14.56Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12.11 17.71H14.49C14.74 17.72 14.99 17.82 15.17 18L18.7 21.45C19.26 22 20.09 22.15 20.81 21.85C21.53 21.55 22 20.84 22 20.06V5.49C22 4.59 21.46 3.78 20.63 3.43C19.8 3.08 18.84 3.27 18.2 3.9L11.37 10.64" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Paramètres du compte</span></span></a>
+                        <a href="contact.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8.13V12.96" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.24 6.2C4.24 5.14 5.11 4.27 6.17 4.27H7.9C8.3 4.27 8.86 4.06 9.16 3.81L10.74 2.46C11.44 1.87 12.57 1.87 13.25 2.46L14.83 3.81C15.13 4.06 15.7 4.27 16.1 4.27H17.8C18.86 4.27 19.73 5.14 19.73 6.2V7.9C19.73 8.3 19.94 8.86 20.19 9.16L21.54 10.74C22.13 11.44 22.13 12.57 21.54 13.25L20.19 14.83C19.94 15.13 19.73 15.69 19.73 16.09V17.79C19.73 18.85 18.86 19.72 17.8 19.72H16.1C15.7 19.72 15.14 19.93 14.84 20.18L13.26 21.53C12.56 22.12 11.43 22.12 10.75 21.53L9.17 20.18C8.87 19.93 8.3 19.72 7.91 19.72H6.17C5.11 19.72 4.24 18.85 4.24 17.79V16.08C4.24 15.69 4.04 15.12 3.79 14.83L2.44 13.24C1.86 12.55 1.86 11.43 2.44 10.74L3 10.08" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Centre d'aide</span></span></a>
+                        <div class="settings-menu-separator" role="separator" aria-hidden="true"></div>
+                        <a href="creation_compte.html" class="settings-menu-item settings-menu-item-danger" role="menuitem">Se déconnecter</a>
+                    </div>
+                </div>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Publier </span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <!-- ========== DÉBUT SECTION CONFIGURATION ========== -->
+    <main class="configuration-section" aria-label="Section configuration profil" id="configuration-section-main">
+        <div class="configuration-section-container" id="configuration-section-container">
+            <div id="configuration-onboarding">
+            <h1 class="configuration-title">Complétez votre profil</h1>
+            <p class="configuration-subtitle">Choisissez votre objectif pour personnaliser votre expérience et finaliser votre profil Academia.</p>
+            <div class="configuration-choice-buttons" role="group" aria-label="Choix d'objectif">
+                <a href="Dashboard_recherche.html" class="configuration-choice-btn configuration-choice-external">
+                    <span class="configuration-choice-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <g clip-path="url(#clip0_3111_32745)">
+                                <path d="M12 12C14.7614 12 17 9.76142 17 7C17 4.23858 14.7614 2 12 2C9.23858 2 7 4.23858 7 7C7 9.76142 9.23858 12 12 12Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M3.41016 22C3.41016 18.13 7.26018 15 12.0002 15" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M18.2 21.4C19.9673 21.4 21.4 19.9673 21.4 18.2C21.4 16.4327 19.9673 15 18.2 15C16.4327 15 15 16.4327 15 18.2C15 19.9673 16.4327 21.4 18.2 21.4Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M22 22L21 21" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_3111_32745">
+                                    <rect width="24" height="24" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </span>
+                    <span class="configuration-choice-text">
+                        <span class="configuration-choice-title">Rechercher &amp; postuler</span>
+                        <span class="configuration-choice-desc">Trouver des formations, concours des offres d'emplois </span>
+                    </span>
+                </a>
+                <a href="Dashboard_publication.html" class="configuration-choice-btn configuration-choice-external">
+                    <span class="configuration-choice-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#fff">
+                            <g clip-path="url(#clip0_3261_13485)">
+                                <path d="M18.43 11.4699C18.01 11.4699 17.65 11.1799 17.56 10.7699L17.24 9.38994C17.08 8.67994 16.52 8.11994 15.81 7.94994L14.42 7.62994C14.02 7.53994 13.73 7.18994 13.73 6.75994C13.73 6.32994 14.02 5.97994 14.43 5.88994L15.81 5.56994C16.52 5.40994 17.08 4.84994 17.25 4.13994L17.57 2.74994C17.66 2.34994 18.02 2.05994 18.44 2.05994C18.86 2.05994 19.22 2.34994 19.31 2.75994L19.63 4.13994C19.79 4.84994 20.36 5.40994 21.06 5.57994L22.45 5.89994C22.85 5.98994 23.14 6.33994 23.14 6.76994C23.14 7.19994 22.85 7.54994 22.45 7.63994L21.07 7.95994C20.36 8.11994 19.8 8.67994 19.63 9.38994L19.31 10.7799C19.22 11.1799 18.85 11.4699 18.43 11.4699ZM16.9 6.76994C17.56 7.09994 18.11 7.64994 18.44 8.30994C18.77 7.64994 19.31 7.09994 19.98 6.76994C19.32 6.43994 18.77 5.89994 18.44 5.22994C18.11 5.88994 17.56 6.42994 16.9 6.76994Z" fill="white"/>
+                                <path d="M18.01 22.75H6.01001C3.39001 22.75 1.26001 20.62 1.26001 18V10.85C1.26001 9.38 1.93001 8.00999 3.09001 7.1L9.09001 2.43C10.81 1.1 13.2 1.1 14.92 2.43C15.25 2.68 15.31 3.16 15.05 3.48C14.8 3.80999 14.33 3.86999 14 3.60999C12.82 2.69999 11.18 2.69999 10.01 3.60999L4.01001 8.27999C3.22001 8.89999 2.76001 9.84 2.76001 10.85V18C2.76001 19.79 4.22001 21.25 6.01001 21.25H18.01C19.8 21.25 21.26 19.79 21.26 18V10.85C21.26 10.44 21.6 10.1 22.01 10.1C22.42 10.1 22.76 10.44 22.76 10.85V18C22.76 20.62 20.63 22.75 18.01 22.75Z" fill="white"/>
+                                <path d="M12 18.75C11.59 18.75 11.25 18.41 11.25 18V15C11.25 14.59 11.59 14.25 12 14.25C12.41 14.25 12.75 14.59 12.75 15V18C12.75 18.41 12.41 18.75 12 18.75Z" fill="white"/>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_3261_13485">
+                                    <rect width="24" height="24" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </span>
+                    <span class="configuration-choice-text">
+                        <span class="configuration-choice-title">Publier du contenu</span>
+                        <span class="configuration-choice-desc">Publier des formations, concours et des offres d'emplois </span>
+                    </span>
+                </a>
+            </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="#">Expert</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Soutien</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Retours et <br> remboursements</a></li>
+                        <li><a href="#">Réduction Étudiants</a></li>
+                        <li><a href="#">Academia TEAM</a></li>
+                        <li><a href="#">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions <br> générales</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+
+    <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Remonter en haut" hidden>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5l-7 7m7-7l7 7M12 5v14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="assets/js/profile_utilisateur.js?v=hub2"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

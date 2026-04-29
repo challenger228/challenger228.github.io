@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni — Academia</title>
+    <meta name="description" content="Découvrez les alumni Academia : parcours, profils et entreprises qui recrutent nos talents.">
+    <meta name="keywords" content="alumni, Academia, talents, témoignages, entreprises, recrutement, formation">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/alumni">
+    <meta property="og:title" content="Alumni — Academia">
+    <meta property="og:description" content="Découvrez les alumni Academia : parcours, profils et entreprises qui recrutent nos talents.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academia — Alumni">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Formation">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/alumni.css">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li>
+                    <a href="formations.html" class="nav-link-with-badge">
+                        Formations
+                        <span class="nav-notif-badge" aria-label="Plus de 700 formations">+700</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="concours.html" class="nav-link-with-badge nav-link-with-badge-infos">
+                        Concours
+                        <span class="nav-notif-badge" aria-label="3 notifications">3</span>
+                    </a>
+                </li>
+                <li><a href="abonnement.html">Abonnement</a></li>
+                <li>
+                    <a href="carriere.html" class="nav-link-with-badge nav-link-with-badge-career">
+                        Carrière
+                        <span class="nav-notif-badge nav-notif-badge-career" aria-label="Plus de 10 offres">+10 offres</span>
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right-actions">
+                <a href="#" class="language-btn" aria-label="Changer la langue">
+                    <img src="assets/images/index/translate.svg" alt="Langue" class="language-icon" loading="lazy" decoding="async">
+                </a>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Créer un compte</span>
+                    <span class="arrow-circle-btn">
+                        <img src="assets/images/svg/fleche boutton.svg" alt="Flèche" class="arrow-icon">
+                    </span>
+                </a>
+            </div>
+            <div class="mobile-icons">
+                <a href="#" class="linkedin-icon">
+                    <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="linkedin-img">
+                </a>
+                <button class="menu-toggle" aria-label="Menu">
+                    <img src="assets/images/svg/menu burger.svg" alt="Menu" class="menu-icon">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <!-- ========== DÉBUT HERO ALUMNI ========== -->
+    <main class="alumni-hero" id="alumni-hero">
+        <div class="alumni-hero-inner">
+            <div class="alumni-hero-meta" aria-label="Informations du jour">
+                <span class="alumni-hero-meta-label">Alumni du jour </span>
+                <span class="alumni-hero-meta-pill" id="alumni-hero-date">6 avril 2026</span>
+                <span class="alumni-hero-meta-note">Note : <strong>7,69</strong> sur 10</span>
+            </div>
+            <span class="alumni-hero-champion" id="alumni-hero-champion" data-lottie="assets/images/alumni/champion.json" aria-hidden="true"></span>
+            <h1 class="alumni-hero-title">
+                <span class="alumni-hero-title-line">LES CHAMPIONS</span>
+                <span class="alumni-hero-title-line">D'ACADEMIA</span>
+            </h1>
+        </div>
+    </main>
+    <!-- ========== FIN HERO ALUMNI ========== -->
+
+    <!-- ========== DÉBUT CARTES ALUMNI ========== -->
+    <section class="alumni-cards-section" aria-label="Cartes alumni">
+        <div class="alumni-cards-inner">
+            <div class="alumni-cards-head">
+                <p class="alumni-cards-kicker">Les alumni du mois</p>
+                <button type="button" class="alumni-become-btn" id="alumni-become-btn" aria-haspopup="dialog" aria-controls="alumni-become-modal-overlay">
+                    <span class="alumni-become-btn-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <g clip-path="url(#clip0_3111_32754)">
+                                <path d="M9.16006 10.87C9.06006 10.86 8.94006 10.86 8.83006 10.87C6.45006 10.79 4.56006 8.84 4.56006 6.44C4.56006 3.99 6.54006 2 9.00006 2C11.4501 2 13.4401 3.99 13.4401 6.44C13.4301 8.84 11.5401 10.79 9.16006 10.87Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M16.4098 4C18.3498 4 19.9098 5.57 19.9098 7.5C19.9098 9.39 18.4098 10.93 16.5398 11C16.4598 10.99 16.3698 10.99 16.2798 11" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M4.16021 14.56C1.74021 16.18 1.74021 18.82 4.16021 20.43C6.91021 22.27 11.4202 22.27 14.1702 20.43C16.5902 18.81 16.5902 16.17 14.1702 14.56C11.4302 12.73 6.92021 12.73 4.16021 14.56Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M18.3398 20C19.0598 19.85 19.7398 19.56 20.2998 19.13C21.8598 17.96 21.8598 16.03 20.2998 14.86C19.7498 14.44 19.0798 14.16 18.3698 14" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_3111_32754">
+                                    <rect width="24" height="24" fill="white"/>
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </span>
+                    Devenir alumni
+                </button>
+            </div>
+            <div class="alumni-cards-grid" id="alumni-cards-grid" aria-label="Liste des alumni">
+                <!-- Carte 1 (exemple) -->
+                <article class="alumni-card" aria-label="Profil alumni">
+                    <div class="alumni-card-top">
+                        <div class="alumni-card-brand">
+                            <span class="alumni-card-profile" data-lottie="assets/images/alumni/femme.json" aria-hidden="true"></span>
+                            <span class="alumni-card-brand-name">Awa Diop</span>
+                        </div>
+                        <span class="alumni-card-pill alumni-card-pill-school" aria-label="Centre de formation Gomycode">Gomycode</span>
+                    </div>
+
+                    <h3 class="alumni-card-title">Étudiante &ndash; Développement Web Full Stack</h3>
+                    <p class="alumni-card-desc">
+                        Formée chez <strong>Gomycode</strong> sur un parcours intensif de 8 mois (Front‑end &amp; Back‑end), Awa a consolidé ses bases à travers des projets réels et a été recrutée en stage de fin de formation puis en CDI chez une startup tech.
+                    </p>
+
+                    <div class="alumni-card-meta" role="list">
+                        <div class="alumni-card-row" role="listitem">
+                            <span class="alumni-card-key">Emplacement</span>
+                            <span class="alumni-card-val">Dakar</span>
+                        </div>
+                        <div class="alumni-card-meta-divider" aria-hidden="true"></div>
+                        <div class="alumni-card-row" role="listitem">
+                            <span class="alumni-card-key">Entreprise</span>
+                            <span class="alumni-card-val">Openstride</span>
+                        </div>
+                    </div>
+
+                    <div class="alumni-card-bottom">
+                        <span class="alumni-card-time">Discuter avec Madame AWA</span>
+                        <a class="alumni-card-social-btn alumni-card-mail-btn" href="mailto:zodjivielisee@gmail.com?subject=Contact%20Alumni%20Academia%20%E2%80%94%20Awa%20Diop&body=Bonjour%20Madame%20Awa%2C%0A%0AJe%20vous%20contacte%20depuis%20la%20page%20Alumni%20d%E2%80%99Academia.%20J%E2%80%99aimerais%20%C3%A9changer%20avec%20vous%20%C3%A0%20propos%20de%20votre%20parcours%20chez%20Gomycode%20et%20de%20votre%20exp%C3%A9rience%20professionnelle.%0A%0ABien%20%C3%A0%20vous%2C%0A" aria-label="Envoyer un e-mail à Madame Awa">
+                            <span class="alumni-card-mail-icon" data-lottie="assets/images/alumni/hand-placing-a-message-in-an-email-envelope-illust-2025-10-20-03-06-09-utc.json" aria-hidden="true"></span>
+                        </a>
+                    </div>
+
+                    <a class="alumni-card-linkedin" href="https://www.linkedin.com/in/elisée-z-kodjovi-0a968227b" target="_blank" rel="noopener noreferrer" aria-label="Voir le profil LinkedIn">
+                        <img src="assets/images/alumni/LinkedIn-Logo.wine.svg" alt="LinkedIn" class="alumni-card-linkedin-img" loading="lazy" decoding="async">
+                    </a>
+                </article>
+
+                <!-- Carte 2 -->
+                <article class="alumni-card" aria-label="Profil alumni">
+                    <div class="alumni-card-top">
+                        <div class="alumni-card-brand">
+                            <span class="alumni-card-profile" data-lottie="assets/images/alumni/homme.json" aria-hidden="true"></span>
+                            <span class="alumni-card-brand-name">Koffi Mensah</span>
+                        </div>
+                        <span class="alumni-card-pill alumni-card-pill-school" aria-label="Centre de formation Simplon">Simplon</span>
+                    </div>
+
+                    <h3 class="alumni-card-title">Alumni — Data Science &amp; IA</h3>
+                    <p class="alumni-card-desc">
+                        Après 8 mois de formation chez <strong>Simplon</strong>, Koffi a déployé ses premiers modèles de prédiction sur des cas réels et a rejoint une équipe produit en tant que Data Analyst junior.
+                    </p>
+
+                    <div class="alumni-card-meta" role="list">
+                        <div class="alumni-card-row" role="listitem">
+                            <span class="alumni-card-key">Emplacement</span>
+                            <span class="alumni-card-val">Lomé</span>
+                        </div>
+                        <div class="alumni-card-meta-divider" aria-hidden="true"></div>
+                        <div class="alumni-card-row" role="listitem">
+                            <span class="alumni-card-key">Entreprise</span>
+                            <span class="alumni-card-val">Wave</span>
+                        </div>
+                    </div>
+
+                    <div class="alumni-card-bottom">
+                        <span class="alumni-card-time">Discuter avec Monsieur KOFFI</span>
+                        <a class="alumni-card-social-btn alumni-card-mail-btn" href="mailto:zodjivielisee@gmail.com?subject=Contact%20Alumni%20Academia%20%E2%80%94%20Koffi%20Mensah&body=Bonjour%20Monsieur%20Koffi%2C%0A%0AJe%20vous%20contacte%20depuis%20la%20page%20Alumni%20d%E2%80%99Academia.%20J%E2%80%99aimerais%20%C3%A9changer%20avec%20vous%20%C3%A0%20propos%20de%20votre%20parcours%20(Data%20Science%20%26%20IA)%20et%20de%20votre%20exp%C3%A9rience%20chez%20Wave.%0A%0ABien%20%C3%A0%20vous%2C%0A" aria-label="Envoyer un e-mail à Monsieur Koffi">
+                            <span class="alumni-card-mail-icon" data-lottie="assets/images/alumni/hand-placing-a-message-in-an-email-envelope-illust-2025-10-20-03-06-09-utc.json" aria-hidden="true"></span>
+                        </a>
+                    </div>
+
+                    <a class="alumni-card-linkedin" href="https://www.linkedin.com/in/elisée-z-kodjovi-0a968227b" target="_blank" rel="noopener noreferrer" aria-label="Voir le profil LinkedIn">
+                        <img src="assets/images/alumni/LinkedIn-Logo.wine.svg" alt="LinkedIn" class="alumni-card-linkedin-img" loading="lazy" decoding="async">
+                    </a>
+                </article>
+
+                <!-- Carte 3 -->
+                <article class="alumni-card" aria-label="Profil alumni">
+                    <div class="alumni-card-top">
+                        <div class="alumni-card-brand">
+                            <span class="alumni-card-profile" data-lottie="assets/images/alumni/femme.json" aria-hidden="true"></span>
+                            <span class="alumni-card-brand-name">Mariam Konaté</span>
+                        </div>
+                        <span class="alumni-card-pill alumni-card-pill-school" aria-label="Centre de formation Orange Digital Center">Orange Digital Center</span>
+                    </div>
+
+                    <h3 class="alumni-card-title">Alumni — UX/UI Design</h3>
+                    <p class="alumni-card-desc">
+                        Après 8 mois de formation chez <strong>Orange Digital Center</strong>, Mariam a mené des projets UX de bout en bout (recherche, wireframes, UI) et a intégré une équipe design sur des produits grand public.
+                    </p>
+
+                    <div class="alumni-card-meta" role="list">
+                        <div class="alumni-card-row" role="listitem">
+                            <span class="alumni-card-key">Emplacement</span>
+                            <span class="alumni-card-val">Abidjan</span>
+                        </div>
+                        <div class="alumni-card-meta-divider" aria-hidden="true"></div>
+                        <div class="alumni-card-row" role="listitem">
+                            <span class="alumni-card-key">Entreprise</span>
+                            <span class="alumni-card-val">Orange</span>
+                        </div>
+                    </div>
+
+                    <div class="alumni-card-bottom">
+                        <span class="alumni-card-time">Discuter avec Madame MARIAM</span>
+                        <a class="alumni-card-social-btn alumni-card-mail-btn" href="mailto:zodjivielisee@gmail.com?subject=Contact%20Alumni%20Academia%20%E2%80%94%20Mariam%20Konat%C3%A9&body=Bonjour%20Madame%20Mariam%2C%0A%0AJe%20vous%20contacte%20depuis%20la%20page%20Alumni%20d%E2%80%99Academia.%20J%E2%80%99aimerais%20%C3%A9changer%20avec%20vous%20%C3%A0%20propos%20de%20votre%20parcours%20(UX%2FUI)%20et%20de%20votre%20exp%C3%A9rience%20chez%20Orange.%0A%0ABien%20%C3%A0%20vous%2C%0A" aria-label="Envoyer un e-mail à Madame Mariam">
+                            <span class="alumni-card-mail-icon" data-lottie="assets/images/alumni/hand-placing-a-message-in-an-email-envelope-illust-2025-10-20-03-06-09-utc.json" aria-hidden="true"></span>
+                        </a>
+                    </div>
+
+                    <a class="alumni-card-linkedin" href="https://www.linkedin.com/in/elisée-z-kodjovi-0a968227b" target="_blank" rel="noopener noreferrer" aria-label="Voir le profil LinkedIn">
+                        <img src="assets/images/alumni/LinkedIn-Logo.wine.svg" alt="LinkedIn" class="alumni-card-linkedin-img" loading="lazy" decoding="async">
+                    </a>
+                </article>
+            </div>
+
+            <div class="alumni-cards-pagination" id="alumni-cards-pagination" aria-label="Pagination alumni" role="tablist"></div>
+        </div>
+    </section>
+    <!-- ========== FIN CARTES ALUMNI ========== -->
+
+    <!-- ========== DÉBUT MODAL DEVENIR ALUMNI ========== -->
+    <div class="dash-modal-overlay" id="alumni-become-modal-overlay" aria-hidden="true">
+        <div class="dash-modal" id="alumni-become-modal" role="dialog" aria-modal="true" aria-labelledby="alumni-become-modal-title">
+            <div class="dash-modal-head">
+                <h3 id="alumni-become-modal-title">Devenir alumni</h3>
+                <button type="button" class="dash-modal-close" id="alumni-become-modal-close" aria-label="Fermer">Fermer</button>
+            </div>
+            <p class="dash-modal-note" id="alumni-become-modal-note">Laissez vos informations pour rejoindre la rubrique Alumni. (Démo front-end)</p>
+            <label class="dash-modal-field">
+                <span>Nom complet</span>
+                <input type="text" id="alumni-become-name" placeholder="Ex. Awa Diop">
+            </label>
+            <label class="dash-modal-field">
+                <span>Email</span>
+                <input type="email" id="alumni-become-email" placeholder="Ex. awa@email.com">
+            </label>
+            <label class="dash-modal-field">
+                <span>Numéro WhatsApp</span>
+                <input type="tel" id="alumni-become-whatsapp" placeholder="Ex. +221 77 000 00 00">
+            </label>
+            <label class="dash-modal-field">
+                <span>Centre de formation</span>
+                <input type="text" id="alumni-become-center" placeholder="Ex. Gomycode, Simplon…">
+            </label>
+            <label class="dash-modal-field">
+                <span>Entreprise actuelle</span>
+                <input type="text" id="alumni-become-company" placeholder="Ex. Openstride">
+            </label>
+            <label class="dash-modal-field">
+                <span>Message</span>
+                <textarea id="alumni-become-message" rows="4" placeholder="Parlez-nous de votre parcours (centre, durée, entreprise actuelle)…"></textarea>
+            </label>
+            <div class="dash-modal-actions">
+                <button type="button" class="alumni-become-submit" id="alumni-become-submit">Envoyer</button>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL DEVENIR ALUMNI ========== -->
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Soutien</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Retours et <br> remboursements</a></li>
+                        <li><a href="#">Réduction Étudiants</a></li>
+                        <li><a href="#">Academia TEAM</a></li>
+                        <li><a href="#">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions <br> générales</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+    <!-- ========== MODAL LANGUE / DEVISE ========== -->
+    <div class="locale-modal-overlay" id="locale-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="locale-modal" role="dialog" aria-labelledby="locale-modal-title">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="locale-modal-title">Langue & Devise</h2>
+                    <span class="locale-modal-badge" title="Fonctionnalité à venir" role="status" aria-label="Fonctionnalité à venir"><svg class="locale-badge-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g clip-path="url(#clip0_locale_badge)"><path d="M7.25999 6.94L6.19999 7.17999C5.43999 7.34999 4.84999 7.95 4.66999 8.71L4.41999 9.77C4.39999 9.88 4.22999 9.88 4.20999 9.77L3.96999 8.71C3.79999 7.95 3.19999 7.35999 2.43999 7.17999L1.37999 6.92999C1.26999 6.90999 1.26999 6.73999 1.37999 6.71999L2.43999 6.48C3.19999 6.31 3.78999 5.70999 3.96999 4.94999L4.21999 3.89C4.23999 3.78 4.40999 3.78 4.42999 3.89L4.66999 4.94999C4.83999 5.70999 5.43999 6.3 6.19999 6.48L7.25999 6.73C7.36999 6.75 7.36999 6.92 7.25999 6.94Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/><path d="M7.17001 2.92004C7.49001 2.43004 7.86001 1.97004 8.29001 1.54004L20.73 13.98C20.2696 14.4405 19.7665 14.8401 19.2333 15.1779M14.51 16.55C12.27 16.55 9.99001 15.68 8.29001 13.98C7.56001 13.25 6.99001 12.42 6.57001 11.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.57002 11.61L4.27002 19L11.09 16.07" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 11.74V5.52002" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.76 3.72998H10.48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 5.51007C19.52 5.51007 20.32 4.71007 20.32 3.73007C20.32 2.75007 19.52 1.95007 18.54 1.95007C17.56 1.95007 16.76 2.75007 16.76 3.73007C16.76 4.71007 17.56 5.51007 18.54 5.51007Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.02 22H20.99C21.55 22 22.01 21.54 22.01 20.98V20.01C22.01 19.45 21.55 18.99 20.99 18.99H3.02C2.46 18.99 2 19.45 2 20.01V20.98C2 21.54 2.46 22 3.02 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_locale_badge"><rect width="24" height="24" fill="white"/></clipPath></defs></svg><span class="locale-badge-text">Fonctionnalité à venir</span></span>
+                </div>
+                <button type="button" class="locale-modal-close" id="locale-modal-close" aria-label="Fermer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+            <div class="locale-modal-tabs"><button type="button" class="locale-tab active" data-tab="langue" aria-selected="true">Langue</button><button type="button" class="locale-tab" data-tab="devise" aria-selected="false">Devise</button></div>
+            <div class="locale-modal-body">
+                <div class="locale-tab-panel active" id="locale-panel-langue" role="tabpanel"><p class="locale-panel-label">Choisissez votre langue</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-lang="fr"><span class="locale-option-label">Français (France)</span></button></li><li><button type="button" class="locale-option" data-lang="en"><span class="locale-option-label">English (Royaume-Uni)</span></button></li><li><button type="button" class="locale-option" data-lang="zh"><span class="locale-option-label">中文 (Chine)</span></button></li><li><button type="button" class="locale-option" data-lang="es"><span class="locale-option-label">Español (Espagne)</span></button></li><li><button type="button" class="locale-option" data-lang="hi"><span class="locale-option-label">हिन्दी (Inde)</span></button></li><li><button type="button" class="locale-option" data-lang="wo"><span class="locale-option-label">Wolof (Sénégal)</span></button></li><li><button type="button" class="locale-option" data-lang="ee"><span class="locale-option-label">Ewe (Togo)</span></button></li><li><button type="button" class="locale-option" data-lang="sw"><span class="locale-option-label">Kiswahili (Tanzanie)</span></button></li></ul></div>
+                <div class="locale-tab-panel" id="locale-panel-devise" role="tabpanel" hidden><p class="locale-panel-label">Choisissez votre devise pour les prix</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-currency="XOF"><span class="locale-option-label">FCFA (Franc CFA)</span></button></li><li><button type="button" class="locale-option" data-currency="EUR"><span class="locale-option-label">Euro (EUR)</span></button></li><li><button type="button" class="locale-option" data-currency="USD"><span class="locale-option-label">Dollar américain (USD)</span></button></li><li><button type="button" class="locale-option" data-currency="GBP"><span class="locale-option-label">Livre sterling (GBP)</span></button></li><li><button type="button" class="locale-option" data-currency="JPY"><span class="locale-option-label">Yen (JPY)</span></button></li></ul></div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL LANGUE / DEVISE ========== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+    <script src="assets/js/alumni.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

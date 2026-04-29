@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement Abonnement - Finalisez votre abonnement</title>
+    <meta name="description" content="Finalisez votre abonnement et accédez à toutes nos formations et services premium.">
+    <meta name="keywords" content="paiement abonnement, abonnement formation, paiement, checkout">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/paiement-abonnement">
+    <meta property="og:title" content="Paiement Abonnement - Finalisez votre abonnement">
+    <meta property="og:description" content="Finalisez votre abonnement et accédez à toutes nos formations et services premium.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo Formation - Paiement Abonnement">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Formation">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/paiement_abonnement.css">
+</head>
+<body>
+    <!-- ========== DÉBUT SECTION PAIEMENT ========== -->
+    <section class="paiement-section">
+        <div class="paiement-container">
+            <!-- PARTIE GAUCHE -->
+            <div class="paiement-left">
+                <div class="paiement-logo">
+                    <img src="assets/images/logo/academia.png" alt="Academia Logo" class="paiement-logo-img">
+                </div>
+                <h1 class="paiement-title">S'abonner à Academia</h1>
+                <div class="paiement-price">
+                    <span class="paiement-price-amount">11493 FCFA</span>
+                    <span class="paiement-price-period">par mois</span>
+                </div>
+                
+                <!-- Carte d'abonnement -->
+                <div class="paiement-subscription-card">
+                    <div class="paiement-subscription-header">
+                        <div class="paiement-subscription-info">
+                            <h3 class="paiement-subscription-title">Academia Premium</h3>
+                            <span class="paiement-subscription-price">11493 FCFA</span>
+                        </div>
+                    </div>
+                    <p class="paiement-subscription-description">
+                        Accédez à toutes nos formations certifiées et bénéficiez de l'accompagnement d'experts qualifiés.
+                    </p>
+                    
+                    <!-- Toggle facturation annuelle -->
+                    <div class="paiement-billing-toggle-wrapper">
+                        <label class="paiement-billing-toggle-label">
+                            <input type="checkbox" id="paiement-annual-billing" class="paiement-billing-toggle">
+                            <span class="paiement-billing-toggle-slider"></span>
+                        </label>
+                        <div class="paiement-billing-toggle-info">
+                            <span class="paiement-billing-toggle-text">Économisez 20% avec une facturation annuelle</span>
+                            <span class="paiement-billing-toggle-price">9194 FCFA/mois</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Résumé -->
+                <div class="paiement-summary">
+                    <div class="paiement-summary-item">
+                        <span class="paiement-summary-label">Sous-total</span>
+                        <span class="paiement-summary-value">11493 FCFA</span>
+                    </div>
+                    <div class="paiement-summary-item">
+                        <span class="paiement-summary-label">Taxe</span>
+                        <span class="paiement-summary-value">0 FCFA</span>
+                    </div>
+                    <div class="paiement-summary-item paiement-summary-total">
+                        <span class="paiement-summary-label">Total dû aujourd'hui</span>
+                        <span class="paiement-summary-value">11493 FCFA</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- PARTIE DROITE -->
+            <div class="paiement-right">
+                <h2 class="paiement-right-title">Informations de paiement</h2>
+                
+                <form id="paiement-form" class="paiement-form" method="POST" action="#">
+                    <!-- Sélection de méthode de paiement -->
+                    <div class="paiement-method-selector">
+                        <label class="paiement-method-option">
+                            <input type="radio" name="paymentMethod" value="card" class="paiement-method-radio" checked>
+                            <div class="paiement-method-content">
+                                <div class="paiement-method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <use href="#icon-card"></use>
+                                    </svg>
+                                </div>
+                                <span class="paiement-method-text">Carte bancaire</span>
+                            </div>
+                        </label>
+                        <label class="paiement-method-option">
+                            <input type="radio" name="paymentMethod" value="mobile" class="paiement-method-radio">
+                            <div class="paiement-method-content">
+                                <div class="paiement-method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <use href="#icon-mobile"></use>
+                                    </svg>
+                                </div>
+                                <span class="paiement-method-text">Mobile Money</span>
+                            </div>
+                        </label>
+                        <label class="paiement-method-option">
+                            <input type="radio" name="paymentMethod" value="bank" class="paiement-method-radio">
+                            <div class="paiement-method-content">
+                                <div class="paiement-method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <use href="#icon-bank"></use>
+                                    </svg>
+                                </div>
+                                <span class="paiement-method-text">Virement bancaire</span>
+                            </div>
+                        </label>
+                    </div>
+                    <svg style="display:none">
+                        <symbol id="icon-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                            <line x1="1" y1="10" x2="23" y2="10"></line>
+                        </symbol>
+                        <symbol id="icon-mobile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"></path>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </symbol>
+                        <symbol id="icon-bank" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="8" width="20" height="12" rx="2" ry="2"></rect>
+                            <line x1="6" y1="8" x2="6" y2="4"></line>
+                            <line x1="10" y1="8" x2="10" y2="4"></line>
+                            <line x1="14" y1="8" x2="14" y2="4"></line>
+                            <line x1="18" y1="8" x2="18" y2="4"></line>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                        </symbol>
+                    </svg>
+                    
+                    <!-- Champs Carte bancaire -->
+                    <div class="paiement-method-fields" id="card-fields">
+                        <div class="paiement-form-field">
+                            <label for="card-number" class="paiement-form-label">
+                                Numéro de carte <span class="required">*</span>
+                            </label>
+                            <div class="paiement-form-input-wrapper">
+                                <input type="text" id="card-number" name="cardNumber" class="paiement-form-input" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                                <div class="paiement-card-icons">
+                                    <img src="assets/images/paiement_abonnement/visa.svg" alt="Visa" class="paiement-card-icon">
+                                    <img src="assets/images/paiement_abonnement/mastercart.svg" alt="Mastercard" class="paiement-card-icon">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="paiement-form-row">
+                            <div class="paiement-form-field paiement-form-field-half">
+                                <label for="card-expiry" class="paiement-form-label">
+                                    Date d'expiration <span class="required">*</span>
+                                </label>
+                                <input type="text" id="card-expiry" name="cardExpiry" class="paiement-form-input" placeholder="MM/AA" maxlength="5" required>
+                            </div>
+                            <div class="paiement-form-field paiement-form-field-half">
+                                <label for="card-cvv" class="paiement-form-label">
+                                    CVV <span class="required">*</span>
+                                </label>
+                                <div class="paiement-form-input-wrapper">
+                                    <input type="text" id="card-cvv" name="cardCvv" class="paiement-form-input" placeholder="123" maxlength="4" required>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="paiement-info-icon-small" title="Les 3 ou 4 derniers chiffres au dos de votre carte">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="paiement-form-field">
+                            <label for="card-name" class="paiement-form-label">
+                                Nom sur la carte <span class="required">*</span>
+                            </label>
+                            <input type="text" id="card-name" name="cardName" class="paiement-form-input" placeholder="Jean Dupont" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Champs Mobile Money -->
+                    <div class="paiement-method-fields" id="mobile-fields">
+                        <div class="paiement-form-field">
+                            <label for="mobile-operator" class="paiement-form-label">
+                                Opérateur <span class="required">*</span>
+                            </label>
+                            <select id="mobile-operator" name="mobileOperator" class="paiement-form-select" required>
+                                <option value="">Sélectionnez un opérateur</option>
+                                <option value="orange">Orange Money</option>
+                                <option value="mtn">MTN Mobile Money</option>
+                                <option value="moov">Moov Money</option>
+                                <option value="wave">Wave</option>
+                                <option value="free">Free Money</option>
+                            </select>
+                        </div>
+                        
+                        <div class="paiement-form-field">
+                            <label for="mobile-number" class="paiement-form-label">
+                                Numéro de téléphone <span class="required">*</span>
+                            </label>
+                            <input type="tel" id="mobile-number" name="mobileNumber" class="paiement-form-input" placeholder="+228 90 12 34 56" required>
+                            <small class="paiement-form-hint">Vous recevrez un code de confirmation par SMS</small>
+                        </div>
+                    </div>
+                    
+                    <!-- Champs Virement bancaire -->
+                    <div class="paiement-method-fields" id="bank-fields">
+                        <div class="paiement-form-field">
+                            <label for="bank-name" class="paiement-form-label">
+                                Nom de la banque <span class="required">*</span>
+                            </label>
+                            <input type="text" id="bank-name" name="bankName" class="paiement-form-input" placeholder="Ex: UBA, Ecobank, SGBCI" required>
+                        </div>
+                        
+                        <div class="paiement-form-field">
+                            <label for="account-number" class="paiement-form-label">
+                                Numéro de compte <span class="required">*</span>
+                            </label>
+                            <input type="text" id="account-number" name="accountNumber" class="paiement-form-input" placeholder="Numéro de compte bancaire" required>
+                        </div>
+                        
+                        <div class="paiement-form-field">
+                            <label for="account-name" class="paiement-form-label">
+                                Nom du titulaire <span class="required">*</span>
+                            </label>
+                            <input type="text" id="account-name" name="accountName" class="paiement-form-input" placeholder="Nom complet du titulaire du compte" required>
+                        </div>
+                        
+                        <div class="paiement-bank-info">
+                            <p class="paiement-bank-info-text">
+                                <strong>Informations de virement :</strong><br>
+                                IBAN: CI93 CI01 0101 2345678901234<br>
+                                BIC: UNAFCIAB<br>
+                                Titulaire: PROXIMA FORMATION
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Informations de facturation -->
+                    <div class="paiement-billing-section">
+                        <h3 class="paiement-billing-title">Informations de facturation</h3>
+                        
+                        <div class="paiement-form-field">
+                            <label for="billing-email" class="paiement-form-label">
+                                Email <span class="required">*</span>
+                            </label>
+                            <input type="email" id="billing-email" name="billingEmail" class="paiement-form-input" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="paiement-form-field">
+                            <label for="billing-phone" class="paiement-form-label">
+                                Téléphone <span class="required">*</span>
+                            </label>
+                            <input type="tel" id="billing-phone" name="billingPhone" class="paiement-form-input" placeholder="+228 90 12 34 56" required>
+                        </div>
+                        
+                        <div class="paiement-form-field">
+                            <label for="billing-address" class="paiement-form-label">
+                                Adresse <span class="required">*</span>
+                            </label>
+                            <input type="text" id="billing-address" name="billingAddress" class="paiement-form-input" placeholder="Adresse complète" required>
+                        </div>
+                        
+                        <div class="paiement-form-row">
+                            <div class="paiement-form-field paiement-form-field-half">
+                                <label for="billing-city" class="paiement-form-label">
+                                    Ville <span class="required">*</span>
+                                </label>
+                                <input type="text" id="billing-city" name="billingCity" class="paiement-form-input" placeholder="Abidjan" required>
+                            </div>
+                            <div class="paiement-form-field paiement-form-field-half">
+                                <label for="billing-postal" class="paiement-form-label">
+                                    Code postal
+                                </label>
+                                <input type="text" id="billing-postal" name="billingPostal" class="paiement-form-input" placeholder="01 BP 1234">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Conditions et bouton de paiement -->
+                    <div class="paiement-form-footer">
+                        <label class="paiement-checkbox-label">
+                            <input type="checkbox" id="paiement-terms" name="terms" class="paiement-checkbox" required>
+                            <span class="paiement-checkbox-text">
+                                J'accepte les <a href="legale_aide.html" target="_blank" class="paiement-link">conditions générales</a> et la <a href="legale_aide.html" target="_blank" class="paiement-link">politique de confidentialité</a>
+                            </span>
+                        </label>
+                        
+                        <button type="submit" class="paiement-submit-btn" id="paiement-submit-btn">
+                            <span class="paiement-submit-text">Confirmer le paiement</span>
+                            <span class="paiement-submit-amount">11493 FCFA</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN SECTION PAIEMENT ========== -->
+    
+    <script src="assets/js/paiement_abonnement.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>

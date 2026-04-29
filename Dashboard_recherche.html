@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<!-- Parcours candidat — CSS: Dashboard_recherche.css | JS: Dashboard_recherche.js -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rechercher &amp; postuler - Academia</title>
+    <meta name="description" content="Rechercher et postuler sur Academia : profil candidat, formations, concours et offres d'emploi.">
+    <meta name="keywords" content="academia, candidat, recherche formation, concours, emploi, profil">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/dashboard-recherche">
+    <meta property="og:title" content="Rechercher &amp; postuler - Academia">
+    <meta property="og:description" content="Profil candidat Academia : rechercher des formations, concours et offres d'emploi.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academia — Rechercher et postuler">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Academia">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/Dashboard_recherche.css?v=7">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <div class="nav-right-actions">
+                <div class="settings-dropdown">
+                    <button type="button" class="settings-btn" id="settings-menu-toggle" aria-label="Paramètres" aria-haspopup="true" aria-expanded="false" aria-controls="settings-menu">
+                        <img src="assets/images/profil utilisateur/parametre.webp" alt="Paramètres" class="settings-icon" loading="lazy" decoding="async">
+                    </button>
+                    <div class="settings-menu" id="settings-menu" role="menu" hidden>
+                        <div class="settings-menu-mobile-top">
+                            <button type="button" class="settings-menu-mobile-user" aria-label="Utilisateur Z">Z</button>
+                            <button type="button" class="settings-menu-mobile-close" id="settings-menu-mobile-close" aria-label="Fermer le menu">Fermer</button>
+                        </div>
+                        <a href="profile_utilisateur.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.4" d="M6.62 15.73C6.29 14.7 6.68 13.43 7.75 13.08C8.32 12.9 9.02 13.05 9.41 13.6C9.78 13.03 10.51 12.9 11.07 13.08C12.15 13.43 12.53 14.7 12.21 15.73C11.7 17.36 9.91 18.21 9.41 18.21C8.92 18.2 7.15 17.37 6.62 15.73Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes favoris</span></span></a>
+                        <a href="concours.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M18 8.5C18 6.57 16.43 5 14.5 5H9.5C7.57 5 6 6.57 6 8.5V10.08C4.83 10.56 4 11.71 4 13.05V14.05C4 15.85 5.31 17.4 7.09 17.7C7.55 19.03 8.81 20 10.3 20H13.7C15.19 20 16.45 19.03 16.91 17.7C18.69 17.4 20 15.85 20 14.05V13.05C20 11.71 19.17 10.56 18 10.08V8.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 13H15M12 10.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><span>Mes alertes</span></span></a>
+                        <a href="formations.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 4.67V16.74C22 17.7 21.22 18.6 20.26 18.72L19.93 18.76C17.75 19.05 14.39 20.16 12.47 21.22C12.21 21.37 11.78 21.37 11.51 21.22L11.47 21.2C9.55 20.15 6.2 19.05 4.03 18.76L3.74 18.72C2.78 18.6 2 17.7 2 16.74V4.66C2 3.47 2.97 2.57 4.16 2.67C6.26 2.84 9.44 3.9 11.22 5.01L11.47 5.16C11.76 5.34 12.24 5.34 12.53 5.16L12.7 5.05C13.33 4.66 14.13 4.27 15 3.92C16.31 3.4 17.77 2.98 19 2.78" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.4" d="M12 5.49V20.49" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes formations</span></span></a>
+                        <a href="concours.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.17L4.03 6.46C2.1 7.72 2.1 10.54 4.03 11.8L10.05 15.73C11.13 16.44 12.91 16.44 13.99 15.73L19.98 11.8C21.9 10.54 21.9 7.73 19.98 6.47L13.99 2.54C12.91 1.83 11.13 1.83 10.05 2.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.63 13.08L5.62 17.77C5.62 19.04 6.6 20.4 7.8 20.8L10.99 21.86C11.54 22.04 12.45 22.04 13.01 21.86L16.2 20.8C17.4 20.4 18.38 19.04 18.38 17.77V13.13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes concours</span></span></a>
+                        <a href="carriere.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 13H13M7 13H9.45M7 17H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 9C2 4 4 2 9 2H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V12.98" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 10C15 10 14 9 14 6V2L22 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Mes candidatures</span></span></a>
+                        <div class="settings-menu-separator" role="separator" aria-hidden="true"></div>
+                        <a href="legale_aide.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M11.2 14.56L10.06 14.82C9.24 15.01 8.6 15.65 8.41 16.47L8.14 17.61C8.11 17.73 7.94 17.73 7.91 17.61L7.65 16.47C7.46 15.65 6.82 15.01 6 14.82L4.86 14.55C4.74 14.52 4.74 14.35 4.86 14.32L6 14.06C6.82 13.87 7.46 13.23 7.65 12.41L7.92 11.27C7.95 11.15 8.12 11.15 8.15 11.27L8.41 12.41C8.6 13.23 9.24 13.87 10.06 14.06L11.2 14.33C11.32 14.36 11.32 14.53 11.2 14.56Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12.11 17.71H14.49C14.74 17.72 14.99 17.82 15.17 18L18.7 21.45C19.26 22 20.09 22.15 20.81 21.85C21.53 21.55 22 20.84 22 20.06V5.49C22 4.59 21.46 3.78 20.63 3.43C19.8 3.08 18.84 3.27 18.2 3.9L11.37 10.64" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Paramètres du compte</span></span></a>
+                        <a href="contact.html" class="settings-menu-item" role="menuitem"><span class="settings-menu-item-content"><span class="settings-menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8.13V12.96" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.24 6.2C4.24 5.14 5.11 4.27 6.17 4.27H7.9C8.3 4.27 8.86 4.06 9.16 3.81L10.74 2.46C11.44 1.87 12.57 1.87 13.25 2.46L14.83 3.81C15.13 4.06 15.7 4.27 16.1 4.27H17.8C18.86 4.27 19.73 5.14 19.73 6.2V7.9C19.73 8.3 19.94 8.86 20.19 9.16L21.54 10.74C22.13 11.44 22.13 12.57 21.54 13.25L20.19 14.83C19.94 15.13 19.73 15.69 19.73 16.09V17.79C19.73 18.85 18.86 19.72 17.8 19.72H16.1C15.7 19.72 15.14 19.93 14.84 20.18L13.26 21.53C12.56 22.12 11.43 22.12 10.75 21.53L9.17 20.18C8.87 19.93 8.3 19.72 7.91 19.72H6.17C5.11 19.72 4.24 18.85 4.24 17.79V16.08C4.24 15.69 4.04 15.12 3.79 14.83L2.44 13.24C1.86 12.55 1.86 11.43 2.44 10.74L3 10.08" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Centre d'aide</span></span></a>
+                        <div class="settings-menu-separator" role="separator" aria-hidden="true"></div>
+                        <a href="creation_compte.html" class="settings-menu-item settings-menu-item-danger" role="menuitem">Se déconnecter</a>
+                    </div>
+                </div>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Publier </span>
+                </a>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <!-- #configuration-section-container masqué quand le dashboard est ouvert (.is-hidden) -->
+    <main class="configuration-section" aria-label="Rechercher et postuler" id="configuration-section-main">
+        <div class="configuration-section-container" id="configuration-section-container">
+            <div id="configuration-onboarding">
+                <h1 class="configuration-title">Rechercher &amp; postuler</h1>
+                <p class="configuration-subtitle">Profil candidat : formations, concours et offres d’emploi.</p>
+            </div>
+
+            <section class="configuration-dynamic" id="configuration-dynamic" aria-live="polite">
+                <div class="configuration-panel configuration-panel-search">
+                    <div class="configuration-profile-side">
+                        <div class="configuration-profile-avatar">Z</div>
+                        <button type="button" class="configuration-avatar-btn">Ajouter</button>
+                        <input type="file" id="configuration-avatar-input" accept="image/*" hidden>
+                    </div>
+                    <div class="configuration-form-side">
+                        <h2 class="configuration-form-title">Mon profil</h2>
+                        <p class="configuration-form-text">Renseignez vos informations pour recevoir des suggestions adaptees a votre parcours.</p>
+                        <form class="configuration-user-form" novalidate>
+                            <div class="configuration-field-grid">
+                                <label class="configuration-field configuration-field-full">
+                                    <span>Nom complet</span>
+                                    <input type="text" name="full_name" placeholder="Ex: Marie Dupont" autocomplete="name">
+                                </label>
+                                <label class="configuration-field">
+                                    <span>Pays de naissance</span>
+                                    <input type="text" name="birth_country" placeholder="Ex: Senegal">
+                                </label>
+                                <label class="configuration-field configuration-field-date">
+                                    <span>Date de naissance</span>
+                                    <input type="date" name="birth_date">
+                                </label>
+                                <label class="configuration-field configuration-field-full">
+                                    <span>Pays de residence actuelle</span>
+                                    <input type="text" name="residence_country" placeholder="Ex: France">
+                                </label>
+                            </div>
+                            <div class="configuration-interest-group">
+                                <h3>Centres d'intérêt</h3>
+                                <div class="configuration-interest-buttons" id="configuration-interest-visible" role="group" aria-label="Choix des centres d'intérêt principaux">
+                                </div>
+                                <button type="button" class="configuration-interest-see-all" id="configuration-interest-see-all">Voir tout</button>
+                                <p class="configuration-interest-limit-note">Maximum 10 centres d'intérêt.</p>
+                                <div class="configuration-interest-saved" id="configuration-interest-saved" hidden>
+                                    <p class="configuration-interest-saved-title">Centres d'intérêt enregistrés</p>
+                                    <div class="configuration-interest-saved-list" id="configuration-interest-saved-list"></div>
+                                </div>
+                                <button type="button" class="configuration-interest-edit-btn" id="configuration-interest-edit-btn" hidden>Modifier les centres d'intérêt</button>
+                            </div>
+                            <button type="button" class="configuration-finalize-btn" id="configuration-finalize-btn">Finaliser</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <div id="configuration-success-block" class="configuration-section-success" hidden>
+                <h2>Bienvenue officiellement dans la communaute Academia!</h2>
+                <p>Votre profil est pret. Vous allez recevoir des suggestions personnalisees pour vos recherches, concours et candidatures.</p>
+                <button type="button" class="configuration-dashboard-btn" id="open-search-dashboard-btn">Mon tableau de bord</button>
+            </div>
+        </div>
+
+        <!-- #dashboard-search-apply-root : piloté par Dashboard_recherche.js -->
+        <div class="dash-search-root" id="dashboard-search-apply-root" hidden aria-label="Tableau de bord">
+            <div class="dash-search-inner">
+                <aside class="dash-sidebar">
+                    <nav class="dash-nav" aria-label="Navigation tableau de bord">
+                        <button type="button" class="dash-nav-item is-active" data-dash-view="overview" aria-current="page"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 3.5h8v8H3v-8zM13 3.5h8v8h-8v-8zM3 12.5h8v8H3v-8zM13 12.5h8v8h-8v-8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span>Vue d'ensemble</span></button>
+                        <button type="button" class="dash-nav-item" data-dash-view="formations"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 4.67V16.74C22 17.7 21.22 18.6 20.26 18.72L19.93 18.76C17.75 19.05 14.39 20.16 12.47 21.22C12.21 21.37 11.78 21.37 11.51 21.22L11.47 21.2C9.55 20.15 6.2 19.05 4.03 18.76L3.74 18.72C2.78 18.6 2 17.7 2 16.74V4.66C2 3.47 2.97 2.57 4.16 2.67C6.26 2.84 9.44 3.9 11.22 5.01L11.47 5.16C11.76 5.34 12.24 5.34 12.53 5.16L12.7 5.05C13.33 4.66 14.13 4.27 15 3.92C16.31 3.4 17.77 2.98 19 2.78" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.4" d="M12 5.49V20.49" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Formations</span></button>
+                        <button type="button" class="dash-nav-item" data-dash-view="concours"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.17L4.03 6.46C2.1 7.72 2.1 10.54 4.03 11.8L10.05 15.73C11.13 16.44 12.91 16.44 13.99 15.73L19.98 11.8C21.9 10.54 21.9 7.73 19.98 6.47L13.99 2.54C12.91 1.83 11.13 1.83 10.05 2.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.63 13.08L5.62 17.77C5.62 19.04 6.6 20.4 7.8 20.8L10.99 21.86C11.54 22.04 12.45 22.04 13.01 21.86L16.2 20.8C17.4 20.4 18.38 19.04 18.38 17.77V13.13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Concours</span></button>
+                        <button type="button" class="dash-nav-item" data-dash-view="offres"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 13H13M7 13H9.45M7 17H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 9C2 4 4 2 9 2H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V12.98" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 10C15 10 14 9 14 6V2L22 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Offres</span></button>
+                        <button type="button" class="dash-nav-item" data-dash-view="alertes"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M18 8.5C18 6.57 16.43 5 14.5 5H9.5C7.57 5 6 6.57 6 8.5V10.08C4.83 10.56 4 11.71 4 13.05V14.05C4 15.85 5.31 17.4 7.09 17.7C7.55 19.03 8.81 20 10.3 20H13.7C15.19 20 16.45 19.03 16.91 17.7C18.69 17.4 20 15.85 20 14.05V13.05C20 11.71 19.17 10.56 18 10.08V8.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 13H15M12 10.5V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span><span>Alertes</span></button>
+                        <button type="button" class="dash-nav-item" data-dash-view="favoris"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M22 10V15C22 20 20 22 15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path opacity="0.4" d="M6.62 15.73C6.29 14.7 6.68 13.43 7.75 13.08C8.32 12.9 9.02 13.05 9.41 13.6C9.78 13.03 10.51 12.9 11.07 13.08C12.15 13.43 12.53 14.7 12.21 15.73C11.7 17.36 9.91 18.21 9.41 18.21C8.92 18.2 7.15 17.37 6.62 15.73Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Favoris</span></button>
+                        <button type="button" class="dash-nav-item" data-dash-view="abonnement"><span class="dash-nav-icon dash-nav-icon-fill" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_dash_abo)"><path d="M17.4501 1.26001H7.45007C4.70007 1.26001 2.45007 3.51001 2.45007 6.26001V16.26C2.45007 16.73 2.54007 17.18 2.66007 17.61C3.06007 17.43 3.36007 17.11 3.48007 16.68L3.74007 15.73L3.80007 15.56C3.99007 15.06 4.47007 14.73 5.02007 14.73C5.58007 14.73 6.03007 15.07 6.22007 15.57L6.53007 16.69C6.66007 17.19 7.05007 17.57 7.54007 17.71L8.70007 18.04C9.20007 18.25 9.50007 18.72 9.50007 19.27C9.50007 19.8526 9.10125 20.3465 8.55007 20.52L7.56007 20.79C7.29007 20.87 7.06007 21.01 6.88007 21.2C7.07007 21.22 7.26007 21.26 7.46007 21.26H17.4601C20.2101 21.26 22.4601 19.01 22.4601 16.26V6.26001C22.4601 3.51001 20.2101 1.26001 17.4601 1.26001H17.4501ZM17.0401 8.42001C17.0401 10.95 14.9801 13.01 12.4501 13.01C9.92007 13.01 7.86007 10.95 7.86007 8.42001V6.26001C7.86007 5.85001 8.20007 5.51001 8.61007 5.51001C9.02007 5.51001 9.36007 5.85001 9.36007 6.26001V8.42001C9.36007 10.12 10.7401 11.51 12.4501 11.51C14.1601 11.51 15.5401 10.13 15.5401 8.42001V6.26001C15.5401 5.85001 15.8801 5.51001 16.2901 5.51001C16.7001 5.51001 17.0401 5.85001 17.0401 6.26001V8.42001Z" fill="currentColor"/><path d="M8.51002 19.25C8.51002 19.32 8.47002 19.48 8.28002 19.54L7.30002 19.81C6.45002 20.04 5.81002 20.68 5.58002 21.53L5.32002 22.49C5.26002 22.71 5.09002 22.73 5.01002 22.73C4.93002 22.73 4.76002 22.71 4.70002 22.49L4.44002 21.52C4.21002 20.68 3.56002 20.04 2.72002 19.81L1.75002 19.55C1.54002 19.49 1.52002 19.31 1.52002 19.24C1.52002 19.16 1.54002 18.98 1.75002 18.92L2.73002 18.66C3.57002 18.42 4.21002 17.78 4.44002 16.94L4.72002 15.92C4.79002 15.75 4.95002 15.72 5.01002 15.72C5.07002 15.72 5.24002 15.74 5.30002 15.9L5.58002 16.93C5.81002 17.77 6.46002 18.41 7.30002 18.65L8.30002 18.93C8.50002 19.01 8.51002 19.19 8.51002 19.25Z" fill="currentColor"/></g><defs><clipPath id="clip0_dash_abo"><rect width="24" height="24" fill="white"/></clipPath></defs></svg></span><span>Abonnement</span></button>
+                        <button type="button" class="dash-nav-item dash-nav-item-danger" id="dash-nav-logout"><span class="dash-nav-icon dash-nav-icon-stroke" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 7V5.8C9 4.2 10.3 2.9 11.9 2.9H16.2C17.8 2.9 19.1 4.2 19.1 5.8V18.2C19.1 19.8 17.8 21.1 16.2 21.1H11.9C10.3 21.1 9 19.8 9 18.2V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.2 12H13.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M6.5 9.5L4 12L6.5 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Déconnexion</span></button>
+                    </nav>
+                </aside>
+                <div class="dash-main">
+                    <header class="dash-topbar">
+                        <div class="dash-topbar-left">
+                            <div class="dash-topbar-profile" aria-label="Profil connecté">
+                                <div class="dash-topbar-avatar" id="dash-topbar-avatar" aria-hidden="true">L</div>
+                                <div class="dash-topbar-profile-text">
+                                    <div class="dash-topbar-name-row">
+                                        <span class="dash-topbar-name" id="dash-topbar-user-name">Lina Okafor</span>
+                                        <span class="dash-topbar-plan" id="dash-topbar-account-plan">Compte gratuit</span>
+                                    </div>
+                                    <span class="dash-topbar-country" id="dash-topbar-country">Non renseigné</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dash-topbar-actions">
+                            <a href="index.html" class="dash-btn dash-btn-ghost dash-btn-as-link">Retour à l'accueil</a>
+                            <button type="button" class="dash-btn dash-btn-ghost" id="dash-change-objective-btn">Changer d'objectif</button>
+                            <button type="button" class="dash-btn dash-btn-primary" id="dash-edit-profile-btn">Modifier mon profil</button>
+                        </div>
+                    </header>
+
+                    <div class="dash-view-stack">
+                        <!-- #dash-view-overview -->
+                        <div id="dash-view-overview" class="dash-view" data-dash-view="overview">
+                    <div class="dash-stats dash-stats-overview">
+                        <div class="dash-stat-card">
+                            <span class="dash-stat-label">Suggestions actives</span>
+                            <span class="dash-stat-value">24</span>
+                            <span class="dash-stat-hint">selon vos centres d'intérêt</span>
+                        </div>
+                        <div class="dash-stat-card">
+                            <span class="dash-stat-label">Candidatures</span>
+                            <span class="dash-stat-value">3</span>
+                            <span class="dash-stat-hint">en cours de suivi</span>
+                        </div>
+                        <div class="dash-stat-card">
+                            <span class="dash-stat-label">Favoris</span>
+                            <span class="dash-stat-value">12</span>
+                            <span class="dash-stat-hint">formations &amp; offres</span>
+                        </div>
+                        <div class="dash-stat-card">
+                            <span class="dash-stat-label">Alertes</span>
+                            <span class="dash-stat-value">5</span>
+                            <span class="dash-stat-hint">nouveautés cette semaine</span>
+                        </div>
+                    </div>
+                    <p class="dash-stats-scroll-indicator dash-stats-overview-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                    <section class="dash-panel dash-panel-full">
+                        <h2 class="dash-panel-title">Actions rapides</h2>
+                        <div class="dash-overview-actions">
+                            <a href="formations.html" class="dash-overview-action">
+                                <span class="dash-overview-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_4418_3371)"><path d="M22 10.9897V4.6697C22 3.4697 21.02 2.5797 19.83 2.6797H19.77C17.67 2.8597 14.48 3.9297 12.7 5.0497L12.53 5.1597C12.24 5.3397 11.76 5.3397 11.47 5.1597L11.22 5.0097C9.44 3.8997 6.26 2.8397 4.16 2.6697C2.97 2.5697 2 3.4697 2 4.6597V16.7397C2 17.6997 2.78 18.5997 3.74 18.7197L4.03 18.7597C6.2 19.0497 9.55 20.1497 11.47 21.1997L11.51 21.2197C11.78 21.3697 12.21 21.3697 12.47 21.2197C14.39 20.1597 17.75 19.0497 19.93 18.7597L20.26 18.7197C21.22 18.5997 22 17.6997 22 16.7397V15.0197" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 5.49023V20.4902" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.75 8.49023H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 11.4902H5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_4418_3371"><rect width="24" height="24" fill="white"/></clipPath></defs></svg></span>
+                                <span>Formations</span>
+                            </a>
+                            <a href="carriere.html" class="dash-overview-action">
+                                <span class="dash-overview-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_4418_3276)"><path d="M4 14.96V5.10001C4 3.40001 5.39001 2 7.10001 2H16.9C18.6 2 20 3.39001 20 5.10001V18.9C20 20.6 18.61 22 16.9 22H7.10001C5.40001 22 4 20.61 4 18.9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 13C19.33 13 20 12.33 20 11.5V9.5C20 8.67 19.33 8 18.5 8H5.5C4.67 8 4 8.67 4 9.5V11.5C4 12.33 4.67 13 5.5 13H14.03" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 5H14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.49451 17.6992H8.50349" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.4945 17.6992H15.5035" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_4418_3276"><rect width="24" height="24" fill="white"/></clipPath></defs></svg></span>
+                                <span>Carrière</span>
+                            </a>
+                            <a href="concours.html" class="dash-overview-action">
+                                <span class="dash-overview-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_4418_3380)"><path d="M6.00002 5.17031L4.03002 6.46031C2.10002 7.72031 2.10002 10.5403 4.03002 11.8003L10.05 15.7303C11.13 16.4403 12.91 16.4403 13.99 15.7303L19.98 11.8003C21.9 10.5403 21.9 7.73031 19.98 6.47031L13.99 2.54031C12.91 1.83031 11.13 1.83031 10.05 2.54031" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.63012 13.0801L5.62012 17.7701C5.62012 19.0401 6.60012 20.4001 7.80012 20.8001L10.9901 21.8601C11.5401 22.0401 12.4501 22.0401 13.0101 21.8601L16.2001 20.8001C17.4001 20.4001 18.3801 19.0401 18.3801 17.7701V13.1301" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21.3999 15V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_4418_3380"><rect width="24" height="24" fill="white"/></clipPath></defs></svg></span>
+                                <span>Concours</span>
+                            </a>
+                        </div>
+                    </section>
+
+                    <section class="dash-panel dash-panel-full">
+                        <h2 class="dash-panel-title">Activité récente (aperçu)</h2>
+                        <div class="dash-table-wrap dash-table-wrap-mobile">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr>
+                                        <th>Element</th>
+                                        <th>Type</th>
+                                        <th>Statut</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Certification Data, module 2</td>
+                                        <td>Formation</td>
+                                        <td><span class="dash-pill dash-pill-ok">En cours</span></td>
+                                        <td>Aujourd'hui</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Concours administratif 2026</td>
+                                        <td>Concours</td>
+                                        <td><span class="dash-pill">A postuler</span></td>
+                                        <td>Hier</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Stage marketing digital</td>
+                                        <td>Offre</td>
+                                        <td><span class="dash-pill dash-pill-wait">Favori</span></td>
+                                        <td>12 mars</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                        </div>
+
+                        <!-- #dash-view-formations -->
+                        <div id="dash-view-formations" class="dash-view dash-form-compact" data-dash-view="formations" hidden>
+                            <div class="dash-form-hero dash-panel dash-panel-full">
+                                <div class="dash-form-hero-inner">
+                                    <div>
+                                        <p class="dash-form-eyebrow">Onglet formations</p>
+                                        <h2 class="dash-form-hero-title">Organisation de vos formations</h2>
+                                        <p class="dash-form-hero-desc">Suivez vos parcours, vos certificats, vos notifications et vos paiements dans un seul espace.</p>
+                                        <div class="dash-form-hero-actions">
+                                            <a href="formations.html" class="dash-btn dash-btn-primary dash-btn-as-link">Explorer les formations</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dash-stats dash-stats-form-five">
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Mes inscriptions</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Formations en cours</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Certifications</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Recommandations</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Notifications</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Paiements</span></div>
+                            </div>
+                            <p class="dash-stats-scroll-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-section-head">
+                                    <h2 class="dash-panel-title">Mes inscriptions</h2>
+                                    <div class="dash-form-section-head-actions">
+                                        <a href="formations.html" class="dash-form-inline-link">Explorer les formations</a>
+                                        <button type="button" class="dash-btn dash-btn-primary dash-btn-as-link dash-form-delete-btn" id="dash-clear-inscriptions-btn"><span class="dash-form-delete-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_dash_delete)"><path d="M5.97 1H3.03C1.76 1 1 1.76 1 3.03V5.97C1 7.24 1.76 8 3.03 8H5.97C7.24 8 8 7.24 8 5.97V3.03C8 1.76 7.24 1 5.97 1ZM6.47 5.56C6.72 5.81 6.72 6.22 6.47 6.47C6.34 6.59 6.17 6.65 6.01 6.65C5.85 6.65 5.69 6.59 5.56 6.47L4.49 5.41L3.45 6.47C3.32 6.59 3.16 6.65 2.98 6.65C2.82 6.65 2.66 6.59 2.53 6.47C2.28 6.22 2.28 5.81 2.53 5.56L3.6 4.5L2.54 3.45C2.29 3.2 2.29 2.79 2.54 2.54C2.79 2.29 3.2 2.29 3.45 2.54L4.49 3.6L5.55 2.54C5.8 2.29 6.21 2.29 6.46 2.54C6.71 2.79 6.71 3.2 6.46 3.45L5.41 4.5L6.47 5.56Z" fill="currentColor"/><path d="M21.4999 15.8197C21.4999 15.9697 21.4499 16.1197 21.3199 16.2497C19.8699 17.7097 17.2899 20.3097 15.8099 21.7997C15.6799 21.9397 15.5099 21.9997 15.3399 21.9997C15.0099 21.9997 14.6899 21.7397 14.6899 21.3597V17.8597C14.6899 16.3997 15.9299 15.1897 17.4499 15.1897C18.3999 15.1797 19.7199 15.1797 20.8499 15.1797C21.2399 15.1797 21.4999 15.4897 21.4999 15.8197Z" fill="currentColor"/><path d="M16.63 2H10.5C9.95 2 9.5 2.45 9.5 3V6.5C9.5 8.16 8.16 9.5 6.5 9.5H3.5C2.95 9.5 2.5 9.95 2.5 10.5V17.13C2.5 19.82 4.68 22 7.37 22H12.19C12.74 22 13.19 21.55 13.19 21V17.86C13.19 15.56 15.1 13.69 17.45 13.69C17.98 13.68 19.27 13.68 20.5 13.68C21.05 13.68 21.5 13.24 21.5 12.68V6.87C21.5 4.18 19.32 2 16.63 2ZM8.72 17.01H6.08C5.67 17.01 5.33 16.67 5.33 16.26C5.33 15.84 5.67 15.5 6.08 15.5H8.72C9.15 15.5 9.47 15.84 9.47 16.26C9.47 16.67 9.15 17.01 8.72 17.01ZM11.51 13.3H6.08C5.67 13.3 5.33 12.96 5.33 12.55C5.33 12.13 5.67 11.79 6.08 11.79H11.51C11.92 11.79 12.27 12.13 12.27 12.55C12.27 12.96 11.92 13.3 11.51 13.3Z" fill="currentColor"/></g><defs><clipPath id="clip0_dash_delete"><rect width="24" height="24" fill="white"/></clipPath></defs></svg></span><span>Tout supprimer</span></button>
+                                    </div>
+                                </div>
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Filtres :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres des inscriptions">
+                                            <button type="button" class="dash-form-chip is-active">Tout</button>
+                                            <button type="button" class="dash-form-chip">Payant</button>
+                                            <button type="button" class="dash-form-chip">Gratuit</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Formation</th>
+                                                <th>École</th>
+                                                <th>Durée</th>
+                                                <th>Pays</th>
+                                                <th>Tarif</th>
+                                                <th>Domaine</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Data &amp; IA, parcours expert</td>
+                                                <td>Academia Labs</td>
+                                                <td>6 mois</td>
+                                                <td>France</td>
+                                                <td>Payant</td>
+                                                <td>Technologie</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Formations en cours</h2>
+                                <div class="dash-form-cert-tabs" role="tablist" aria-label="Onglets formations">
+                                    <button type="button" class="dash-form-cert-tab is-active" id="dash-course-tab-active" role="tab" aria-selected="true" aria-controls="dash-course-active-panel">En cours</button>
+                                    <button type="button" class="dash-form-cert-tab" id="dash-course-tab-completed" role="tab" aria-selected="false" aria-controls="dash-course-completed-panel">Formations terminées</button>
+                                </div>
+                                <ul class="dash-form-course-list" id="dash-course-active-panel" role="tabpanel" aria-labelledby="dash-course-tab-active">
+                                    <li class="dash-form-course">
+                                        <div class="dash-form-course-head">
+                                            <span class="dash-form-course-title">UX Research &amp; Prototypage</span>
+                                            <span class="dash-pill dash-pill-ok">En cours</span>
+                                        </div>
+                                        <div class="dash-form-progress" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" aria-label="Progression 45 pour cent">
+                                            <div class="dash-form-progress-bar dash-form-progress-bar-warn" style="width:45%"></div>
+                                        </div>
+                                        <div class="dash-form-course-meta">
+                                            <span>Modules : 5 / 11</span>
+                                            <span>Fin prévue : 26/07/2026</span>
+                                            <span>Statut : en cours</span>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <div class="dash-form-cert-requests" id="dash-course-completed-panel" role="tabpanel" aria-labelledby="dash-course-tab-completed" hidden>
+                                    <div class="dash-form-section-head">
+                                        <h3 class="dash-form-subtitle">Historique des formations terminées</h3>
+                                        <button type="button" class="dash-btn dash-btn-primary dash-btn-as-link dash-form-delete-btn" id="dash-clear-completed-courses-btn">
+                                            <span class="dash-form-delete-icon" aria-hidden="true">
+                                                <svg viewBox="0 0 24 24" fill="none"><path d="M9 3H15M4 7H20M18.2 7L17.56 17.01C17.46 18.37 16.32 19.43 14.95 19.43H9.05C7.68 19.43 6.54 18.37 6.44 17.01L5.8 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 11V15.2M13.5 11V15.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                                            </span>
+                                            <span>Tout supprimer</span>
+                                        </button>
+                                    </div>
+                                    <ul class="dash-form-course-list" id="dash-completed-courses-list">
+                                        <li class="dash-form-course">
+                                            <div class="dash-form-course-head">
+                                                <span class="dash-form-course-title">Initiation Data Analyse</span>
+                                                <span class="dash-pill">Terminee</span>
+                                            </div>
+                                            <div class="dash-form-course-meta">
+                                                <span>Etablissement : Academia Labs</span>
+                                                <span>Date de fin : 12/02/2026</span>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Certifications</h2>
+                                <div class="dash-form-cert-tabs" role="tablist" aria-label="Onglets certifications">
+                                    <button type="button" class="dash-form-cert-tab is-active" id="dash-cert-tab-request" role="tab" aria-selected="true" aria-controls="dash-cert-request-panel">Demander le certificat</button>
+                                    <button type="button" class="dash-form-cert-tab" id="dash-cert-tab-list" role="tab" aria-selected="false" aria-controls="dash-cert-list-panel">Voir mes demandes</button>
+                                </div>
+                                <div class="dash-grid-2 dash-form-cert-split">
+                                    <div class="dash-form-cert-box">
+                                        <h3 class="dash-form-subtitle">Réception physique</h3>
+                                        <div class="dash-form-cert-physical-list">
+                                            <p class="dash-form-subdesc"><strong>Prochaine remise :</strong> 18/08/2026</p>
+                                            <p class="dash-form-subdesc"><strong>Etablissement :</strong> Centre Academia Paris</p>
+                                            <p class="dash-form-subdesc"><strong>Mode :</strong> Retrait sur place</p>
+                                            <p class="dash-form-subdesc"><strong>Statut :</strong> En attente de preparation</p>
+                                        </div>
+                                    </div>
+                                    <div class="dash-form-cert-box" id="dash-cert-request-panel" role="tabpanel" aria-labelledby="dash-cert-tab-request">
+                                        <h3 class="dash-form-subtitle">Certificat PDF</h3>
+                                        <p class="dash-form-subdesc">Le PDF est disponible apres validation complete.</p>
+                                        <button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn" id="dash-request-pdf-btn">Demander le certificat PDF</button>
+                                    </div>
+                                </div>
+                                <div class="dash-form-cert-requests" id="dash-cert-list-panel" role="tabpanel" aria-labelledby="dash-cert-tab-list" hidden>
+                                    <p class="dash-form-subdesc">Aucune demande envoyée pour le moment.</p>
+                                    <ul class="dash-form-requests-list" id="dash-cert-requests-list"></ul>
+                                </div>
+                                <p class="dash-form-success-alert" id="dash-cert-success-alert" hidden>Demande envoyée avec succès à l'établissement.</p>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Recommandations</h2>
+                                <a href="formation_details.html" class="resultat-card">
+                                    <div class="resultat-card-image">
+                                        <img src="assets/images/formations/formation 2.png" alt="Formation" class="resultat-card-img" loading="lazy" decoding="async">
+                                        <div class="resultat-card-badge resultat-badge-web">
+                                            <img src="assets/images/formations/etoile.svg" alt="Étoile" class="resultat-badge-icon">
+                                            <span>Programmation</span>
+                                        </div>
+                                    </div>
+                                    <div class="resultat-card-content">
+                                        <div class="resultat-card-content-head">
+                                            <span class="resultat-card-offer">France • École / Université</span>
+                                            <h3 class="resultat-card-title">Développement Web Full Stack : Maîtrisez les technologies modernes</h3>
+                                        </div>
+                                        <div class="resultat-card-content-meta">
+                                            <p class="resultat-card-author"><strong>Tech Academy</strong></p>
+                                            <div class="resultat-card-price-row">
+                                                <div class="resultat-card-discount-wrap">
+                                                    <span class="resultat-card-discount">Débute le</span>
+                                                    <span class="resultat-card-old-price">15 mars 2026</span>
+                                                </div>
+                                                <div class="resultat-card-price-wrap">
+                                                    <span class="resultat-card-price-main"><span class="resultat-card-price-amount resultat-card-price-amount--admission">Admission</span></span>
+                                                    <span class="resultat-card-price-label">Procédure</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="resultat-card-content-bottom">
+                                            <div class="resultat-card-score-wrap">
+                                                <span class="resultat-card-score">Note 4,8/5</span>
+                                                <span class="resultat-card-score-bar"><span class="resultat-card-score-fill" style="width:96%"></span></span>
+                                            </div>
+                                            <span class="resultat-card-arrow" aria-hidden="true">
+                                                <svg width="22" height="22"><use href="#arrow-icon"></use></svg>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Notifications</h2>
+                                <ul class="dash-form-alerts">
+                                    <li>Nouvelle session disponible pour Data &amp; IA.</li>
+                                    <li>Votre formation UX commence bientot.</li>
+                                </ul>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Paiements</h2>
+                                <p class="dash-panel-desc">Suivi de vos transactions et preuves de paiement.</p>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Transaction</th>
+                                                <th>Montant</th>
+                                                <th>Date</th>
+                                                <th>Preuve</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Inscription Data &amp; IA, parcours expert</td>
+                                                <td>120 EUR</td>
+                                                <td>05/03/2026</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn">Voir le reçu</button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="dash-form-pay-alert">
+                                    <h3 class="dash-form-subtitle">Alerte paiement</h3>
+                                    <p class="dash-form-subdesc">Prochain paiement de la formation Data &amp; IA prevu le 30/03/2026 (modalite : mensualite).</p>
+                                </div>
+                            </section>
+                        </div>
+
+                        <!-- #dash-view-concours -->
+                        <div id="dash-view-concours" class="dash-view dash-form-compact" data-dash-view="concours" hidden>
+                            <div class="dash-form-hero dash-panel dash-panel-full">
+                                <div class="dash-form-hero-inner">
+                                    <div>
+                                        <p class="dash-form-eyebrow">Onglet concours</p>
+                                        <h2 class="dash-form-hero-title">Pilotage de vos concours</h2>
+                                        <p class="dash-form-hero-desc">Centralisez vos candidatures, échéances, dossiers et résultats. Anticipez les dates limites et gardez vos pièces à jour.</p>
+                                        <div class="dash-form-hero-actions">
+                                            <a href="concours.html" class="dash-btn dash-btn-primary dash-btn-as-link">Découvrir les concours</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dash-stats dash-stats-concours-five">
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Mes participations</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Concours en cours</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Recommandations</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Favoris (optionnel)</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Notifications</span></div>
+                            </div>
+                            <p class="dash-stats-scroll-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-section-head">
+                                    <h2 class="dash-panel-title">Mes candidatures</h2>
+                                    <div class="dash-form-section-head-actions">
+                                        <a href="concours.html" class="dash-form-inline-link">Parcourir les concours</a>
+                                        <button type="button" class="dash-btn dash-btn-primary dash-btn-as-link dash-form-delete-btn" id="dash-clear-concours-candidatures-btn"><span class="dash-form-delete-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><g clip-path="url(#clip0_dash_conc_del)"><path d="M5.97 1H3.03C1.76 1 1 1.76 1 3.03V5.97C1 7.24 1.76 8 3.03 8H5.97C7.24 8 8 7.24 8 5.97V3.03C8 1.76 7.24 1 5.97 1ZM6.47 5.56C6.72 5.81 6.72 6.22 6.47 6.47C6.34 6.59 6.17 6.65 6.01 6.65C5.85 6.65 5.69 6.59 5.56 6.47L4.49 5.41L3.45 6.47C3.32 6.59 3.16 6.65 2.98 6.65C2.82 6.65 2.66 6.59 2.53 6.47C2.28 6.22 2.28 5.81 2.53 5.56L3.6 4.5L2.54 3.45C2.29 3.2 2.29 2.79 2.54 2.54C2.79 2.29 3.2 2.29 3.45 2.54L4.49 3.6L5.55 2.54C5.8 2.29 6.21 2.29 6.46 2.54C6.71 2.79 6.71 3.2 6.46 3.45L5.41 4.5L6.47 5.56Z" fill="currentColor"/><path d="M21.4999 15.8197C21.4999 15.9697 21.4499 16.1197 21.3199 16.2497C19.8699 17.7097 17.2899 20.3097 15.8099 21.7997C15.6799 21.9397 15.5099 21.9997 15.3399 21.9997C15.0099 21.9997 14.6899 21.7397 14.6899 21.3597V17.8597C14.6899 16.3997 15.9299 15.1897 17.4499 15.1897C18.3999 15.1797 19.7199 15.1797 20.8499 15.1797C21.2399 15.1797 21.4999 15.4897 21.4999 15.8197Z" fill="currentColor"/><path d="M16.63 2H10.5C9.95 2 9.5 2.45 9.5 3V6.5C9.5 8.16 8.16 9.5 6.5 9.5H3.5C2.95 9.5 2.5 9.95 2.5 10.5V17.13C2.5 19.82 4.68 22 7.37 22H12.19C12.74 22 13.19 21.55 13.19 21V17.86C13.19 15.56 15.1 13.69 17.45 13.69C17.98 13.68 19.27 13.68 20.5 13.68C21.05 13.68 21.5 13.24 21.5 12.68V6.87C21.5 4.18 19.32 2 16.63 2ZM8.72 17.01H6.08C5.67 17.01 5.33 16.67 5.33 16.26C5.33 15.84 5.67 15.5 6.08 15.5H8.72C9.15 15.5 9.47 15.84 9.47 16.26C9.47 16.67 9.15 17.01 8.72 17.01ZM11.51 13.3H6.08C5.67 13.3 5.33 12.96 5.33 12.55C5.33 12.13 5.67 11.79 6.08 11.79H11.51C11.92 11.79 12.27 12.13 12.27 12.55C12.27 12.96 11.92 13.3 11.51 13.3Z" fill="currentColor"/></g><defs><clipPath id="clip0_dash_conc_del"><rect width="24" height="24" fill="white"/></clipPath></defs></svg></span><span>Tout supprimer</span></button>
+                                    </div>
+                                </div>
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Filtres :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres des candidatures concours">
+                                            <button type="button" class="dash-form-chip is-active">Tout</button>
+                                            <button type="button" class="dash-form-chip">En cours</button>
+                                            <button type="button" class="dash-form-chip">Terminé</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Concours</th>
+                                                <th>Organisme</th>
+                                                <th>Domaine</th>
+                                                <th>Date limite</th>
+                                                <th>Statut</th>
+                                                <th>Étape</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="dash-concours-candidatures-tbody">
+                                            <tr>
+                                                <td>Concours administratif 2026</td>
+                                                <td>État (DGFP)</td>
+                                                <td>design</td>
+                                                <td>15/04/2026</td>
+                                                <td><span class="dash-pill dash-pill-ok">En cours</span></td>
+                                                <td>Dossier déposé</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-section-head">
+                                    <div>
+                                        <h2 class="dash-panel-title">Résultats de concours</h2>
+                                        <p class="dash-panel-desc">Décisions officielles, listes principales ou complémentaires, et dates de publication pour chaque candidature suivie.</p>
+                                    </div>
+                                    <button type="button" class="dash-btn dash-btn-primary dash-btn-as-link dash-form-delete-btn" id="dash-clear-concours-results-btn"><span class="dash-form-delete-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3H15M4 7H20M18.2 7L17.56 17.01C17.46 18.37 16.32 19.43 14.95 19.43H9.05C7.68 19.43 6.54 18.37 6.44 17.01L5.8 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 11V15.2M13.5 11V15.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>Tout supprimer</span></button>
+                                </div>
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Filtres :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres des résultats">
+                                            <button type="button" class="dash-form-chip is-active">Tous</button>
+                                            <button type="button" class="dash-form-chip">Admis</button>
+                                            <button type="button" class="dash-form-chip">En attente</button>
+                                            <button type="button" class="dash-form-chip">Non retenu</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Concours</th>
+                                                <th>Organisme</th>
+                                                <th>Décision</th>
+                                                <th>Publié le</th>
+                                                <th>Détail</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="dash-concours-results-tbody">
+                                            <tr>
+                                                <td>Concours santé publique 2025</td>
+                                                <td>Ministère de la Santé</td>
+                                                <td><span class="dash-pill dash-pill-ok">Admis</span></td>
+                                                <td>18/01/2026</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn">Télécharger l'attestation</button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Concours enseignement, académie Paris</td>
+                                                <td>Éducation nationale</td>
+                                                <td><span class="dash-pill dash-pill-wait">Non retenu</span></td>
+                                                <td>10/02/2026</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn">Voir le motif</button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Calendrier du concours</h2>
+                                <div class="dash-form-cert-tabs" role="tablist" aria-label="Onglets calendrier concours">
+                                    <button type="button" class="dash-form-cert-tab is-active" id="dash-cal-concours-tab-full" role="tab" aria-selected="true" aria-controls="dash-cal-concours-full-panel">Calendrier complet</button>
+                                    <button type="button" class="dash-form-cert-tab" id="dash-cal-concours-tab-next" role="tab" aria-selected="false" aria-controls="dash-cal-concours-next-panel">Date de l'épreuve suivante</button>
+                                </div>
+                                <div class="dash-concours-program" id="dash-cal-concours-full-panel" role="tabpanel" aria-labelledby="dash-cal-concours-tab-full">
+                                    <p class="dash-concours-program-intro">Concours enseignement 2026, académie Paris · programme indicatif</p>
+                                    <ul class="dash-concours-program-list">
+                                        <li class="dash-concours-program-item">
+                                            <time class="dash-concours-program-date" datetime="2026-01-15">15 jan. 2026</time>
+                                            <span class="dash-concours-program-task">Ouverture des inscriptions en ligne.</span>
+                                            <span class="dash-pill dash-pill-ok dash-concours-program-pill">Terminé</span>
+                                        </li>
+                                        <li class="dash-concours-program-item">
+                                            <time class="dash-concours-program-date" datetime="2026-03-10">10 mars 2026</time>
+                                            <span class="dash-concours-program-task">Clôture des inscriptions.</span>
+                                            <span class="dash-pill dash-pill-ok dash-concours-program-pill">Terminé</span>
+                                        </li>
+                                        <li class="dash-concours-program-item">
+                                            <time class="dash-concours-program-date" datetime="2026-03-22">22 mars 2026</time>
+                                            <span class="dash-concours-program-task">Date limite d'envoi des pièces complémentaires du dossier.</span>
+                                            <span class="dash-pill dash-pill-ok dash-concours-program-pill">Terminé</span>
+                                        </li>
+                                        <li class="dash-concours-program-item">
+                                            <time class="dash-concours-program-date" datetime="2026-04-28">28 avr. 2026</time>
+                                            <span class="dash-concours-program-task">Publication des convocations à l'épreuve écrite.</span>
+                                            <span class="dash-pill dash-pill-ok dash-concours-program-pill">Terminé</span>
+                                        </li>
+                                        <li class="dash-concours-program-item dash-concours-program-item--highlight">
+                                            <time class="dash-concours-program-date" datetime="2026-05-02">2 mai 2026 <span class="dash-concours-program-time">09 h 00</span></time>
+                                            <span class="dash-concours-program-task">Épreuve écrite, session nationale.</span>
+                                            <span class="dash-pill dash-pill-upcoming dash-concours-program-pill">À venir</span>
+                                        </li>
+                                        <li class="dash-concours-program-item">
+                                            <time class="dash-concours-program-date" datetime="2026-06-15">15 juin 2026 <span class="dash-concours-program-time">14 h 00</span></time>
+                                            <span class="dash-concours-program-task">Épreuve orale (date reportée, initialement le 18 avril 2026).</span>
+                                            <span class="dash-pill dash-pill-postponed dash-concours-program-pill">Reporté</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="dash-concours-echeances" id="dash-cal-concours-next-panel" role="tabpanel" aria-labelledby="dash-cal-concours-tab-next" hidden>
+                                    <div class="dash-concours-echeance-card dash-concours-echeance-card--next">
+                                        <div class="dash-concours-echeance-date">
+                                            <span class="dash-concours-echeance-day">02</span>
+                                            <span class="dash-concours-echeance-my">mai 2026</span>
+                                            <span class="dash-concours-echeance-hour">09 h 00</span>
+                                        </div>
+                                        <div class="dash-concours-echeance-main">
+                                            <h3 class="dash-concours-echeance-type">Épreuve écrite, session nationale</h3>
+                                            <dl class="dash-concours-echeance-dl">
+                                                <div><dt>Concours</dt><dd>Enseignement, académie Paris</dd></div>
+                                                <div><dt>Organisme</dt><dd>Éducation nationale</dd></div>
+                                                <div><dt>Date et heure</dt><dd>Samedi 2 mai 2026, 09 h 00 (Europe/Paris)</dd></div>
+                                                <div><dt>Lieu / modalité</dt><dd>Centre d'examen indiqué sur la convocation (à télécharger avant le jour J).</dd></div>
+                                                <div><dt>À prévoir</dt><dd>Pièce d'identité, convocation imprimée, matériel autorisé selon le cahier des charges.</dd></div>
+                                                <div><dt>Statut</dt><dd><span class="dash-pill dash-pill-upcoming">À venir</span></dd></div>
+                                            </dl>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Dossiers et pièces justificatives</h2>
+                                <div class="dash-form-cert-tabs dash-dossier-cert-tabs" role="tablist" aria-label="Onglets dossiers concours">
+                                    <button type="button" class="dash-form-cert-tab is-active" id="dash-dossier-tab-provided" role="tab" aria-selected="true" aria-controls="dash-dossier-provided-panel">Dossier fourni pour un concours</button>
+                                    <button type="button" class="dash-form-cert-tab" id="dash-dossier-tab-todo" role="tab" aria-selected="false" aria-controls="dash-dossier-todo-panel">Dossier à fournir pour un concours</button>
+                                </div>
+                                <div id="dash-dossier-provided-panel" role="tabpanel" aria-labelledby="dash-dossier-tab-provided">
+                                    <div class="dash-dossier-concours-card">
+                                        <div class="dash-form-section-head">
+                                            <div>
+                                                <h3 class="dash-form-subtitle">Concours design créatif 2026</h3>
+                                                <p class="dash-form-subdesc">Organisme : Institut Arts &amp; Médias · Dossier complet transmis</p>
+                                            </div>
+                                            <span class="dash-pill dash-pill-ok">Complétude 100 %</span>
+                                        </div>
+                                        <div class="dash-form-progress" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Complétude du dossier 100 pour cent">
+                                            <div class="dash-form-progress-bar dash-form-progress-bar-ok" style="width:100%"></div>
+                                        </div>
+                                        <p class="dash-dossier-legend"><strong>Pièces fournies et validées par l'organisme.</strong></p>
+                                        <ul class="dash-dossier-checklist">
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-ok">Validé</span> Portfolio PDF (20 Mo max.)</li>
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-ok">Validé</span> Lettre de motivation</li>
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-ok">Validé</span> Diplôme ou attestation de formation</li>
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-ok">Validé</span> Pièce d'identité</li>
+                                        </ul>
+                                        <p class="dash-form-subvalue">Dossier archivé le 01/03/2026, aucune pièce en attente.</p>
+                                        <button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-dossier-cta">Voir le récapitulatif</button>
+                                    </div>
+                                </div>
+                                <div id="dash-dossier-todo-panel" role="tabpanel" aria-labelledby="dash-dossier-tab-todo" hidden>
+                                    <div class="dash-dossier-concours-card">
+                                        <div class="dash-form-section-head">
+                                            <div>
+                                                <h3 class="dash-form-subtitle">Concours administratif 2026</h3>
+                                                <p class="dash-form-subdesc">Organisme : État (DGFP). Dossier déposé en ligne.</p>
+                                            </div>
+                                            <span class="dash-pill dash-pill-wait">Complétude 65 %</span>
+                                        </div>
+                                        <div class="dash-form-progress" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Complétude du dossier 65 pour cent">
+                                            <div class="dash-form-progress-bar dash-form-progress-bar-warn" style="width:65%"></div>
+                                        </div>
+                                        <p class="dash-dossier-legend"><strong>Légende :</strong> <span class="dash-dossier-tag dash-dossier-tag-ok">Validé</span> pièce acceptée · <span class="dash-dossier-tag dash-dossier-tag-wait">En revue</span> en cours de contrôle · <span class="dash-dossier-tag dash-dossier-tag-miss">Manquant</span> à fournir</p>
+                                        <ul class="dash-dossier-checklist">
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-ok">Validé</span> Pièce d'identité</li>
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-wait">En revue</span> CV à jour (format PDF)</li>
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-miss">Manquant</span> Diplôme attesté ou copie conforme</li>
+                                            <li><span class="dash-dossier-tag dash-dossier-tag-miss">Manquant</span> Lettre de motivation (2 pages max.)</li>
+                                        </ul>
+                                        <p class="dash-form-subvalue">Dernière action enregistrée : 08/03/2026, ajout d'un justificatif.</p>
+                                        <button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-dossier-cta">Compléter le dossier</button>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Alertes concours</h2>
+                                <ul class="dash-form-alerts">
+                                    <li>Nouvelle session annoncée pour le concours enseignement (académie Paris).</li>
+                                    <li>Rappel : convocation à télécharger avant le 28/03/2026.</li>
+                                </ul>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Frais &amp; preuves</h2>
+                                <p class="dash-panel-desc">Frais d'inscription ou de participation et reçus associés.</p>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Concours</th>
+                                                <th>Montant</th>
+                                                <th>Date</th>
+                                                <th>Preuve</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Enseignement, académie Paris</td>
+                                                <td>45 EUR</td>
+                                                <td>01/03/2026</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn">Voir le reçu</button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="dash-form-pay-alert">
+                                    <h3 class="dash-form-subtitle">Rappel frais</h3>
+                                    <p class="dash-form-subdesc">Prochain prélèvement lié au concours administratif 2026 prévu le 12/04/2026 (modalité : carte bancaire).</p>
+                                </div>
+                            </section>
+                        </div>
+
+                        <!-- #dash-view-offres -->
+                        <div id="dash-view-offres" class="dash-view dash-form-compact" data-dash-view="offres" hidden>
+                            <div class="dash-form-hero dash-panel dash-panel-full">
+                                <div class="dash-form-hero-inner">
+                                    <div>
+                                        <p class="dash-form-eyebrow">Onglet offres</p>
+                                        <h2 class="dash-form-hero-title">Pilotage de vos offres d'emploi</h2>
+                                        <p class="dash-form-hero-desc">Centralisez vos candidatures, les offres suivies, vos entretiens et vos alertes métiers. Passez de la veille à l'action sans quitter Academia.</p>
+                                        <div class="dash-form-hero-actions">
+                                            <a href="carriere.html" class="dash-btn dash-btn-primary dash-btn-as-link">Parcourir les offres</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dash-stats dash-stats-offres-six">
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Candidatures envoyées</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Entretiens à venir</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Offres en favori</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Alertes actives</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Profil complété</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">0</span><span class="dash-stat-label">Suggestions</span></div>
+                            </div>
+                            <p class="dash-stats-scroll-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-section-head">
+                                    <h2 class="dash-panel-title">Offres recommandées</h2>
+                                    <a href="carriere.html" class="dash-form-inline-link">Voir tout sur Carrière</a>
+                                </div>
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Filtres :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres des offres">
+                                            <button type="button" class="dash-form-chip is-active">Toutes</button>
+                                            <button type="button" class="dash-form-chip">CDI</button>
+                                            <button type="button" class="dash-form-chip">Stage / alternance</button>
+                                            <button type="button" class="dash-form-chip">Télétravail</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Intitulé</th>
+                                                <th>Entreprise</th>
+                                                <th>Lieu</th>
+                                                <th>Type</th>
+                                                <th>Publiée le</th>
+                                                <th>Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Chef de projet digital</td>
+                                                <td>Agence Nova</td>
+                                                <td>Paris (hybride)</td>
+                                                <td>CDI</td>
+                                                <td>18/03/2026</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-offre-detail-open" data-offre-title="Chef de projet digital" data-offre-entreprise="Agence Nova" data-offre-lieu="Paris (hybride)" data-offre-type="CDI" data-offre-date="18/03/2026" data-offre-desc="Pilotage de projets digitaux, coordination équipe et clients, outils de gestion de projet. Expérience 2 ans minimum souhaitée.">Détails</button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>UX designer junior</td>
+                                                <td>Studio Lumen</td>
+                                                <td>Lyon</td>
+                                                <td>CDD</td>
+                                                <td>12/03/2026</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-offre-detail-open" data-offre-title="UX designer junior" data-offre-entreprise="Studio Lumen" data-offre-lieu="Lyon" data-offre-type="CDD" data-offre-date="12/03/2026" data-offre-desc="Conception d'interfaces, tests utilisateurs, design system. Profil junior avec portfolio attendu.">Détails</button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-section-head">
+                                    <h2 class="dash-panel-title">Mes candidatures</h2>
+                                    <div class="dash-form-section-head-actions">
+                                        <button type="button" class="dash-btn dash-btn-primary dash-btn-as-link dash-form-delete-btn" id="dash-clear-offres-candidatures-btn"><span class="dash-form-delete-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3H15M4 7H20M18.2 7L17.56 17.01C17.46 18.37 16.32 19.43 14.95 19.43H9.05C7.68 19.43 6.54 18.37 6.44 17.01L5.8 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.5 11V15.2M13.5 11V15.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>Tout supprimer</span></button>
+                                    </div>
+                                </div>
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Statut :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres candidatures emploi">
+                                            <button type="button" class="dash-form-chip is-active">Toutes</button>
+                                            <button type="button" class="dash-form-chip">En cours</button>
+                                            <button type="button" class="dash-form-chip">Entretien</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Offre</th>
+                                                <th>Employeur</th>
+                                                <th>Envoyée le</th>
+                                                <th>Étape</th>
+                                                <th>Statut</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="dash-offres-candidatures-tbody">
+                                            <tr>
+                                                <td>Product owner (fintech)</td>
+                                                <td>PayFlow SA</td>
+                                                <td>02/03/2026</td>
+                                                <td>Entretien RH</td>
+                                                <td><span class="dash-pill dash-pill-wait">En attente</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Développeur front-end</td>
+                                                <td>Tech Academy</td>
+                                                <td>24/02/2026</td>
+                                                <td>Étude du CV</td>
+                                                <td><span class="dash-pill dash-pill-ok">Short list</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Entretiens</h2>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date et heure</th>
+                                                <th>Poste / offre</th>
+                                                <th>Lieu ou visio</th>
+                                                <th>Fiche de préparation</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>28/03/2026, 10 h 00</td>
+                                                <td>Product owner (fintech)</td>
+                                                <td>Visioconférence (Teams)</td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-entretien-fiche-open" data-fiche-poste="Product owner (fintech)" data-fiche-datetime="28/03/2026, 10 h 00" data-fiche-lieu="Visioconférence (Teams)" data-fiche-contenu="Ordre du jour indicatif : accueil RH, entretien avec un lead produit, questions libres. Préparez un pitch court (2 min), des exemples de backlog ou de priorisation, et les liens vers vos réalisations si vous en avez.">Ouvrir la fiche</button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Alertes offres</h2>
+                                <ul class="dash-form-alerts">
+                                    <li>Nouvelles offres « chef de projet » dans votre région (12 cette semaine).</li>
+                                    <li>Rappel : complétez votre expérience sur le profil pour de meilleures suggestions.</li>
+                                </ul>
+                            </section>
+                        </div>
+
+                        <!-- #dash-view-alertes -->
+                        <div id="dash-view-alertes" class="dash-view dash-form-compact" data-dash-view="alertes" hidden>
+                            <div class="dash-form-hero dash-panel dash-panel-full">
+                                <div class="dash-form-hero-inner">
+                                    <div>
+                                        <p class="dash-form-eyebrow">Onglet alertes</p>
+                                        <h2 class="dash-form-hero-title">Centre de notifications intelligentes</h2>
+                                        <p class="dash-form-hero-desc">Centralisez vos alertes, traitez les urgences et suivez vos échéances clés.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dash-stats dash-stats-alertes-six">
+                                <div class="dash-stat-card"><span class="dash-stat-value">9</span><span class="dash-stat-label">Alertes actives</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">2</span><span class="dash-stat-label">Priorité critique</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">3</span><span class="dash-stat-label">Échéances &lt; 72 h</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">4</span><span class="dash-stat-label">Non lues</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">6</span><span class="dash-stat-label">Actions recommandées</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">1</span><span class="dash-stat-label">Blocage à lever</span></div>
+                            </div>
+                            <p class="dash-stats-scroll-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Filtrer :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres alertes">
+                                            <button type="button" class="dash-form-chip is-active">Toutes</button>
+                                            <button type="button" class="dash-form-chip">Priorité haute</button>
+                                            <button type="button" class="dash-form-chip">Non lues</button>
+                                            <button type="button" class="dash-form-chip">Échéances proches</button>
+                                        </div>
+                                        <button type="button" class="dash-btn dash-btn-ghost dash-alertes-refresh-btn" id="dash-alertes-refresh-btn">Actualiser la page</button>
+                                    </div>
+                                    <p class="dash-form-toolbar-note">Astuce : commencez par les alertes haute priorité, puis traitez les échéances de la semaine.</p>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Flux prioritaire</h2>
+                                <p class="dash-form-subdesc">Les alertes ci-dessous sont triées par impact et proximité d'échéance. Traitez-les dans l'ordre pour éviter les blocages.</p>
+                                <ul class="dash-alertes-priority-list">
+                                    <li class="dash-alertes-priority-item">
+                                        <div class="dash-alertes-priority-top">
+                                            <span class="dash-pill">Important</span>
+                                            <span class="dash-alertes-priority-source">Concours</span>
+                                            <span class="dash-alertes-priority-deadline">Échéance : +1 jour</span>
+                                        </div>
+                                        <h3 class="dash-alertes-priority-title">Convocation d'épreuve disponible</h3>
+                                        <p class="dash-alertes-priority-text">Votre convocation est prête. Sans téléchargement, vous risquez un retard le jour de l'épreuve.</p>
+                                        <p class="dash-alertes-priority-action"><strong>Action attendue :</strong> Télécharger la convocation et vérifier centre, horaire et pièce d'identité.</p>
+                                    </li>
+                                    <li class="dash-alertes-priority-item">
+                                        <div class="dash-alertes-priority-top">
+                                            <span class="dash-pill">Important</span>
+                                            <span class="dash-alertes-priority-source">Offres</span>
+                                            <span class="dash-alertes-priority-deadline">Échéance : demain 10 h</span>
+                                        </div>
+                                        <h3 class="dash-alertes-priority-title">Entretien RH planifié</h3>
+                                        <p class="dash-alertes-priority-text">L'entretien Product Owner est confirmé en visioconférence.</p>
+                                        <p class="dash-alertes-priority-action"><strong>Action attendue :</strong> Tester le lien visio, préparer pitch de 2 minutes et questions de fin d'entretien.</p>
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Journal des alertes</h2>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Source</th>
+                                                <th>Type</th>
+                                                <th>Message</th>
+                                                <th>État</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>26/03/2026, 18 h 05</td>
+                                                <td>Offres</td>
+                                                <td>Rappel entretien</td>
+                                                <td>Entretien Product Owner prévu le 28/03 à 10 h 00.</td>
+                                                <td><span class="dash-pill dash-pill-ok">Lu</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>25/03/2026, 12 h 40</td>
+                                                <td>Concours</td>
+                                                <td>Nouvelle convocation</td>
+                                                <td>Convocation générée, téléchargement recommandé avant le 28/03.</td>
+                                                <td><span class="dash-pill dash-pill-ok">Lu</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td>24/03/2026, 08 h 55</td>
+                                                <td>Formations</td>
+                                                <td>Session disponible</td>
+                                                <td>Nouveau créneau atelier CV international.</td>
+                                                <td><span class="dash-pill">Archivée</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Paramètres de réception</h2>
+                                <div class="dash-alertes-settings">
+                                    <div class="dash-alertes-setting-item">
+                                        <h3 class="dash-form-subtitle">Canaux</h3>
+                                        <p class="dash-form-subdesc">Email activé, notifications in-app activées, SMS désactivé.</p>
+                                    </div>
+                                    <div class="dash-alertes-setting-item">
+                                        <h3 class="dash-form-subtitle">Fréquence</h3>
+                                        <p class="dash-form-subdesc">Temps réel pour priorité haute, digest quotidien pour le reste.</p>
+                                    </div>
+                                    <div class="dash-alertes-setting-item">
+                                        <h3 class="dash-form-subtitle">Plages de silence</h3>
+                                        <p class="dash-form-subdesc">Aucune notification entre 22 h et 7 h, sauf urgences bloquantes.</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+
+                        <!-- #dash-view-favoris -->
+                        <div id="dash-view-favoris" class="dash-view dash-form-compact" data-dash-view="favoris" hidden>
+                            <div class="dash-form-hero dash-panel dash-panel-full">
+                                <div class="dash-form-hero-inner">
+                                    <div>
+                                        <p class="dash-form-eyebrow">Onglet favoris</p>
+                                        <h2 class="dash-form-hero-title">Bibliothèque de vos contenus favoris</h2>
+                                        <p class="dash-form-hero-desc">Retrouvez rapidement les formations, offres et concours que vous souhaitez suivre de près.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dash-stats dash-stats-favoris-six">
+                                <div class="dash-stat-card"><span class="dash-stat-value">18</span><span class="dash-stat-label">Favoris totaux</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">6</span><span class="dash-stat-label">Formations</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">5</span><span class="dash-stat-label">Offres</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">3</span><span class="dash-stat-label">Concours</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">4</span><span class="dash-stat-label">Ajouts cette semaine</span></div>
+                            </div>
+                            <p class="dash-stats-scroll-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                            <section class="dash-panel dash-panel-full">
+                                <div class="dash-form-toolbar">
+                                    <div class="dash-form-toolbar-row">
+                                        <span class="dash-form-toolbar-label">Filtrer :</span>
+                                        <div class="dash-form-chips" role="group" aria-label="Filtres favoris">
+                                            <button type="button" class="dash-form-chip is-active">Tous</button>
+                                            <button type="button" class="dash-form-chip">Formations</button>
+                                            <button type="button" class="dash-form-chip">Offres</button>
+                                            <button type="button" class="dash-form-chip">Concours</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full">
+                                <h2 class="dash-panel-title">Liste détaillée des favoris</h2>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table dash-favoris-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Type</th>
+                                                <th>Intitulé</th>
+                                                <th>Statut favori</th>
+                                                <th>Date d'ajout</th>
+                                                <th>Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="dash-favoris-tbody">
+                                            <tr>
+                                                <td>Formation</td>
+                                                <td>Master UX International</td>
+                                                <td><span class="dash-pill dash-pill-ok">Ajouté en favori</span></td>
+                                                <td>21/03/2026, 09 h 18</td>
+                                                <td><div class="dash-favoris-actions-row"><a href="formation_details.html" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-btn-as-link">Ouvrir</a><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-favori-remove-btn">Retirer</button></div></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Offre</td>
+                                                <td>Product Owner (Fintech)</td>
+                                                <td><span class="dash-pill dash-pill-ok">Ajouté en favori</span></td>
+                                                <td>22/03/2026, 14 h 42</td>
+                                                <td><div class="dash-favoris-actions-row"><a href="carriere.html" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-btn-as-link">Ouvrir</a><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-favori-remove-btn">Retirer</button></div></td>
+                                            </tr>
+                                            <tr>
+                                                <td>Concours</td>
+                                                <td>Concours Administratif 2026</td>
+                                                <td><span class="dash-pill dash-pill-ok">Ajouté en favori</span></td>
+                                                <td>23/03/2026, 11 h 05</td>
+                                                <td><div class="dash-favoris-actions-row"><a href="concours_details.html" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-btn-as-link">Ouvrir</a><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn dash-favori-remove-btn">Retirer</button></div></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+                        </div>
+
+                        <!-- #dash-view-abonnement -->
+                        <div id="dash-view-abonnement" class="dash-view dash-form-compact" data-dash-view="abonnement" hidden>
+                            <div class="dash-form-hero dash-panel dash-panel-full">
+                                <div class="dash-form-hero-inner">
+                                    <div>
+                                        <p class="dash-form-eyebrow">Onglet abonnement</p>
+                                        <h2 class="dash-form-hero-title">Gestion de votre abonnement</h2>
+                                        <p class="dash-form-hero-desc">Suivez votre plan actif, vos prochaines échéances, votre historique de paiement et vos options de renouvellement.</p>
+                                        <div class="dash-form-hero-actions">
+                                            <a href="abonnement.html" class="dash-btn dash-btn-primary dash-btn-as-link">Voir toutes les offres</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dash-stats dash-stats-abonnement-six" aria-label="Synthèse abonnement">
+                                <div class="dash-stat-card"><span class="dash-stat-value">Plan Premium</span><span class="dash-stat-label">Forfait actif</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">Actif</span><span class="dash-stat-label">Statut</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">12/04/2026</span><span class="dash-stat-label">Renouvellement</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">19 000 FCFA</span><span class="dash-stat-label">Montant mensuel</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">Carte</span><span class="dash-stat-label">Mode de paiement</span></div>
+                                <div class="dash-stat-card"><span class="dash-stat-value">7</span><span class="dash-stat-label">Jours restants</span></div>
+                            </div>
+                            <p class="dash-stats-scroll-indicator" aria-hidden="true">Faites défiler vers la droite pour voir toutes les statistiques →</p>
+
+                            <section class="dash-panel dash-panel-full" aria-labelledby="dash-abo-billing-title">
+                                <h2 class="dash-panel-title" id="dash-abo-billing-title">Résumé de facturation</h2>
+                                <p class="dash-form-subdesc">Filtres par période et PDF des reçus : à connecter (API).</p>
+                                <div class="dash-table-wrap dash-table-wrap-mobile">
+                                    <table class="dash-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Date</th>
+                                                <th>Libellé</th>
+                                                <th>Montant</th>
+                                                <th>Statut</th>
+                                                <th>Reçu</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>12/03/2026</td>
+                                                <td>Abonnement Premium (mensuel)</td>
+                                                <td>19 000 FCFA</td>
+                                                <td><span class="dash-pill dash-pill-ok">Payé</span></td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn" disabled>Télécharger</button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>12/02/2026</td>
+                                                <td>Abonnement Premium (mensuel)</td>
+                                                <td>19 000 FCFA</td>
+                                                <td><span class="dash-pill dash-pill-ok">Payé</span></td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn" disabled>Télécharger</button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>12/01/2026</td>
+                                                <td>Abonnement Premium (mensuel)</td>
+                                                <td>19 000 FCFA</td>
+                                                <td><span class="dash-pill dash-pill-ok">Payé</span></td>
+                                                <td><button type="button" class="dash-btn dash-btn-ghost dash-form-cert-btn" disabled>Télécharger</button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+
+                            <section class="dash-panel dash-panel-full" aria-labelledby="dash-abo-options-title">
+                                <h2 class="dash-panel-title" id="dash-abo-options-title">Options d’abonnement</h2>
+                                <div class="dash-abonnement-grid">
+                                    <div class="dash-abonnement-card">
+                                        <h3 class="dash-form-subtitle">Renouvellement</h3>
+                                        <p class="dash-form-subdesc">Votre abonnement se renouvelle automatiquement le 12/04/2026.</p>
+                                        <button type="button" class="dash-btn dash-btn-ghost" disabled>Gérer le renouvellement</button>
+                                    </div>
+                                    <div class="dash-abonnement-card">
+                                        <h3 class="dash-form-subtitle">Moyen de paiement</h3>
+                                        <p class="dash-form-subdesc">Carte Visa se terminant par •••• 2421.</p>
+                                        <button type="button" class="dash-btn dash-btn-ghost" disabled>Mettre à jour</button>
+                                    </div>
+                                    <div class="dash-abonnement-card">
+                                        <h3 class="dash-form-subtitle">Changer de plan</h3>
+                                        <p class="dash-form-subdesc">Comparez les options et faites évoluer votre formule.</p>
+                                        <a href="abonnement.html" class="dash-btn dash-btn-ghost dash-btn-as-link">Voir les plans</a>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Modales : intérêts, PDF, offre, entretien, déconnexion -->
+    <div class="configuration-interest-modal-overlay" id="configuration-interest-modal-overlay" aria-hidden="true">
+        <div class="configuration-interest-modal" role="dialog" aria-modal="true" aria-labelledby="configuration-interest-modal-title">
+            <div class="configuration-interest-modal-head">
+                <h3 id="configuration-interest-modal-title">Tous les centres d'intérêt</h3>
+                <div class="configuration-interest-modal-actions">
+                    <button type="button" class="configuration-interest-modal-save" id="configuration-interest-modal-save">Enregistrer</button>
+                    <button type="button" class="configuration-interest-modal-close" id="configuration-interest-modal-close" aria-label="Fermer">Fermer</button>
+                </div>
+            </div>
+            <p class="configuration-interest-modal-note" id="configuration-interest-modal-note">Sélectionnez jusqu'à 10 centres d'intérêt.</p>
+            <div class="configuration-interest-modal-scroll">
+                <div class="configuration-interest-modal-list" id="configuration-interest-modal-list" role="group" aria-label="Liste complète des centres d'intérêt"></div>
+            </div>
+            <p class="configuration-interest-modal-scroll-hint" aria-hidden="true">Defilez pour voir plus</p>
+        </div>
+    </div>
+    <div class="dash-modal-overlay" id="dash-pdf-request-modal" aria-hidden="true">
+        <div class="dash-modal" role="dialog" aria-modal="true" aria-labelledby="dash-pdf-modal-title">
+            <div class="dash-modal-head">
+                <h3 id="dash-pdf-modal-title">Demande de certificat PDF</h3>
+                <button type="button" class="dash-modal-close" id="dash-pdf-modal-close" aria-label="Fermer">Fermer</button>
+            </div>
+            <p class="dash-modal-note">Envoyez une demande à l'établissement pour recevoir votre certificat PDF.</p>
+            <label class="dash-modal-field">
+                <span>Etablissement</span>
+                <select id="dash-pdf-establishment">
+                    <option value="">Choisir un établissement</option>
+                    <option>Academia Labs</option>
+                    <option>Design School Hub</option>
+                    <option>Global Language Center</option>
+                </select>
+            </label>
+            <label class="dash-modal-field">
+                <span>Objet</span>
+                <input type="text" value="Demande de certificat PDF" id="dash-pdf-subject">
+            </label>
+            <label class="dash-modal-field">
+                <span>Message</span>
+                <textarea id="dash-pdf-message" rows="4">Bonjour, je souhaite recevoir mon certificat en PDF. Merci.</textarea>
+            </label>
+            <div class="dash-modal-actions">
+                <button type="button" class="dash-btn dash-btn-primary" id="dash-pdf-send-btn">Envoyer la demande</button>
+            </div>
+        </div>
+    </div>
+    <div class="dash-modal-overlay" id="dash-offre-detail-modal" aria-hidden="true">
+        <div class="dash-modal dash-modal-detail" role="dialog" aria-modal="true" aria-labelledby="dash-offre-detail-modal-title">
+            <div class="dash-modal-head">
+                <h3 id="dash-offre-detail-modal-title">Détail de l’offre</h3>
+                <button type="button" class="dash-modal-close" id="dash-offre-detail-modal-close" aria-label="Fermer">Fermer</button>
+            </div>
+            <p class="dash-modal-note">Informations synthétiques de l’offre sélectionnée.</p>
+            <dl class="dash-modal-kv-dl">
+                <div><dt>Intitulé</dt><dd id="dash-offre-detail-title">—</dd></div>
+                <div><dt>Entreprise</dt><dd id="dash-offre-detail-entreprise">—</dd></div>
+                <div><dt>Lieu</dt><dd id="dash-offre-detail-lieu">—</dd></div>
+                <div><dt>Type de contrat</dt><dd id="dash-offre-detail-type">—</dd></div>
+                <div><dt>Publiée le</dt><dd id="dash-offre-detail-date">—</dd></div>
+                <div class="dash-modal-kv-long"><dt>Description</dt><dd id="dash-offre-detail-desc">—</dd></div>
+            </dl>
+            <div class="dash-modal-actions dash-offre-detail-actions">
+                <a href="carriere.html" class="dash-btn dash-btn-primary dash-btn-as-link">Voir sur Carrière</a>
+            </div>
+        </div>
+    </div>
+    <div class="dash-modal-overlay" id="dash-logout-modal" aria-hidden="true">
+        <div class="dash-modal" role="dialog" aria-modal="true" aria-labelledby="dash-logout-modal-title">
+            <div class="dash-modal-head">
+                <h3 id="dash-logout-modal-title">Se déconnecter</h3>
+                <button type="button" class="dash-modal-close" id="dash-logout-modal-close" aria-label="Fermer">Fermer</button>
+            </div>
+            <p class="dash-modal-note">Indiquez le motif de votre déconnexion (optionnel).</p>
+            <label class="dash-modal-field">
+                <span>Motif</span>
+                <select id="dash-logout-reason">
+                    <option value="">Choisir un motif</option>
+                    <option>Je change de compte</option>
+                    <option>Je termine ma session</option>
+                    <option>Problème technique</option>
+                    <option>Autre</option>
+                </select>
+            </label>
+            <label class="dash-modal-field">
+                <span>Commentaire</span>
+                <textarea id="dash-logout-note" rows="3" placeholder="(Facultatif)"></textarea>
+            </label>
+            <div class="dash-modal-actions" style="gap:8px">
+                <button type="button" class="dash-btn dash-btn-ghost" id="dash-logout-cancel-btn">Annuler</button>
+                <button type="button" class="dash-btn dash-btn-primary" id="dash-logout-confirm-btn">Se déconnecter</button>
+            </div>
+        </div>
+    </div>
+    <div class="dash-modal-overlay" id="dash-entretien-fiche-modal" aria-hidden="true">
+        <div class="dash-modal dash-modal-detail" role="dialog" aria-modal="true" aria-labelledby="dash-entretien-fiche-modal-title">
+            <div class="dash-modal-head">
+                <h3 id="dash-entretien-fiche-modal-title">Fiche de préparation</h3>
+                <button type="button" class="dash-modal-close" id="dash-entretien-fiche-modal-close" aria-label="Fermer">Fermer</button>
+            </div>
+            <p class="dash-modal-note">Récapitulatif pour votre prochain entretien.</p>
+            <dl class="dash-modal-kv-dl">
+                <div><dt>Date et heure</dt><dd id="dash-entretien-fiche-datetime">—</dd></div>
+                <div><dt>Poste / offre</dt><dd id="dash-entretien-fiche-poste">—</dd></div>
+                <div><dt>Lieu ou visio</dt><dd id="dash-entretien-fiche-lieu">—</dd></div>
+                <div class="dash-modal-kv-long"><dt>À préparer</dt><dd id="dash-entretien-fiche-contenu">—</dd></div>
+            </dl>
+        </div>
+    </div>
+
+    <svg style="display:none" aria-hidden="true">
+        <symbol id="arrow-icon" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+    <!-- ========== FIN SECTION CONFIGURATION ========== -->
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="#">Expert</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Soutien</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Retours et <br> remboursements</a></li>
+                        <li><a href="#">Réduction Étudiants</a></li>
+                        <li><a href="#">Academia TEAM</a></li>
+                        <li><a href="#">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions <br> générales</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+
+    <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Remonter en haut" hidden>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5l-7 7m7-7l7 7M12 5v14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="assets/js/Dashboard_recherche.js?v=7"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

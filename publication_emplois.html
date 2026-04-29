@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publier une offre d'emploi — Academia · Formation</title>
+    <meta name="description" content="Publiez une offre d'emploi sur Academia : visibilité auprès des talents, candidature simplifiée et mise en ligne après vérification.">
+    <meta name="keywords" content="publication emploi, publier une offre, recrutement, carrière, stage, CDI, CDD, freelance, Academia, formation, Afrique, remote">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/publication_emplois.html">
+    <meta property="og:title" content="Publier une offre d'emploi — Academia · Formation">
+    <meta property="og:description" content="Diffusez une offre d'emploi sur Academia : visibilité auprès des talents et mise en ligne après vérification.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academia — Publier une offre d'emploi">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Formation">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/publication_emplois.css">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li>
+                    <a href="formations.html" class="nav-link-with-badge">
+                        Formations
+                        <span class="nav-notif-badge" aria-label="Plus de 700 formations">+700</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="concours.html" class="nav-link-with-badge nav-link-with-badge-infos">
+                        Concours
+                        <span class="nav-notif-badge" aria-label="3 notifications">3</span>
+                    </a>
+                </li>
+                <li><a href="abonnement.html">Abonnement</a></li>
+                <li>
+                    <a href="carriere.html" class="nav-link-with-badge nav-link-with-badge-career">
+                        Carrière
+                        <span class="nav-notif-badge nav-notif-badge-career" aria-label="Plus de 10 offres">+10 offres</span>
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right-actions">
+                <button type="button" class="language-btn" aria-label="Changer la langue">
+                    <img src="assets/images/index/translate.svg" alt="Langue" class="language-icon" loading="lazy" decoding="async">
+                </button>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Créer un compte</span>
+                    <span class="arrow-circle-btn">
+                        <img src="assets/images/svg/fleche boutton.svg" alt="Flèche" class="arrow-icon">
+                    </span>
+                </a>
+            </div>
+            <div class="mobile-icons">
+                <a href="https://www.linkedin.com/" class="linkedin-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (ouvre un nouvel onglet)">
+                    <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="linkedin-img">
+                </a>
+                <button class="menu-toggle" aria-label="Menu">
+                    <img src="assets/images/svg/menu burger.svg" alt="Menu" class="menu-icon">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <!-- ========== DÉBUT SECTION FORMULAIRE PUBLICATION EMPLOIS ========== -->
+    <section class="publication-form-section">
+        <div class="publication-form-container">
+            <div class="publication-form-header">
+                <h1 class="publication-form-title">Publier une offre d’emploi</h1>
+                <p class="publication-form-subtitle">Indiquez le profil de recruteur pour créer votre annonce</p>
+                <button type="button" class="publication-form-help-btn" id="helpBtn">
+                    <img src="assets/images/publication fomation/livre.svg" alt="" class="publication-form-help-btn-icon" width="20" height="20" loading="lazy">
+                    Besoin d’aide ?
+                </button>
+            </div>
+            <div class="publication-form-choice" id="publicationFormChoice">
+                <h2 class="publication-form-choice-title">Qui recrute ?</h2>
+                <p class="publication-form-choice-subtitle">Entreprise, organisation ou établissement : le parcours s’adapte légèrement à votre contexte.</p>
+                <div class="publication-form-choice-options">
+                    <button type="button" class="publication-form-choice-option" data-entity="organisation" aria-label="Offre publiée par une entreprise ou organisation">
+                        <span class="publication-form-choice-option-icon" aria-hidden="true">
+                            <img src="assets/images/publication fomation/maison.svg" alt="" width="24" height="24" loading="lazy">
+                        </span>
+                        <span class="publication-form-choice-option-text">Entreprise / Organisation</span>
+                        <svg class="publication-form-choice-option-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                    <div class="publication-form-choice-divider"></div>
+                    <button type="button" class="publication-form-choice-option" data-entity="institution" aria-label="Offre publiée par une école, université ou association">
+                        <span class="publication-form-choice-option-icon" aria-hidden="true">
+                            <img src="assets/images/publication fomation/universite.svg" alt="" width="24" height="24" loading="lazy">
+                        </span>
+                        <span class="publication-form-choice-option-text">École, université ou association</span>
+                        <svg class="publication-form-choice-option-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                </div>
+            </div>
+            <div class="publication-form-choice publication-form-choice-step2" id="publicationFormChoiceStep2" hidden>
+                <button type="button" class="publication-form-back-btn" id="publicationBackBtn" aria-label="Retour au choix du type d’organisateur">
+                    <svg class="publication-form-back-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    <span class="publication-form-back-text">Retour</span>
+                </button>
+                <h2 class="publication-form-choice-title" id="publicationStep2Title">Créez une nouvelle annonce</h2>
+                <div class="publication-form-choice-options">
+                    <button type="button" class="publication-form-choice-option" id="createNewAnnounceBtn" aria-label="Créer une nouvelle annonce d’emploi">
+                        <span class="publication-form-choice-option-icon" aria-hidden="true">
+                            <img src="assets/images/publication fomation/publication.svg" alt="" width="24" height="24" loading="lazy">
+                        </span>
+                        <span class="publication-form-choice-option-text">Créer une nouvelle annonce</span>
+                        <svg class="publication-form-choice-option-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                </div>
+            </div>
+            <!-- Étape 1 : présentation (alignée sur emplois/details_emplois : poste, entreprise, visuel, aperçu) -->
+            <div class="publication-form-step-block" id="publicationFormStep1" hidden>
+                <button type="button" class="publication-form-back-btn" id="publicationStep1BackBtn" aria-label="Retour">
+                    <svg class="publication-form-back-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    <span class="publication-form-back-text">Retour</span>
+                </button>
+                <div class="publication-form-step-header">
+                    <span class="publication-form-step-badge">Étape 1</span>
+                    <h2 class="publication-form-step-title" id="publicationStep1Title">Présentez votre offre</h2>
+                    <p class="publication-form-step-desc">Poste, entreprise et visuel — comme sur les cartes et la fiche détail.</p>
+                </div>
+                <div class="publication-form-step-content" id="publicationStep1Content">
+                    <div class="publication-form-field">
+                        <label for="emploiPoste" class="publication-form-label">Intitulé du poste <span class="required">*</span></label>
+                        <input type="text" id="emploiPoste" name="emploiPoste" class="publication-form-input" placeholder="Ex. : Concepteur principal" required maxlength="200" autocomplete="off">
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiEntreprise" class="publication-form-label">Nom de l’entreprise / structure <span class="required">*</span></label>
+                        <input type="text" id="emploiEntreprise" name="emploiEntreprise" class="publication-form-input" placeholder="Ex. : Limesharp" maxlength="120" required autocomplete="organization">
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiLogo" class="publication-form-label">Logo de l’entreprise (visuel de la carte) <span class="required">*</span></label>
+                        <div class="publication-form-banner-alert" role="alert">
+                            <span class="publication-form-banner-alert-icon" aria-hidden="true">!</span>
+                            <p class="publication-form-banner-alert-text">Préférez un logo lisible et centré. Évitez les visuels avec beaucoup de texte.</p>
+                        </div>
+                        <div class="publication-form-file-wrapper" id="emploiLogoWrapper">
+                            <input type="file" id="emploiLogo" name="emploiLogo" class="publication-form-file-input" accept="image/*" required>
+                            <label for="emploiLogo" class="publication-form-file-label" id="emploiLogoLabel">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                <span>Télécharger une image</span>
+                            </label>
+                            <div class="publication-form-file-preview" id="emploiLogoPreview"></div>
+                        </div>
+                        <small class="publication-form-hint">Formats : PNG/JPG. Le logo sera utilisé sur la carte de l’offre.</small>
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiAccroche" class="publication-form-label">Accroche (optionnel)</label>
+                        <input type="text" id="emploiAccroche" name="emploiAccroche" class="publication-form-input" placeholder="Ex. : Profil senior pour piloter le design système" maxlength="180">
+                        <small class="publication-form-hint">Courte phrase affichée dans l’entête de la fiche (optionnel).</small>
+                    </div>
+                    <div class="publication-form-step-actions">
+                        <button type="button" class="publication-form-btn-next" id="publicationStep1NextBtn">Suivant</button>
+                    </div>
+                </div>
+                <div class="publication-form-step-transition" id="publicationStep1Transition" hidden>
+                    <div class="publication-form-step-transition-inner">
+                        <img src="assets/images/publication fomation/book animer.gif" alt="" class="publication-form-step-transition-icon" width="80" height="80">
+                        <p class="publication-form-step-transition-message" id="publicationStepTransitionMessage">Parfait — complétez maintenant les informations clés (domaine, emplacement, contrat, clôture, site web).</p>
+                        <button type="button" class="publication-form-btn-continue" id="publicationStepContinueBtn">
+                            <img src="assets/images/publication fomation/publication.svg" alt="" class="publication-form-btn-continue-icon" width="20" height="20">
+                            <span>Continuer</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Étape 2 : méta (clôture, domaine, emplacement, type de contrat, site web) -->
+            <div class="publication-form-step-block" id="publicationFormStep2" hidden>
+                <button type="button" class="publication-form-back-btn" id="publicationStep2BackBtn" aria-label="Retour">
+                    <svg class="publication-form-back-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    <span class="publication-form-back-text">Retour</span>
+                </button>
+                <div class="publication-form-step-header">
+                    <span class="publication-form-step-badge">Étape 2</span>
+                    <h2 class="publication-form-step-title" id="publicationStep2BlockTitle">Détails clés de l’offre</h2>
+                    <p class="publication-form-step-desc">Informations affichées sur la fiche détail : clôture, domaine, emplacement, type de contrat et site web.</p>
+                </div>
+                <div class="publication-form-step-content" id="publicationStep2Content">
+                    <div class="publication-form-field">
+                        <label for="emploiCloture" class="publication-form-label">Clôture des candidatures <span class="required">*</span></label>
+                        <input type="date" id="emploiCloture" name="emploiCloture" class="publication-form-input" required>
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiDomaine" class="publication-form-label">Domaine <span class="required">*</span></label>
+                        <input type="text" id="emploiDomaine" name="emploiDomaine" class="publication-form-input" placeholder="Ex. : Design, Développement, Marketing…" maxlength="80" required>
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiEmplacement" class="publication-form-label">Emplacement (pays) <span class="required">*</span></label>
+                        <input type="text" id="emploiEmplacement" name="emploiEmplacement" class="publication-form-input" placeholder="Ex. : Royaume-Uni, France, Sénégal…" maxlength="80" required autocomplete="country-name">
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiContrat" class="publication-form-label">Type de contrat <span class="required">*</span></label>
+                        <select id="emploiContrat" name="emploiContrat" class="publication-form-select" required>
+                            <option value="">Sélectionnez</option>
+                            <option value="cdi">CDI</option>
+                            <option value="cdd">CDD</option>
+                            <option value="stage">Stage</option>
+                            <option value="freelance">Freelance</option>
+                            <option value="interim">Intérim</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiSiteWeb" class="publication-form-label">Site web (lien entreprise / offre) <span class="required">*</span></label>
+                        <input type="url" id="emploiSiteWeb" name="emploiSiteWeb" class="publication-form-input" placeholder="https://…" required inputmode="url" autocapitalize="none">
+                        <small class="publication-form-hint">Le lien « Site web » visible sur la fiche détail.</small>
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiWorkMode" class="publication-form-label">Modalité de travail <span class="required">*</span></label>
+                        <select id="emploiWorkMode" name="emploiWorkMode" class="publication-form-select" required>
+                            <option value="">Sélectionnez</option>
+                            <option value="presentiel">Présentiel</option>
+                            <option value="hybride">Hybride</option>
+                            <option value="remote">Télétravail (remote)</option>
+                        </select>
+                    </div>
+                    <div class="publication-form-field" id="emploiLieuField">
+                        <label for="emploiLieuDetail" class="publication-form-label">Précisions (ville, quartier…)</label>
+                        <input type="text" id="emploiLieuDetail" name="emploiLieuDetail" class="publication-form-input" placeholder="Ex. : Londres, Dakar, Abidjan…" maxlength="150">
+                    </div>
+                    <div class="publication-form-step-actions">
+                        <button type="button" class="publication-form-btn-next" id="publicationStep2NextBtn">Suivant</button>
+                    </div>
+                </div>
+                <div class="publication-form-step-transition" id="publicationStep2Transition" hidden>
+                    <div class="publication-form-step-transition-inner">
+                        <img src="assets/images/publication fomation/projet.gif" alt="" class="publication-form-step-transition-icon" width="80" height="80">
+                        <p class="publication-form-step-transition-message">Décrivez maintenant la description détaillée et le processus de recrutement (optionnel).</p>
+                        <button type="button" class="publication-form-btn-continue" id="publicationStep2ContinueBtn">
+                            <img src="assets/images/publication fomation/publication.svg" alt="" class="publication-form-btn-continue-icon" width="20" height="20">
+                            <span>Continuer</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Étape 3 : description détaillée + processus (optionnel) -->
+            <div class="publication-form-step-block" id="publicationFormStep3" hidden>
+                <button type="button" class="publication-form-back-btn" id="publicationStep3BackBtn" aria-label="Retour">
+                    <svg class="publication-form-back-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    <span class="publication-form-back-text">Retour</span>
+                </button>
+                <div class="publication-form-step-header">
+                    <span class="publication-form-step-badge">Étape 3</span>
+                    <h2 class="publication-form-step-title" id="publicationStep3Title">Description détaillée</h2>
+                    <p class="publication-form-step-desc" id="publicationStep3Desc">Ajoutez une introduction, les missions, et (optionnel) un processus de recrutement en plusieurs étapes.</p>
+                </div>
+                <div class="publication-form-step-content" id="publicationStep3Content">
+                    <div class="publication-form-field">
+                        <h3 class="publication-form-section-title" id="publicationStep3AdmissionIntroTitle">Texte d’introduction (optionnel)</h3>
+                        <textarea id="emploiIntro" name="emploiIntro" class="publication-form-textarea" placeholder="Une courte introduction au-dessus de la description (optionnel)…" rows="2" maxlength="500"></textarea>
+                    </div>
+                    <div class="publication-form-field">
+                        <label for="emploiMissions" class="publication-form-label">Missions principales</label>
+                        <textarea id="emploiMissions" name="emploiMissions" class="publication-form-textarea" placeholder="Responsabilités, objectifs, livrables (un point par ligne si possible)…" rows="5" maxlength="2000"></textarea>
+                    </div>
+                    <div class="publication-form-field">
+                        <label class="publication-form-label" for="emploiProcessusEnabled">Processus de recrutement</label>
+                        <label class="publication-form-inline-option">
+                            <input type="checkbox" id="emploiProcessusEnabled" name="emploiProcessusEnabled" value="1" autocomplete="off">
+                            <span>Ajouter un processus de recrutement</span>
+                        </label>
+                        <small class="publication-form-hint">Activez pour ajouter une ou plusieurs étapes (ex. : entretien RH, test, entretien final).</small>
+                        <div class="publication-form-cohorts publication-form-max-students-wrap" id="publicationFormEmploiProcessWrap" hidden>
+                            <div class="publication-form-cohort-item" data-process="1">
+                                <div class="publication-form-cohort-item-head">
+                                    <span class="publication-form-cohort-item-label">Étape 1</span>
+                                    <button type="button" class="publication-form-faq-remove" data-process-remove="1" aria-label="Supprimer cette étape">×</button>
+                                </div>
+                                <div class="publication-form-field">
+                                    <label for="emploiProcessStep1" class="publication-form-label">Description</label>
+                                    <input type="text" id="emploiProcessStep1" name="emploiProcessStep1" class="publication-form-input" placeholder="Ex. : Entretien RH (15 min)" maxlength="200">
+                                </div>
+                            </div>
+                            <div class="publication-form-cohort-item publication-form-cohort-item-hidden" data-process="2" hidden>
+                                <div class="publication-form-cohort-item-head">
+                                    <span class="publication-form-cohort-item-label">Étape 2</span>
+                                    <button type="button" class="publication-form-faq-remove" data-process-remove="2" aria-label="Supprimer cette étape">×</button>
+                                </div>
+                                <div class="publication-form-field">
+                                    <label for="emploiProcessStep2" class="publication-form-label">Description</label>
+                                    <input type="text" id="emploiProcessStep2" name="emploiProcessStep2" class="publication-form-input" maxlength="200">
+                                </div>
+                            </div>
+                            <div class="publication-form-cohort-item publication-form-cohort-item-hidden" data-process="3" hidden>
+                                <div class="publication-form-cohort-item-head">
+                                    <span class="publication-form-cohort-item-label">Étape 3</span>
+                                    <button type="button" class="publication-form-faq-remove" data-process-remove="3" aria-label="Supprimer cette étape">×</button>
+                                </div>
+                                <div class="publication-form-field">
+                                    <label for="emploiProcessStep3" class="publication-form-label">Description</label>
+                                    <input type="text" id="emploiProcessStep3" name="emploiProcessStep3" class="publication-form-input" maxlength="200">
+                                </div>
+                            </div>
+                            <div class="publication-form-cohort-item publication-form-cohort-item-hidden" data-process="4" hidden>
+                                <div class="publication-form-cohort-item-head">
+                                    <span class="publication-form-cohort-item-label">Étape 4</span>
+                                    <button type="button" class="publication-form-faq-remove" data-process-remove="4" aria-label="Supprimer cette étape">×</button>
+                                </div>
+                                <div class="publication-form-field">
+                                    <label for="emploiProcessStep4" class="publication-form-label">Description</label>
+                                    <input type="text" id="emploiProcessStep4" name="emploiProcessStep4" class="publication-form-input" maxlength="200">
+                                </div>
+                            </div>
+                            <div class="publication-form-cohort-item publication-form-cohort-item-hidden" data-process="5" hidden>
+                                <div class="publication-form-cohort-item-head">
+                                    <span class="publication-form-cohort-item-label">Étape 5</span>
+                                    <button type="button" class="publication-form-faq-remove" data-process-remove="5" aria-label="Supprimer cette étape">×</button>
+                                </div>
+                                <div class="publication-form-field">
+                                    <label for="emploiProcessStep5" class="publication-form-label">Description</label>
+                                    <input type="text" id="emploiProcessStep5" name="emploiProcessStep5" class="publication-form-input" maxlength="200">
+                                </div>
+                            </div>
+                            <div class="publication-form-cohort-item publication-form-cohort-item-hidden" data-process="6" hidden>
+                                <div class="publication-form-cohort-item-head">
+                                    <span class="publication-form-cohort-item-label">Étape 6</span>
+                                    <button type="button" class="publication-form-faq-remove" data-process-remove="6" aria-label="Supprimer cette étape">×</button>
+                                </div>
+                                <div class="publication-form-field">
+                                    <label for="emploiProcessStep6" class="publication-form-label">Description</label>
+                                    <input type="text" id="emploiProcessStep6" name="emploiProcessStep6" class="publication-form-input" maxlength="200">
+                                </div>
+                            </div>
+                            <div class="publication-form-cohort-add-wrap">
+                                <button type="button" class="publication-form-btn-add publication-form-cohort-add-btn" id="emploiProcessAddBtn" aria-label="Ajouter une étape">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                                    <span>Ajouter</span>
+                                </button>
+                                <span class="publication-form-cohort-add-hint" id="emploiProcessAddHint">Maximum 6 étapes</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="publication-form-step-actions">
+                        <button type="button" class="publication-form-btn-next" id="publicationStep3NextBtn">Suivant</button>
+                    </div>
+                </div>
+                <div class="publication-form-step-transition" id="publicationStep3Transition" hidden>
+                    <div class="publication-form-step-transition-inner">
+                        <img src="assets/images/publication fomation/etapes 4.gif" alt="" class="publication-form-step-transition-icon" width="80" height="80">
+                        <p class="publication-form-step-transition-message">Dernière étape : ajoutez une FAQ pour répondre aux questions des candidats.</p>
+                        <button type="button" class="publication-form-btn-continue" id="publicationStep3ContinueBtn">
+                            <img src="assets/images/publication fomation/publication.svg" alt="" class="publication-form-btn-continue-icon" width="20" height="20">
+                            <span>Continuer</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Étape 4 : FAQ + publication -->
+            <div class="publication-form-step-block" id="publicationFormStep4" hidden>
+                <button type="button" class="publication-form-back-btn" id="publicationStep4BackBtn" aria-label="Retour">
+                    <svg class="publication-form-back-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    <span class="publication-form-back-text">Retour</span>
+                </button>
+                <div class="publication-form-step-header">
+                    <span class="publication-form-step-badge">Étape 4</span>
+                    <h2 class="publication-form-step-title" id="publicationStep4Title">FAQ candidats</h2>
+                    <p class="publication-form-step-desc">Questions fréquentes affichées sur la fiche emploi.</p>
+                </div>
+                <div class="publication-form-step-content" id="publicationStep4Content">
+                    <div class="publication-form-field">
+                        <p class="publication-form-hint publication-form-section-hint">Jusqu’à 5 questions / réponses.</p>
+                    </div>
+                    <div class="publication-form-faq-list" id="publicationFormEmploisFaq">
+                        <div class="publication-form-faq-item" data-faq="1">
+                            <div class="publication-form-faq-item-head">
+                                <span class="publication-form-cohort-item-label">Question 1</span>
+                                <button type="button" class="publication-form-faq-remove" data-faq-remove="1" aria-label="Supprimer cette question">×</button>
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqQuestion1" class="publication-form-label">Question</label>
+                                <input type="text" id="emploiFaqQuestion1" name="emploiFaqQuestion1" class="publication-form-input" placeholder="Ex. : Le poste est-il ouvert au remote ?" maxlength="200">
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqAnswer1" class="publication-form-label">Réponse</label>
+                                <textarea id="emploiFaqAnswer1" name="emploiFaqAnswer1" class="publication-form-textarea publication-form-cohort-desc" rows="3" placeholder="Réponse" maxlength="500"></textarea>
+                            </div>
+                        </div>
+                        <div class="publication-form-faq-item publication-form-cohort-item-hidden" data-faq="2" hidden>
+                            <div class="publication-form-faq-item-head">
+                                <span class="publication-form-cohort-item-label">Question 2</span>
+                                <button type="button" class="publication-form-faq-remove" data-faq-remove="2" aria-label="Supprimer cette question">×</button>
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqQuestion2" class="publication-form-label">Question</label>
+                                <input type="text" id="emploiFaqQuestion2" name="emploiFaqQuestion2" class="publication-form-input" maxlength="200">
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqAnswer2" class="publication-form-label">Réponse</label>
+                                <textarea id="emploiFaqAnswer2" name="emploiFaqAnswer2" class="publication-form-textarea publication-form-cohort-desc" rows="3" maxlength="500"></textarea>
+                            </div>
+                        </div>
+                        <div class="publication-form-faq-item publication-form-cohort-item-hidden" data-faq="3" hidden>
+                            <div class="publication-form-faq-item-head">
+                                <span class="publication-form-cohort-item-label">Question 3</span>
+                                <button type="button" class="publication-form-faq-remove" data-faq-remove="3" aria-label="Supprimer cette question">×</button>
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqQuestion3" class="publication-form-label">Question</label>
+                                <input type="text" id="emploiFaqQuestion3" name="emploiFaqQuestion3" class="publication-form-input" maxlength="200">
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqAnswer3" class="publication-form-label">Réponse</label>
+                                <textarea id="emploiFaqAnswer3" name="emploiFaqAnswer3" class="publication-form-textarea publication-form-cohort-desc" rows="3" maxlength="500"></textarea>
+                            </div>
+                        </div>
+                        <div class="publication-form-faq-item publication-form-cohort-item-hidden" data-faq="4" hidden>
+                            <div class="publication-form-faq-item-head">
+                                <span class="publication-form-cohort-item-label">Question 4</span>
+                                <button type="button" class="publication-form-faq-remove" data-faq-remove="4" aria-label="Supprimer cette question">×</button>
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqQuestion4" class="publication-form-label">Question</label>
+                                <input type="text" id="emploiFaqQuestion4" name="emploiFaqQuestion4" class="publication-form-input" maxlength="200">
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqAnswer4" class="publication-form-label">Réponse</label>
+                                <textarea id="emploiFaqAnswer4" name="emploiFaqAnswer4" class="publication-form-textarea publication-form-cohort-desc" rows="3" maxlength="500"></textarea>
+                            </div>
+                        </div>
+                        <div class="publication-form-faq-item publication-form-cohort-item-hidden" data-faq="5" hidden>
+                            <div class="publication-form-faq-item-head">
+                                <span class="publication-form-cohort-item-label">Question 5</span>
+                                <button type="button" class="publication-form-faq-remove" data-faq-remove="5" aria-label="Supprimer cette question">×</button>
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqQuestion5" class="publication-form-label">Question</label>
+                                <input type="text" id="emploiFaqQuestion5" name="emploiFaqQuestion5" class="publication-form-input" maxlength="200">
+                            </div>
+                            <div class="publication-form-field">
+                                <label for="emploiFaqAnswer5" class="publication-form-label">Réponse</label>
+                                <textarea id="emploiFaqAnswer5" name="emploiFaqAnswer5" class="publication-form-textarea publication-form-cohort-desc" rows="3" maxlength="500"></textarea>
+                            </div>
+                        </div>
+                        <div class="publication-form-cohort-add-wrap">
+                            <button type="button" class="publication-form-btn-add publication-form-cohort-add-btn" id="emploiFaqAddBtn" aria-label="Ajouter une question">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                                <span>Ajouter une question</span>
+                            </button>
+                            <span class="publication-form-cohort-add-hint" id="emploiFaqAddHint">Maximum 5 questions</span>
+                        </div>
+                    </div>
+                    <div class="publication-form-step-actions publication-form-publish-wrap">
+                        <button type="button" class="publication-form-btn-publish" id="publishEmploiBtn" aria-label="Publier votre offre d’emploi">
+                            <img src="assets/images/publication fomation/publication.svg" alt="" class="publication-form-btn-publish-icon" width="20" height="20">
+                            <span>Publier l’offre</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="publication-form-step-transition publication-form-success-block" id="publicationEmploiSuccessBlock" hidden>
+                    <div class="publication-form-step-transition-inner">
+                        <img src="assets/images/publication fomation/succes.svg" alt="" class="publication-form-success-icon" width="80" height="80">
+                        <h3 class="publication-form-success-title">Demande envoyée</h3>
+                        <p class="publication-form-step-transition-message publication-form-success-message">Après vérification de vos informations, votre offre sera mise en ligne sur Academia.</p>
+                        <div class="publication-form-success-notif-box">
+                            <p class="publication-form-success-notif-text">Vous serez notifié dans votre tableau de bord dès que l’annonce sera validée.</p>
+                        </div>
+                        <a href="tableau_de_bord.html" class="publication-form-btn-dashboard" id="emploiSuccessDashboardBtn">
+                            <img src="assets/images/publication fomation/tableau de bord.svg" alt="" class="publication-form-btn-dashboard-icon" width="20" height="20">
+                            <span>Voir tableau de bord</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN SECTION FORMULAIRE PUBLICATION EMPLOIS ========== -->
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (ouvre un nouvel onglet)">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="https://www.facebook.com/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Facebook (ouvre un nouvel onglet)">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="https://www.instagram.com/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram (ouvre un nouvel onglet)">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="emplois.html">Emplois</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Soutien</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Retours et <br> remboursements</a></li>
+                        <li><a href="#">Réduction Étudiants</a></li>
+                        <li><a href="#">Academia TEAM</a></li>
+                        <li><a href="#">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions <br> générales</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+
+    <!-- ========== DÉBUT MODAL AIDE EMPLOIS ========== -->
+    <div class="modal-overlay modal-help-overlay" id="helpModal" aria-hidden="true">
+        <div class="modal-container modal-help-container">
+            <div class="modal-header modal-help-header">
+                <h2 class="modal-title modal-help-title">Guide — publier une offre d’emploi</h2>
+                <button type="button" class="modal-close-btn modal-help-close-btn" aria-label="Fermer le modal">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M4 4L12 12M12 4L4 12" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body modal-help-body">
+                <div class="help-modal-content">
+                    <div class="help-modal-video-section">
+                        <div class="help-modal-video-card">
+                            <button type="button" class="help-modal-video-control" id="helpVideoControl" aria-label="Pause/Play">
+                                <svg class="help-modal-video-control-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 4h4v16H6V4zM14 4h4v16h-4V4z" class="pause-icon"/>
+                                    <path d="M5 3l14 9-14 9V3z" class="play-icon" style="display: none;"/>
+                                </svg>
+                            </button>
+                            <video class="help-modal-video" id="helpVideo" muted loop playsinline>
+                                <source src="assets/videos/proxi_news/aide.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                            <div class="help-modal-video-info">
+                                <h4 class="help-modal-video-title">Guide vidéo</h4>
+                                <p class="help-modal-video-description">Les grandes étapes pour publier une offre d’emploi sur Academia.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="help-modal-section">
+                        <h3 class="help-modal-section-title"><span class="help-modal-section-number">1</span> Type d’organisateur</h3>
+                        <ul class="help-modal-list">
+                            <li>Choisissez <strong>Entreprise / Organisation</strong> ou <strong>École, université ou association</strong> : les libellés de l’étape 3 s’adaptent.</li>
+                            <li>Puis <strong>Créer une nouvelle annonce</strong> pour commencer le formulaire.</li>
+                        </ul>
+                    </div>
+                    <div class="help-modal-section">
+                        <h3 class="help-modal-section-title"><span class="help-modal-section-number">2</span> Étape 1 — Présentation</h3>
+                        <ul class="help-modal-list">
+                            <li><strong>Poste &amp; entreprise :</strong> comme sur la carte et la fiche détail.</li>
+                            <li><strong>Logo :</strong> image lisible (PNG/JPG).</li>
+                        </ul>
+                    </div>
+                    <div class="help-modal-section">
+                        <h3 class="help-modal-section-title"><span class="help-modal-section-number">3</span> Étape 2 — Détails clés</h3>
+                        <ul class="help-modal-list">
+                            <li>Renseignez la <strong>clôture</strong>, le <strong>domaine</strong>, l’<strong>emplacement</strong>, le <strong>type de contrat</strong> et le <strong>site web</strong>.</li>
+                            <li>Choisissez la <strong>modalité de travail</strong> (présentiel, hybride, remote) et précisez la ville si nécessaire.</li>
+                        </ul>
+                    </div>
+                    <div class="help-modal-section">
+                        <h3 class="help-modal-section-title"><span class="help-modal-section-number">4</span> Étape 3 — Description &amp; contact</h3>
+                        <ul class="help-modal-list">
+                            <li>Complétez : <strong>missions</strong> et <strong>processus</strong> (optionnel).</li>
+                        </ul>
+                    </div>
+                    <div class="help-modal-section">
+                        <h3 class="help-modal-section-title"><span class="help-modal-section-number">5</span> Étape 4 — FAQ &amp; envoi</h3>
+                        <ul class="help-modal-list">
+                            <li>Jusqu’à 5 questions/réponses ; <strong>Publier l’offre</strong> envoie la demande de mise en ligne.</li>
+                        </ul>
+                    </div>
+                    <div class="help-modal-tip">
+                        <img src="assets/images/publication fomation/book animer.gif" alt="" class="help-modal-tip-icon" width="24" height="24">
+                        <strong>Astuce :</strong> les champs marqués d’une étoile (*) sont obligatoires. Utilisez <strong>Retour</strong> pour modifier une étape précédente.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL AIDE EMPLOIS ========== -->
+
+    <!-- ========== MODAL LANGUE / DEVISE ========== -->
+    <div class="locale-modal-overlay" id="locale-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="locale-modal" role="dialog" aria-labelledby="locale-modal-title">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="locale-modal-title">Langue & Devise</h2>
+                    <span class="locale-modal-badge" title="Fonctionnalité à venir" role="status" aria-label="Fonctionnalité à venir"><svg class="locale-badge-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g clip-path="url(#clip0_locale_badge)"><path d="M7.25999 6.94L6.19999 7.17999C5.43999 7.34999 4.84999 7.95 4.66999 8.71L4.41999 9.77C4.39999 9.88 4.22999 9.88 4.20999 9.77L3.96999 8.71C3.79999 7.95 3.19999 7.35999 2.43999 7.17999L1.37999 6.92999C1.26999 6.90999 1.26999 6.73999 1.37999 6.71999L2.43999 6.48C3.19999 6.31 3.78999 5.70999 3.96999 4.94999L4.21999 3.89C4.23999 3.78 4.40999 3.78 4.42999 3.89L4.66999 4.94999C4.83999 5.70999 5.43999 6.3 6.19999 6.48L7.25999 6.73C7.36999 6.75 7.36999 6.92 7.25999 6.94Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/><path d="M7.17001 2.92004C7.49001 2.43004 7.86001 1.97004 8.29001 1.54004L20.73 13.98C20.2696 14.4405 19.7665 14.8401 19.2333 15.1779M14.51 16.55C12.27 16.55 9.99001 15.68 8.29001 13.98C7.56001 13.25 6.99001 12.42 6.57001 11.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.57002 11.61L4.27002 19L11.09 16.07" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 11.74V5.52002" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.76 3.72998H10.48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 5.51007C19.52 5.51007 20.32 4.71007 20.32 3.73007C20.32 2.75007 19.52 1.95007 18.54 1.95007C17.56 1.95007 16.76 2.75007 16.76 3.73007C16.76 4.71007 17.56 5.51007 18.54 5.51007Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.02 22H20.99C21.55 22 22.01 21.54 22.01 20.98V20.01C22.01 19.45 21.55 18.99 20.99 18.99H3.02C2.46 18.99 2 19.45 2 20.01V20.98C2 21.54 2.46 22 3.02 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_locale_badge"><rect width="24" height="24" fill="white"/></clipPath></defs></svg><span class="locale-badge-text">Fonctionnalité à venir</span></span>
+                </div>
+                <button type="button" class="locale-modal-close" id="locale-modal-close" aria-label="Fermer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+            <div class="locale-modal-tabs"><button type="button" class="locale-tab active" data-tab="langue" aria-selected="true">Langue</button><button type="button" class="locale-tab" data-tab="devise" aria-selected="false">Devise</button></div>
+            <div class="locale-modal-body">
+                <div class="locale-tab-panel active" id="locale-panel-langue" role="tabpanel"><p class="locale-panel-label">Choisissez votre langue</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-lang="fr"><span class="locale-option-label">Français (France)</span></button></li><li><button type="button" class="locale-option" data-lang="en"><span class="locale-option-label">English (Royaume-Uni)</span></button></li><li><button type="button" class="locale-option" data-lang="zh"><span class="locale-option-label">中文 (Chine)</span></button></li><li><button type="button" class="locale-option" data-lang="es"><span class="locale-option-label">Español (Espagne)</span></button></li><li><button type="button" class="locale-option" data-lang="hi"><span class="locale-option-label">हिन्दी (Inde)</span></button></li><li><button type="button" class="locale-option" data-lang="wo"><span class="locale-option-label">Wolof (Sénégal)</span></button></li><li><button type="button" class="locale-option" data-lang="ee"><span class="locale-option-label">Ewe (Togo)</span></button></li><li><button type="button" class="locale-option" data-lang="sw"><span class="locale-option-label">Kiswahili (Tanzanie)</span></button></li></ul></div>
+                <div class="locale-tab-panel" id="locale-panel-devise" role="tabpanel" hidden><p class="locale-panel-label">Choisissez votre devise pour les prix</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-currency="XOF"><span class="locale-option-label">FCFA (Franc CFA)</span></button></li><li><button type="button" class="locale-option" data-currency="EUR"><span class="locale-option-label">Euro (EUR)</span></button></li><li><button type="button" class="locale-option" data-currency="USD"><span class="locale-option-label">Dollar américain (USD)</span></button></li><li><button type="button" class="locale-option" data-currency="GBP"><span class="locale-option-label">Livre sterling (GBP)</span></button></li><li><button type="button" class="locale-option" data-currency="JPY"><span class="locale-option-label">Yen (JPY)</span></button></li></ul></div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL LANGUE / DEVISE ========== -->
+    <script src="assets/js/publication_emplois.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

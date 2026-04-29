@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<!-- emplois.html — copie de base.html (trame page emplois) -->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offres d'emploi — Academia · Formation</title>
+    <meta name="description" content="Découvrez les offres d'emploi et opportunités professionnelles sélectionnées pour les étudiants et diplômés Academia : stages, CDI, missions et candidature en ligne.">
+    <meta name="keywords" content="emploi, offre d'emploi, carrière, stage, CDI, CDD, candidature, travail, recrutement, Academia, formation, alternance, Afrique, remote">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/emplois">
+    <meta property="og:title" content="Offres d'emploi — Academia · Formation">
+    <meta property="og:description" content="Parcourez les offres d'emploi et opportunités proposées aux étudiants et talents Academia. Postulez et développez votre carrière.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academia — Offres d'emploi et carrière">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Formation">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/emplois.css">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li>
+                    <a href="formations.html" class="nav-link-with-badge">
+                        Formations
+                        <span class="nav-notif-badge" aria-label="Plus de 700 formations">+700</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="concours.html" class="nav-link-with-badge nav-link-with-badge-infos">
+                        Concours
+                        <span class="nav-notif-badge" aria-label="3 notifications">3</span>
+                    </a>
+                </li>
+                <li><a href="abonnement.html">Abonnement</a></li>
+                <li>
+                    <a href="carriere.html" class="nav-link-with-badge nav-link-with-badge-career">
+                        Carrière
+                        <span class="nav-notif-badge nav-notif-badge-career" aria-label="Plus de 10 offres">+10 offres</span>
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right-actions">
+                <a href="#" class="language-btn" aria-label="Changer la langue">
+                    <img src="assets/images/index/translate.svg" alt="Langue" class="language-icon" loading="lazy" decoding="async">
+                </a>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Créer un compte</span>
+                    <span class="arrow-circle-btn">
+                        <img src="assets/images/svg/fleche boutton.svg" alt="Flèche" class="arrow-icon">
+                    </span>
+                </a>
+            </div>
+            <div class="mobile-icons">
+                <a href="#" class="linkedin-icon">
+                    <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="linkedin-img">
+                </a>
+                <button class="menu-toggle" aria-label="Menu">
+                    <img src="assets/images/svg/menu burger.svg" alt="Menu" class="menu-icon">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <main aria-labelledby="emplois-page-title">
+    <!-- ========== DÉBUT HERO EMPLOIS ========== -->
+    <section class="emplois-hero" id="emplois-hero">
+        <div class="emplois-hero-inner">
+            <div class="emplois-hero-meta" aria-label="Informations du jour">
+                <span class="emplois-hero-meta-label">Offres du jour</span>
+                <span class="emplois-hero-meta-pill" id="emplois-hero-date">—</span>
+                <span class="emplois-hero-meta-note">Postes à pourvoir : <strong>+10</strong> actifs</span>
+            </div>
+            <h1 class="emplois-hero-title" id="emplois-page-title">
+                <span class="emplois-hero-anim" id="emplois-hero-anim" aria-hidden="true"></span>
+                <span class="emplois-hero-title-line">DÉCOUVREZ</span>
+                <span class="emplois-hero-title-line">NOS EMPLOIS</span>
+            </h1>
+        </div>
+    </section>
+    <!-- ========== FIN HERO EMPLOIS ========== -->
+
+    <!-- ========== DÉBUT ENTÊTE FILTRAGE EMPLOIS ========== -->
+    <section class="emplois-filter-header" aria-label="Filtres par période et avancés">
+        <div class="emplois-filter-bar" id="emplois-filter-bar">
+            <div class="emplois-filter-row-top">
+                <button type="button" class="emplois-filter-toggle" id="emplois-filter-toggle" aria-expanded="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M3 4h18M6 12h12M10 20h4"/>
+                    </svg>
+                    <span>Masquer les filtres</span>
+                </button>
+                <div class="emplois-filter-controls-right">
+                    <div class="emplois-filter-period-actions">
+                        <label class="emplois-filter-sort">
+                            <span class="emplois-filter-sort-label">Période :</span>
+                            <select class="emplois-filter-sort-select" id="emplois-filter-period">
+                                <option value="all" selected>Toutes les périodes</option>
+                                <option value="week">Cette semaine</option>
+                                <option value="month">Ce mois</option>
+                                <option value="3months">Les 3 derniers mois</option>
+                            </select>
+                        </label>
+                        <button type="button" class="emplois-filter-modal-trigger" id="emplois-filter-modal-open" aria-haspopup="dialog" aria-controls="emplois-filter-modal">Filtrage</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN ENTÊTE FILTRAGE EMPLOIS ========== -->
+
+    <section class="emplois-list" id="emplois-list" aria-label="Liste des offres d'emploi">
+        <section class="emplois-card-section" data-job-card data-date="2026-04-27" data-pays="Royaume-Uni" data-domaine="Design" data-contrat="cdi">
+            <article class="job-card">
+                <div class="job-card-header">
+                    <img class="job-card-logo-img" src="assets/images/emplois/image.png" alt="Logo Limesharp" width="40" height="40" loading="lazy" decoding="async">
+                    <span class="job-card-company">Limesharp</span>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-main">
+                    <h2 class="job-card-title">Concepteur principal</h2>
+                    <p class="job-card-desc">Aperçu — Limesharp est une agence digitale primée qui conçoit des expériences web et des identités de marque pour des clients ambitieux. Nous cherchons un profil senior pour piloter la conception créative et le design système sur des projets variés.</p>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-details">
+                    <div class="job-card-row">
+                        <span class="job-card-label">Emplacement</span>
+                        <span class="job-card-value">Royaume-Uni</span>
+                    </div>
+                    <div class="job-card-sep" aria-hidden="true"></div>
+                    <div class="job-card-row">
+                        <span class="job-card-label">Type de contrat</span>
+                        <span class="job-card-value">CDI</span>
+                    </div>
+                    <div class="job-card-sep" aria-hidden="true"></div>
+                    <div class="job-card-row">
+                        <span class="job-card-label">Site web</span>
+                        <a href="https://limesharp.net" class="job-card-value job-card-site-link" target="_blank" rel="noopener noreferrer">limesharp.net</a>
+                    </div>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-footer">
+                    <span class="job-card-time">
+                        <svg class="job-card-time-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        Il y a 3 heures
+                    </span>
+                    <a href="details_emplois.html?id=design-web" class="job-card-arrow-link" aria-label="Voir l'offre Concepteur principal chez Limesharp"><span class="job-card-arrow" aria-hidden="true">→</span></a>
+                </div>
+            </article>
+        </section>
+        <section class="emplois-card-section" data-job-card data-date="2026-04-26" data-pays="France" data-domaine="Développement" data-contrat="stage">
+            <article class="job-card">
+                <div class="job-card-header">
+                    <img class="job-card-logo-img" src="assets/images/emplois/image.png" alt="Logo TechLift" width="40" height="40" loading="lazy" decoding="async">
+                    <span class="job-card-company">TechLift</span>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-main">
+                    <h2 class="job-card-title">Développeur full-stack (stage)</h2>
+                    <p class="job-card-desc">Aperçu — TechLift accompagne les PME dans leur transformation numérique. Vous rejoindrez l’équipe produit pour concevoir des APIs, des interfaces React et participer aux revues de code. Profil en école d’ingénieur ou master informatique, première expérience appréciée.</p>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-details">
+                    <div class="job-card-row">
+                        <span class="job-card-label">Emplacement</span>
+                        <span class="job-card-value">France</span>
+                    </div>
+                    <div class="job-card-sep" aria-hidden="true"></div>
+                    <div class="job-card-row">
+                        <span class="job-card-label">Type de contrat</span>
+                        <span class="job-card-value">Stage</span>
+                    </div>
+                    <div class="job-card-sep" aria-hidden="true"></div>
+                    <div class="job-card-row">
+                        <span class="job-card-label">Site web</span>
+                        <a href="https://techlift.fr" class="job-card-value job-card-site-link" target="_blank" rel="noopener noreferrer">techlift.fr</a>
+                    </div>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-footer">
+                    <span class="job-card-time">
+                        <svg class="job-card-time-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        Il y a 1 jour
+                    </span>
+                    <a href="details_emplois.html?id=dev-fullstack-stage" class="job-card-arrow-link" aria-label="Voir l'offre Développeur full-stack chez TechLift"><span class="job-card-arrow" aria-hidden="true">→</span></a>
+                </div>
+            </article>
+        </section>
+        <section class="emplois-card-section" data-job-card data-date="2026-04-25" data-pays="Sénégal" data-domaine="Marketing" data-contrat="cdd">
+            <article class="job-card">
+                <div class="job-card-header">
+                    <img class="job-card-logo-img" src="assets/images/emplois/image.png" alt="Logo SunuTalents" width="40" height="40" loading="lazy" decoding="async">
+                    <span class="job-card-company">SunuTalents</span>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-main">
+                    <h2 class="job-card-title">Chargé(e) de marketing digital</h2>
+                    <p class="job-card-desc">Aperçu — SunuTalents est une agence orientée data et contenus pour marques en Afrique de l’Ouest. Mission CDD de 8 mois : pilotage des campagnes social ads, reporting et collaboration étroite avec l’équipe créa. Excellente maîtrise du français et sens du détail.</p>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-details">
+                    <div class="job-card-row">
+                        <span class="job-card-label">Emplacement</span>
+                        <span class="job-card-value">Sénégal</span>
+                    </div>
+                    <div class="job-card-sep" aria-hidden="true"></div>
+                    <div class="job-card-row">
+                        <span class="job-card-label">Type de contrat</span>
+                        <span class="job-card-value">CDD</span>
+                    </div>
+                    <div class="job-card-sep" aria-hidden="true"></div>
+                    <div class="job-card-row">
+                        <span class="job-card-label">Site web</span>
+                        <a href="https://sunutalents.sn" class="job-card-value job-card-site-link" target="_blank" rel="noopener noreferrer">sunutalents.sn</a>
+                    </div>
+                </div>
+                <div class="job-card-sep" aria-hidden="true"></div>
+                <div class="job-card-footer">
+                    <span class="job-card-time">
+                        <svg class="job-card-time-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        Il y a 2 jours
+                    </span>
+                    <a href="details_emplois.html?id=marketing-cdd-dakar" class="job-card-arrow-link" aria-label="Voir l'offre Chargé de marketing digital chez SunuTalents"><span class="job-card-arrow" aria-hidden="true">→</span></a>
+                </div>
+            </article>
+        </section>
+        <div class="emplois-empty" id="emplois-empty" role="status" aria-live="polite" hidden>
+            <p class="emplois-empty-title">Aucune offre ne correspond à vos critères.</p>
+            <p class="emplois-empty-hint">Essayez une autre période ou ouvrez <strong>Filtrage</strong> pour ajuster le pays, le domaine ou le type de contrat.</p>
+            <button type="button" class="emplois-empty-reset-btn" id="emplois-empty-reset">Réinitialiser les filtres</button>
+        </div>
+    </section>
+    <div class="emplois-pagination" id="emplois-pagination" aria-label="Pagination des offres" role="tablist"></div>
+    </main>
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Qui sommes-nous</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Soutien</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Retours et <br> remboursements</a></li>
+                        <li><a href="#">Réduction Étudiants</a></li>
+                        <li><a href="#">Academia TEAM</a></li>
+                        <li><a href="#">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions <br> générales</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+    <!-- ========== MODAL LANGUE / DEVISE ========== -->
+    <div class="locale-modal-overlay" id="locale-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="locale-modal" role="dialog" aria-labelledby="locale-modal-title">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="locale-modal-title">Langue & Devise</h2>
+                    <span class="locale-modal-badge" title="Fonctionnalité à venir" role="status" aria-label="Fonctionnalité à venir"><svg class="locale-badge-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g clip-path="url(#clip0_locale_badge)"><path d="M7.25999 6.94L6.19999 7.17999C5.43999 7.34999 4.84999 7.95 4.66999 8.71L4.41999 9.77C4.39999 9.88 4.22999 9.88 4.20999 9.77L3.96999 8.71C3.79999 7.95 3.19999 7.35999 2.43999 7.17999L1.37999 6.92999C1.26999 6.90999 1.26999 6.73999 1.37999 6.71999L2.43999 6.48C3.19999 6.31 3.78999 5.70999 3.96999 4.94999L4.21999 3.89C4.23999 3.78 4.40999 3.78 4.42999 3.89L4.66999 4.94999C4.83999 5.70999 5.43999 6.3 6.19999 6.48L7.25999 6.73C7.36999 6.75 7.36999 6.92 7.25999 6.94Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/><path d="M7.17001 2.92004C7.49001 2.43004 7.86001 1.97004 8.29001 1.54004L20.73 13.98C20.2696 14.4405 19.7665 14.8401 19.2333 15.1779M14.51 16.55C12.27 16.55 9.99001 15.68 8.29001 13.98C7.56001 13.25 6.99001 12.42 6.57001 11.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.57002 11.61L4.27002 19L11.09 16.07" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 11.74V5.52002" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.76 3.72998H10.48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 5.51007C19.52 5.51007 20.32 4.71007 20.32 3.73007C20.32 2.75007 19.52 1.95007 18.54 1.95007C17.56 1.95007 16.76 2.75007 16.76 3.73007C16.76 4.71007 17.56 5.51007 18.54 5.51007Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.02 22H20.99C21.55 22 22.01 21.54 22.01 20.98V20.01C22.01 19.45 21.55 18.99 20.99 18.99H3.02C2.46 18.99 2 19.45 2 20.01V20.98C2 21.54 2.46 22 3.02 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_locale_badge"><rect width="24" height="24" fill="white"/></clipPath></defs></svg><span class="locale-badge-text">Fonctionnalité à venir</span></span>
+                </div>
+                <button type="button" class="locale-modal-close" id="locale-modal-close" aria-label="Fermer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+            <div class="locale-modal-tabs"><button type="button" class="locale-tab active" data-tab="langue" aria-selected="true">Langue</button><button type="button" class="locale-tab" data-tab="devise" aria-selected="false">Devise</button></div>
+            <div class="locale-modal-body">
+                <div class="locale-tab-panel active" id="locale-panel-langue" role="tabpanel"><p class="locale-panel-label">Choisissez votre langue</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-lang="fr"><span class="locale-option-label">Français (France)</span></button></li><li><button type="button" class="locale-option" data-lang="en"><span class="locale-option-label">English (Royaume-Uni)</span></button></li><li><button type="button" class="locale-option" data-lang="zh"><span class="locale-option-label">中文 (Chine)</span></button></li><li><button type="button" class="locale-option" data-lang="es"><span class="locale-option-label">Español (Espagne)</span></button></li><li><button type="button" class="locale-option" data-lang="hi"><span class="locale-option-label">हिन्दी (Inde)</span></button></li><li><button type="button" class="locale-option" data-lang="wo"><span class="locale-option-label">Wolof (Sénégal)</span></button></li><li><button type="button" class="locale-option" data-lang="ee"><span class="locale-option-label">Ewe (Togo)</span></button></li><li><button type="button" class="locale-option" data-lang="sw"><span class="locale-option-label">Kiswahili (Tanzanie)</span></button></li></ul></div>
+                <div class="locale-tab-panel" id="locale-panel-devise" role="tabpanel" hidden><p class="locale-panel-label">Choisissez votre devise pour les prix</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-currency="XOF"><span class="locale-option-label">FCFA (Franc CFA)</span></button></li><li><button type="button" class="locale-option" data-currency="EUR"><span class="locale-option-label">Euro (EUR)</span></button></li><li><button type="button" class="locale-option" data-currency="USD"><span class="locale-option-label">Dollar américain (USD)</span></button></li><li><button type="button" class="locale-option" data-currency="GBP"><span class="locale-option-label">Livre sterling (GBP)</span></button></li><li><button type="button" class="locale-option" data-currency="JPY"><span class="locale-option-label">Yen (JPY)</span></button></li></ul></div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL LANGUE / DEVISE ========== -->
+    <!-- ========== MODAL FILTRAGE EMPLOIS ========== -->
+    <div class="locale-modal-overlay emplois-filter-modal-overlay" id="emplois-filter-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="emplois-filter-modal" role="dialog" aria-labelledby="emplois-filter-modal-title" aria-modal="true">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="emplois-filter-modal-title">Filtrage</h2>
+                    <p class="emplois-filter-modal-hint">Affinez par pays, domaine et type de contrat (CDI, stage, freelance…).</p>
+                </div>
+                <button type="button" class="locale-modal-close" id="emplois-filter-modal-close" aria-label="Fermer le filtrage">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+            <div class="locale-modal-body emplois-filter-modal-body">
+                <div class="locale-modal-field">
+                    <label class="locale-panel-label emplois-filter-field-label" for="emplois-filter-input-pays">Pays</label>
+                    <input type="text" class="emplois-filter-text-input" id="emplois-filter-input-pays" name="filter-pays" autocomplete="country-name" placeholder="Ex. Royaume-Uni, Sénégal…">
+                </div>
+                <div class="locale-modal-field">
+                    <label class="locale-panel-label emplois-filter-field-label" for="emplois-filter-input-domaine">Domaine</label>
+                    <input type="text" class="emplois-filter-text-input" id="emplois-filter-input-domaine" name="filter-domaine" placeholder="Ex. Design, développement, marketing…">
+                </div>
+                <div class="locale-modal-field">
+                    <label class="locale-panel-label emplois-filter-field-label" for="emplois-filter-contrat">Type de contrat</label>
+                    <select class="emplois-filter-text-input emplois-filter-select" id="emplois-filter-contrat" name="filter-contrat" aria-describedby="emplois-filter-contrat-hint">
+                        <option value="">Tous</option>
+                        <option value="cdi">CDI</option>
+                        <option value="cdd">CDD</option>
+                        <option value="stage">Stage</option>
+                        <option value="freelance">Freelance</option>
+                        <option value="interim">Intérim</option>
+                    </select>
+                    <span id="emplois-filter-contrat-hint" class="emplois-filter-contrat-hint">Filtrer les offres selon le type de poste proposé.</span>
+                </div>
+                <div class="locale-modal-actions">
+                    <button type="button" class="locale-modal-btn locale-modal-btn--secondary" id="emplois-filter-modal-reset">Réinitialiser</button>
+                    <button type="button" class="locale-modal-btn locale-modal-btn--primary" id="emplois-filter-modal-apply">Appliquer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL FILTRAGE EMPLOIS ========== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+    <script src="assets/js/emplois.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

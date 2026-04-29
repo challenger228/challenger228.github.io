@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation Formation - Finalisez votre paiement</title>
+    <meta name="description" content="Réservez votre place pour cette formation en finalisant votre paiement. Accédez à une formation certifiée de qualité.">
+    <meta name="keywords" content="réservation formation, paiement formation, inscription formation, réserver place">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/reservation-paiement-formation">
+    <meta property="og:title" content="Réservation Formation - Finalisez votre paiement">
+    <meta property="og:description" content="Réservez votre place pour cette formation en finalisant votre paiement. Accédez à une formation certifiée de qualité.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo Formation - Réservation Formation">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Formation">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/reservation_paiement_formation.css">
+</head>
+<body>
+    <!-- ========== DÉBUT SECTION PAIEMENT ========== -->
+    <section class="reservation-section">
+        <div class="reservation-container">
+            <!-- PARTIE GAUCHE -->
+            <div class="reservation-left">
+                <div class="reservation-logo">
+                    <img src="assets/images/logo/academia.png" alt="Academia Logo" class="reservation-logo-img">
+                </div>
+                <h1 class="reservation-title">Réservation de formation</h1>
+                
+                <!-- Détails de la formation -->
+                <div class="reservation-formation-card">
+                    <div class="reservation-formation-image">
+                        <img src="assets/images/formations/formation 1.png" alt="Formation" class="reservation-formation-img">
+                    </div>
+                    <div class="reservation-formation-info">
+                        <h2 class="reservation-formation-title">Développement Web Full Stack</h2>
+                        <div class="reservation-formation-meta">
+                            <span class="reservation-formation-duration">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                6 mois
+                            </span>
+                            <span class="reservation-formation-level">Intermédiaire</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reservation-price">
+                    <span class="reservation-price-amount">250000 FCFA</span>
+                    <span class="reservation-price-label">Prix d'inscription</span>
+                </div>
+                
+                <!-- Détails du paiement -->
+                <div class="reservation-details-card">
+                    <h3 class="reservation-details-title">Détails de la réservation</h3>
+                    <div class="reservation-details-list">
+                        <div class="reservation-details-item">
+                            <span class="reservation-details-label">Formation</span>
+                            <span class="reservation-details-value">Développement Web Full Stack</span>
+                        </div>
+                        <div class="reservation-details-item">
+                            <span class="reservation-details-label">Durée</span>
+                            <span class="reservation-details-value">6 mois</span>
+                        </div>
+                        <div class="reservation-details-item">
+                            <span class="reservation-details-label">Niveau</span>
+                            <span class="reservation-details-value">Intermédiaire</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Résumé -->
+                <div class="reservation-summary">
+                    <div class="reservation-summary-item">
+                        <span class="reservation-summary-label">Prix d'inscription</span>
+                        <span class="reservation-summary-value">250000 FCFA</span>
+                    </div>
+                    <div class="reservation-summary-item">
+                        <span class="reservation-summary-label">Taxe</span>
+                        <span class="reservation-summary-value">0 FCFA</span>
+                    </div>
+                    <div class="reservation-summary-item reservation-summary-total">
+                        <span class="reservation-summary-label">Total à payer</span>
+                        <span class="reservation-summary-value">250000 FCFA</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- PARTIE DROITE -->
+            <div class="reservation-right">
+                <h2 class="reservation-right-title">Informations de paiement</h2>
+                
+                <form id="reservation-form" class="reservation-form" method="POST" action="#">
+                    <!-- Sélection de méthode de paiement -->
+                    <div class="reservation-method-selector">
+                        <label class="reservation-method-option">
+                            <input type="radio" name="paymentMethod" value="card" class="reservation-method-radio" checked>
+                            <div class="reservation-method-content">
+                                <div class="reservation-method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <use href="#icon-card"></use>
+                                    </svg>
+                                </div>
+                                <span class="reservation-method-text">Carte bancaire</span>
+                            </div>
+                        </label>
+                        <label class="reservation-method-option">
+                            <input type="radio" name="paymentMethod" value="mobile" class="reservation-method-radio">
+                            <div class="reservation-method-content">
+                                <div class="reservation-method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <use href="#icon-mobile"></use>
+                                    </svg>
+                                </div>
+                                <span class="reservation-method-text">Mobile Money</span>
+                            </div>
+                        </label>
+                        <label class="reservation-method-option">
+                            <input type="radio" name="paymentMethod" value="bank" class="reservation-method-radio">
+                            <div class="reservation-method-content">
+                                <div class="reservation-method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <use href="#icon-card"></use>
+                                    </svg>
+                                </div>
+                                <span class="reservation-method-text">Virement bancaire</span>
+                            </div>
+                        </label>
+                    </div>
+                    <svg style="display:none">
+                        <symbol id="icon-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                            <line x1="1" y1="10" x2="23" y2="10"></line>
+                        </symbol>
+                        <symbol id="icon-mobile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"></path>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </symbol>
+                    </svg>
+                    
+                    <!-- Champs Carte bancaire -->
+                    <div class="reservation-method-fields" id="card-fields">
+                        <div class="reservation-form-field">
+                            <label for="card-number" class="reservation-form-label">
+                                Numéro de carte <span class="required">*</span>
+                            </label>
+                            <div class="reservation-form-input-wrapper">
+                                <input type="text" id="card-number" name="cardNumber" class="reservation-form-input" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                                <div class="reservation-card-icons">
+                                    <img src="assets/images/paiement_abonnement/visa.svg" alt="Visa" class="reservation-card-icon">
+                                    <img src="assets/images/paiement_abonnement/mastercart.svg" alt="Mastercard" class="reservation-card-icon">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="reservation-form-row">
+                            <div class="reservation-form-field reservation-form-field-half">
+                                <label for="card-expiry" class="reservation-form-label">
+                                    Date d'expiration <span class="required">*</span>
+                                </label>
+                                <input type="text" id="card-expiry" name="cardExpiry" class="reservation-form-input" placeholder="MM/AA" maxlength="5" required>
+                            </div>
+                            <div class="reservation-form-field reservation-form-field-half">
+                                <label for="card-cvv" class="reservation-form-label">
+                                    CVV <span class="required">*</span>
+                                </label>
+                                <div class="reservation-form-input-wrapper">
+                                    <input type="text" id="card-cvv" name="cardCvv" class="reservation-form-input" placeholder="123" maxlength="4" required>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="reservation-info-icon-small" title="Les 3 ou 4 derniers chiffres au dos de votre carte">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="reservation-form-field">
+                            <label for="card-name" class="reservation-form-label">
+                                Nom sur la carte <span class="required">*</span>
+                            </label>
+                            <input type="text" id="card-name" name="cardName" class="reservation-form-input" placeholder="Jean Dupont" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Champs Mobile Money -->
+                    <div class="reservation-method-fields" id="mobile-fields" style="display:none;">
+                        <div class="reservation-form-field">
+                            <label for="mobile-operator" class="reservation-form-label">
+                                Opérateur <span class="required">*</span>
+                            </label>
+                            <select id="mobile-operator" name="mobileOperator" class="reservation-form-select" required>
+                                <option value="">Sélectionnez un opérateur</option>
+                                <option value="orange">Orange Money</option>
+                                <option value="mtn">MTN Mobile Money</option>
+                                <option value="moov">Moov Money</option>
+                                <option value="wave">Wave</option>
+                                <option value="free">Free Money</option>
+                            </select>
+                        </div>
+                        
+                        <div class="reservation-form-field">
+                            <label for="mobile-number" class="reservation-form-label">
+                                Numéro de téléphone <span class="required">*</span>
+                            </label>
+                            <input type="tel" id="mobile-number" name="mobileNumber" class="reservation-form-input" placeholder="+228 90 12 34 56" required>
+                            <small class="reservation-form-hint">Vous recevrez un code de confirmation par SMS</small>
+                        </div>
+                    </div>
+                    
+                    <!-- Champs Virement bancaire -->
+                    <div class="reservation-method-fields" id="bank-fields" style="display:none;">
+                        <div class="reservation-form-field">
+                            <label for="bank-name" class="reservation-form-label">
+                                Nom de la banque <span class="required">*</span>
+                            </label>
+                            <input type="text" id="bank-name" name="bankName" class="reservation-form-input" placeholder="Ex: UBA, Ecobank, SGBCI" required>
+                        </div>
+                        
+                        <div class="reservation-form-field">
+                            <label for="account-number" class="reservation-form-label">
+                                Numéro de compte <span class="required">*</span>
+                            </label>
+                            <input type="text" id="account-number" name="accountNumber" class="reservation-form-input" placeholder="Numéro de compte bancaire" required>
+                        </div>
+                        
+                        <div class="reservation-form-field">
+                            <label for="account-name" class="reservation-form-label">
+                                Nom du titulaire <span class="required">*</span>
+                            </label>
+                            <input type="text" id="account-name" name="accountName" class="reservation-form-input" placeholder="Nom complet du titulaire du compte" required>
+                        </div>
+                        
+                        <div class="reservation-bank-info">
+                            <p class="reservation-bank-info-text">
+                                <strong>Informations de virement :</strong><br>
+                                IBAN: CI93 CI01 0101 2345678901234<br>
+                                BIC: UNAFCIAB<br>
+                                Titulaire: PROXIMA FORMATION
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Informations de facturation -->
+                    <div class="reservation-billing-section">
+                        <h3 class="reservation-billing-title">Informations de facturation</h3>
+                        
+                        <div class="reservation-form-field">
+                            <label for="billing-email" class="reservation-form-label">
+                                Email <span class="required">*</span>
+                            </label>
+                            <input type="email" id="billing-email" name="billingEmail" class="reservation-form-input" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="reservation-form-field">
+                            <label for="billing-phone" class="reservation-form-label">
+                                Téléphone <span class="required">*</span>
+                            </label>
+                            <input type="tel" id="billing-phone" name="billingPhone" class="reservation-form-input" placeholder="+228 90 12 34 56" required>
+                        </div>
+                        
+                        <div class="reservation-form-field">
+                            <label for="billing-address" class="reservation-form-label">
+                                Adresse <span class="required">*</span>
+                            </label>
+                            <input type="text" id="billing-address" name="billingAddress" class="reservation-form-input" placeholder="Adresse complète" required>
+                        </div>
+                        
+                        <div class="reservation-form-row">
+                            <div class="reservation-form-field reservation-form-field-half">
+                                <label for="billing-city" class="reservation-form-label">
+                                    Ville <span class="required">*</span>
+                                </label>
+                                <input type="text" id="billing-city" name="billingCity" class="reservation-form-input" placeholder="Abidjan" required>
+                            </div>
+                            <div class="reservation-form-field reservation-form-field-half">
+                                <label for="billing-postal" class="reservation-form-label">
+                                    Code postal
+                                </label>
+                                <input type="text" id="billing-postal" name="billingPostal" class="reservation-form-input" placeholder="01 BP 1234">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Conditions et bouton de paiement -->
+                    <div class="reservation-form-footer">
+                        <label class="reservation-checkbox-label">
+                            <input type="checkbox" id="reservation-terms" name="terms" class="reservation-checkbox" required>
+                            <span class="reservation-checkbox-text">
+                                J'accepte les <a href="legale_aide.html" target="_blank" class="reservation-link">conditions générales</a> et la <a href="legale_aide.html" target="_blank" class="reservation-link">politique de confidentialité</a>
+                            </span>
+                        </label>
+                        
+                        <button type="submit" class="reservation-submit-btn" id="reservation-submit-btn">
+                            <span class="reservation-submit-text">Confirmer la réservation</span>
+                            <span class="reservation-submit-amount">250000 FCFA</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN SECTION PAIEMENT ========== -->
+    
+    <script src="assets/js/reservation_paiement_formation.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

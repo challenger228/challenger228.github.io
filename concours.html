@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concours — Academia · Formation et développement professionnel</title>
+    <meta name="description" content="Concours et appels à candidature Academia : formation, développement professionnel et apprentissage en Afrique.">
+    <meta name="keywords" content="concours, Academia news, formation, appels à candidatures, développement professionnel, éducation Afrique">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/concours">
+    <meta property="og:title" content="Concours — Academia · Formation et développement professionnel">
+    <meta property="og:description" content="Concours sur la formation, le développement professionnel et l'apprentissage en Afrique.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Academia — Concours et formation">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Academia — Concours">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="preload" as="image" href="assets/images/proxi_new/Focused Coder at Work.png" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/concours.css">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li>
+                    <a href="formations.html" class="nav-link-with-badge">
+                        Formations
+                        <span class="nav-notif-badge" aria-label="Plus de 700 formations">+700</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="concours.html" class="nav-link-with-badge nav-link-with-badge-infos">
+                        Concours
+                        <span class="nav-notif-badge" aria-label="2 contenus">2</span>
+                    </a>
+                </li>
+                <li><a href="abonnement.html">Abonnement</a></li>
+                <li>
+                    <a href="carriere.html" class="nav-link-with-badge nav-link-with-badge-career">
+                        Carrière
+                        <span class="nav-notif-badge nav-notif-badge-career" aria-label="Plus de 10 offres">+10 offres</span>
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right-actions">
+                <a href="#" class="language-btn" aria-label="Changer la langue">
+                    <img src="assets/images/index/translate.svg" alt="Langue" class="language-icon" loading="lazy" decoding="async">
+                </a>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Créer un compte</span>
+                    <span class="arrow-circle-btn">
+                        <img src="assets/images/svg/fleche boutton.svg" alt="Flèche" class="arrow-icon">
+                    </span>
+                </a>
+            </div>
+            <div class="mobile-icons">
+                <a href="#" class="linkedin-icon">
+                    <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="linkedin-img">
+                </a>
+                <button class="menu-toggle" aria-label="Menu">
+                    <img src="assets/images/svg/menu burger.svg" alt="Menu" class="menu-icon">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <main aria-labelledby="concours-page-title">
+    <!-- ========== DÉBUT HERO CONCOURS ========== -->
+    <section class="concours-hero" id="concours-hero">
+        <div class="concours-hero-inner">
+            <div class="concours-hero-meta" aria-label="Informations du jour">
+                <span class="concours-hero-meta-label">Concours du jour</span>
+                <span class="concours-hero-meta-pill" id="concours-hero-date">6 avril 2026</span>
+                <span class="concours-hero-meta-note">Opportunités : <strong>+10</strong> en cours</span>
+            </div>
+            <h1 class="concours-hero-title" id="concours-page-title">
+                <span class="concours-hero-anim" id="concours-hero-anim" aria-hidden="true"></span>
+                <span class="concours-hero-title-line">DÉCOUVREZ</span>
+                <span class="concours-hero-title-line">NOS CONCOURS</span>
+            </h1>
+        </div>
+    </section>
+    <!-- ========== FIN HERO CONCOURS ========== -->
+
+    <!-- ========== DÉBUT ENTÊTE FILTRAGE ========== -->
+    <section class="news-filter-header" aria-label="Filtres par période et avancés">
+        <div class="news-filter-bar" id="news-filter-bar">
+            <div class="news-filter-row-top">
+                <button type="button" class="news-filter-toggle" id="news-filter-toggle" aria-expanded="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 4h18M6 12h12M10 20h4"/>
+                    </svg>
+                    <span>Masquer les filtres</span>
+                </button>
+
+                <div class="news-filter-controls-right">
+                    <div class="news-filter-period-actions">
+                        <label class="news-filter-sort">
+                            <span class="news-filter-sort-label">Période :</span>
+                            <select class="news-filter-sort-select" id="news-filter-period">
+                                <option value="all" selected>Toutes les périodes</option>
+                                <option value="week">Cette semaine</option>
+                                <option value="month">Ce mois</option>
+                                <option value="3months">Les 3 derniers mois</option>
+                            </select>
+                        </label>
+                        <button type="button" class="news-filter-modal-trigger" id="news-filter-modal-open" aria-haspopup="dialog" aria-controls="news-filter-modal">
+                            Filtrage
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN ENTÊTE FILTRAGE ========== -->
+
+    <section class="news-list" id="news-list" aria-label="Liste des concours">
+    <!-- ========== CARTE CONCOURS — Design ========== -->
+    <section class="news-1-section" data-news-card data-date="2026-03-19" data-pays="Côte d'Ivoire" data-domaine="Design" data-tarif="payant">
+        <a href="concours_details.html" class="contest-card" aria-label="Voir le détail du concours Design">
+            <div class="contest-card-media" aria-hidden="true">
+                <img src="assets/images/proxi_new/Focused Coder at Work.png" alt="" loading="lazy" decoding="async">
+                <span class="contest-card-domain-badge" aria-hidden="true">Design</span>
+            </div>
+            <div class="contest-card-top">
+                <span class="contest-card-badge" aria-label="Pays : Côte d’Ivoire">Côte d’Ivoire</span>
+                <h2 class="contest-card-title">
+                    Bourse Design : portfolio, UI/UX et innovation
+                </h2>
+            </div>
+
+            <div class="contest-card-mid">
+                <p class="contest-card-byline">
+                    Par <strong>Academia</strong><br>
+                    <span class="contest-card-start">Débute le :</span><br>
+                    <span class="contest-card-start-date">19 mars 2026</span>
+                </p>
+                <div class="contest-card-price">
+                    <div class="contest-card-price-row">
+                        <span class="contest-card-price-now">9&nbsp;900</span>
+                        <span class="contest-card-currency">FCFA</span>
+                    </div>
+                    <span class="contest-card-price-caption">Inscription</span>
+                </div>
+            </div>
+
+            <div class="contest-card-bottom" aria-label="Note et action">
+                <div class="contest-card-rating">
+                    <span class="contest-card-rating-label">Note</span>
+                    <span class="contest-card-rating-value">4,9/5</span>
+                    <span class="contest-card-rating-bar" aria-hidden="true"></span>
+                </div>
+                <span class="contest-card-arrow" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <g clip-path="url(#contest-arrow-clip-1)">
+                            <path d="M19.83 15.6L18.69 15.86C17.87 16.05 17.23 16.69 17.04 17.51L16.77 18.65C16.74 18.77 16.57 18.77 16.54 18.65L16.28 17.51C16.09 16.69 15.45 16.05 14.63 15.86L13.49 15.59C13.37 15.56 13.37 15.39 13.49 15.36L14.63 15.1C15.45 14.91 16.09 14.27 16.28 13.45L16.55 12.31C16.58 12.19 16.75 12.19 16.78 12.31L17.04 13.45C17.23 14.27 17.87 14.91 18.69 15.1L19.83 15.37C19.95 15.4 19.95 15.57 19.83 15.6Z" stroke="#fff" stroke-width="1.5" stroke-miterlimit="10" />
+                            <path d="M12.31 18.37L9.51002 19.77C3.75002 22.65 1.40002 20.29 4.28002 14.54L5.15002 12.81C5.37002 12.37 5.37002 11.64 5.15002 11.2L4.28002 9.46001C1.40002 3.71001 3.76002 1.35001 9.51002 4.23001L18.07 8.51001C20.46 9.71001 21.36 11.37 20.78 12.92" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M5.44 12H10.84" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                            <clipPath id="contest-arrow-clip-1">
+                                <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </span>
+            </div>
+        </a>
+    </section>
+
+    <!-- ========== CARTE CONCOURS — Médecine ========== -->
+    <section class="news-1-section" data-news-card data-date="2026-03-20" data-pays="Cameroun" data-domaine="Médecine" data-tarif="gratuit">
+        <a href="concours_details.html" class="contest-card" aria-label="Voir le détail du concours Médecine">
+            <div class="contest-card-media" aria-hidden="true">
+                <img src="assets/images/proxi_new/Futuristic Robot at Home.png" alt="" loading="lazy" decoding="async">
+                <span class="contest-card-domain-badge" aria-hidden="true">Médecine</span>
+            </div>
+            <div class="contest-card-top">
+                <span class="contest-card-badge" aria-label="Pays : Cameroun">Cameroun</span>
+                <h2 class="contest-card-title">
+                    Santé : bourses, stages hospitaliers &amp; projets d’impact
+                </h2>
+            </div>
+
+            <div class="contest-card-mid">
+                <p class="contest-card-byline">
+                    Par <strong>Academia</strong><br>
+                    <span class="contest-card-start">Débute le :</span><br>
+                    <span class="contest-card-start-date">20 mars 2026</span>
+                </p>
+                <div class="contest-card-price">
+                    <div class="contest-card-price-row">
+                        <span class="contest-card-price-free">Gratuit</span>
+                    </div>
+                    <span class="contest-card-price-caption">Participation</span>
+                </div>
+            </div>
+
+            <div class="contest-card-bottom" aria-label="Note et action">
+                <div class="contest-card-rating">
+                    <span class="contest-card-rating-label">Note</span>
+                    <span class="contest-card-rating-value">4,7/5</span>
+                    <span class="contest-card-rating-bar" aria-hidden="true"></span>
+                </div>
+                <span class="contest-card-arrow" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <g clip-path="url(#contest-arrow-clip-2)">
+                            <path d="M19.83 15.6L18.69 15.86C17.87 16.05 17.23 16.69 17.04 17.51L16.77 18.65C16.74 18.77 16.57 18.77 16.54 18.65L16.28 17.51C16.09 16.69 15.45 16.05 14.63 15.86L13.49 15.59C13.37 15.56 13.37 15.39 13.49 15.36L14.63 15.1C15.45 14.91 16.09 14.27 16.28 13.45L16.55 12.31C16.58 12.19 16.75 12.19 16.78 12.31L17.04 13.45C17.23 14.27 17.87 14.91 18.69 15.1L19.83 15.37C19.95 15.4 19.95 15.57 19.83 15.6Z" stroke="#fff" stroke-width="1.5" stroke-miterlimit="10" />
+                            <path d="M12.31 18.37L9.51002 19.77C3.75002 22.65 1.40002 20.29 4.28002 14.54L5.15002 12.81C5.37002 12.37 5.37002 11.64 5.15002 11.2L4.28002 9.46001C1.40002 3.71001 3.76002 1.35001 9.51002 4.23001L18.07 8.51001C20.46 9.71001 21.36 11.37 20.78 12.92" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M5.44 12H10.84" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                            <clipPath id="contest-arrow-clip-2">
+                                <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </span>
+            </div>
+        </a>
+    </section>
+
+    <!-- ========== CARTE CONCOURS — Tech ========== -->
+    <section class="news-1-section" data-news-card data-date="2026-03-22" data-pays="Sénégal" data-domaine="Tech" data-tarif="gratuit">
+        <a href="concours_details.html" class="contest-card" aria-label="Voir le détail du concours Tech">
+            <div class="contest-card-media" aria-hidden="true">
+                <img src="assets/images/proxi_new/Focused Coder at Work.png" alt="" loading="lazy" decoding="async">
+                <span class="contest-card-domain-badge" aria-hidden="true">Tech</span>
+            </div>
+            <div class="contest-card-top">
+                <span class="contest-card-badge" aria-label="Pays : Sénégal">Sénégal</span>
+                <h2 class="contest-card-title">
+                    Numérique : hackathon, IA &amp; bourse développeurs
+                </h2>
+            </div>
+
+            <div class="contest-card-mid">
+                <p class="contest-card-byline">
+                    Par <strong>Academia</strong><br>
+                    <span class="contest-card-start">Débute le :</span><br>
+                    <span class="contest-card-start-date">22 mars 2026</span>
+                </p>
+                <div class="contest-card-price">
+                    <div class="contest-card-price-row">
+                        <span class="contest-card-price-free">Gratuit</span>
+                    </div>
+                    <span class="contest-card-price-caption">Participation</span>
+                </div>
+            </div>
+
+            <div class="contest-card-bottom" aria-label="Note et action">
+                <div class="contest-card-rating">
+                    <span class="contest-card-rating-label">Note</span>
+                    <span class="contest-card-rating-value">4,8/5</span>
+                    <span class="contest-card-rating-bar" aria-hidden="true"></span>
+                </div>
+                <span class="contest-card-arrow" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <g clip-path="url(#contest-arrow-clip-3)">
+                            <path d="M19.83 15.6L18.69 15.86C17.87 16.05 17.23 16.69 17.04 17.51L16.77 18.65C16.74 18.77 16.57 18.77 16.54 18.65L16.28 17.51C16.09 16.69 15.45 16.05 14.63 15.86L13.49 15.59C13.37 15.56 13.37 15.39 13.49 15.36L14.63 15.1C15.45 14.91 16.09 14.27 16.28 13.45L16.55 12.31C16.58 12.19 16.75 12.19 16.78 12.31L17.04 13.45C17.23 14.27 17.87 14.91 18.69 15.1L19.83 15.37C19.95 15.4 19.95 15.57 19.83 15.6Z" stroke="#fff" stroke-width="1.5" stroke-miterlimit="10" />
+                            <path d="M12.31 18.37L9.51002 19.77C3.75002 22.65 1.40002 20.29 4.28002 14.54L5.15002 12.81C5.37002 12.37 5.37002 11.64 5.15002 11.2L4.28002 9.46001C1.40002 3.71001 3.76002 1.35001 9.51002 4.23001L18.07 8.51001C20.46 9.71001 21.36 11.37 20.78 12.92" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M5.44 12H10.84" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                            <clipPath id="contest-arrow-clip-3">
+                                <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </span>
+            </div>
+        </a>
+    </section>
+
+    <!-- ========== CARTE CONCOURS — Entrepreneuriat ========== -->
+    <section class="news-1-section" data-news-card data-date="2026-03-25" data-pays="France" data-domaine="Entrepreneuriat" data-tarif="gratuit">
+        <a href="concours_details.html" class="contest-card" aria-label="Voir le détail du concours Entrepreneuriat">
+            <div class="contest-card-media" aria-hidden="true">
+                <img src="assets/images/proxi_new/Futuristic Robot at Home.png" alt="" loading="lazy" decoding="async">
+                <span class="contest-card-domain-badge" aria-hidden="true">Entrepreneuriat</span>
+            </div>
+            <div class="contest-card-top">
+                <span class="contest-card-badge" aria-label="Pays : France">France</span>
+                <h2 class="contest-card-title">
+                    Startup : pitch deck, mentorat &amp; financement
+                </h2>
+            </div>
+
+            <div class="contest-card-mid">
+                <p class="contest-card-byline">
+                    Par <strong>Academia</strong><br>
+                    <span class="contest-card-start">Débute le :</span><br>
+                    <span class="contest-card-start-date">25 mars 2026</span>
+                </p>
+                <div class="contest-card-price">
+                    <div class="contest-card-price-row">
+                        <span class="contest-card-price-free">Gratuit</span>
+                    </div>
+                    <span class="contest-card-price-caption">Participation</span>
+                </div>
+            </div>
+
+            <div class="contest-card-bottom" aria-label="Note et action">
+                <div class="contest-card-rating">
+                    <span class="contest-card-rating-label">Note</span>
+                    <span class="contest-card-rating-value">4,6/5</span>
+                    <span class="contest-card-rating-bar" aria-hidden="true"></span>
+                </div>
+                <span class="contest-card-arrow" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <g clip-path="url(#contest-arrow-clip-4)">
+                            <path d="M19.83 15.6L18.69 15.86C17.87 16.05 17.23 16.69 17.04 17.51L16.77 18.65C16.74 18.77 16.57 18.77 16.54 18.65L16.28 17.51C16.09 16.69 15.45 16.05 14.63 15.86L13.49 15.59C13.37 15.56 13.37 15.39 13.49 15.36L14.63 15.1C15.45 14.91 16.09 14.27 16.28 13.45L16.55 12.31C16.58 12.19 16.75 12.19 16.78 12.31L17.04 13.45C17.23 14.27 17.87 14.91 18.69 15.1L19.83 15.37C19.95 15.4 19.95 15.57 19.83 15.6Z" stroke="#fff" stroke-width="1.5" stroke-miterlimit="10" />
+                            <path d="M12.31 18.37L9.51002 19.77C3.75002 22.65 1.40002 20.29 4.28002 14.54L5.15002 12.81C5.37002 12.37 5.37002 11.64 5.15002 11.2L4.28002 9.46001C1.40002 3.71001 3.76002 1.35001 9.51002 4.23001L18.07 8.51001C20.46 9.71001 21.36 11.37 20.78 12.92" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M5.44 12H10.84" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                            <clipPath id="contest-arrow-clip-4">
+                                <rect width="24" height="24" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </span>
+            </div>
+        </a>
+    </section>
+    <div class="contest-empty" id="contest-empty" role="status" aria-live="polite" hidden>
+        <p class="contest-empty-title">Aucun concours ne correspond à vos critères.</p>
+        <p class="contest-empty-hint">Essayez une autre période ou ouvrez <strong>Filtrage</strong> pour ajuster le pays, le domaine ou le type de participation.</p>
+        <button type="button" class="contest-empty-reset-btn" id="contest-empty-reset">Réinitialiser les filtres</button>
+    </div>
+    </section>
+
+    <div class="contest-pagination" id="contest-pagination" aria-label="Pagination concours" role="tablist"></div>
+    </main>
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Qui sommes-nous</a></li>
+                        <li><a href="about.html">Partenaires</a></li>
+                        <li><a href="legale_aide.html">Soutien</a></li>
+                        <li><a href="carriere.html">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="legale_aide.html">Retours et <br> remboursements</a></li>
+                        <li><a href="legale_aide.html">Réduction Étudiants</a></li>
+                        <li><a href="contact.html">Academia TEAM</a></li>
+                        <li><a href="legale_aide.html">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="legale_aide.html">Politique de confidentialité</a></li>
+                        <li><a href="legale_aide.html">Conditions <br> générales</a></li>
+                        <li><a href="legale_aide.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+    <!-- ========== MODAL LANGUE / DEVISE ========== -->
+    <div class="locale-modal-overlay" id="locale-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="locale-modal" role="dialog" aria-labelledby="locale-modal-title">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="locale-modal-title">Langue & Devise</h2>
+                    <span class="locale-modal-badge" title="Fonctionnalité à venir" role="status" aria-label="Fonctionnalité à venir"><svg class="locale-badge-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g clip-path="url(#clip0_locale_badge)"><path d="M7.25999 6.94L6.19999 7.17999C5.43999 7.34999 4.84999 7.95 4.66999 8.71L4.41999 9.77C4.39999 9.88 4.22999 9.88 4.20999 9.77L3.96999 8.71C3.79999 7.95 3.19999 7.35999 2.43999 7.17999L1.37999 6.92999C1.26999 6.90999 1.26999 6.73999 1.37999 6.71999L2.43999 6.48C3.19999 6.31 3.78999 5.70999 3.96999 4.94999L4.21999 3.89C4.23999 3.78 4.40999 3.78 4.42999 3.89L4.66999 4.94999C4.83999 5.70999 5.43999 6.3 6.19999 6.48L7.25999 6.73C7.36999 6.75 7.36999 6.92 7.25999 6.94Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/><path d="M7.17001 2.92004C7.49001 2.43004 7.86001 1.97004 8.29001 1.54004L20.73 13.98C20.2696 14.4405 19.7665 14.8401 19.2333 15.1779M14.51 16.55C12.27 16.55 9.99001 15.68 8.29001 13.98C7.56001 13.25 6.99001 12.42 6.57001 11.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.57002 11.61L4.27002 19L11.09 16.07" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 11.74V5.52002" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.76 3.72998H10.48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 5.51007C19.52 5.51007 20.32 4.71007 20.32 3.73007C20.32 2.75007 19.52 1.95007 18.54 1.95007C17.56 1.95007 16.76 2.75007 16.76 3.73007C16.76 4.71007 17.56 5.51007 18.54 5.51007Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.02 22H20.99C21.55 22 22.01 21.54 22.01 20.98V20.01C22.01 19.45 21.55 18.99 20.99 18.99H3.02C2.46 18.99 2 19.45 2 20.01V20.98C2 21.54 2.46 22 3.02 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_locale_badge"><rect width="24" height="24" fill="white"/></clipPath></defs></svg><span class="locale-badge-text">Fonctionnalité à venir</span></span>
+                </div>
+                <button type="button" class="locale-modal-close" id="locale-modal-close" aria-label="Fermer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+            <div class="locale-modal-tabs"><button type="button" class="locale-tab active" data-tab="langue" aria-selected="true">Langue</button><button type="button" class="locale-tab" data-tab="devise" aria-selected="false">Devise</button></div>
+            <div class="locale-modal-body">
+                <div class="locale-tab-panel active" id="locale-panel-langue" role="tabpanel"><p class="locale-panel-label">Choisissez votre langue</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-lang="fr"><span class="locale-option-label">Français (France)</span></button></li><li><button type="button" class="locale-option" data-lang="en"><span class="locale-option-label">English (Royaume-Uni)</span></button></li><li><button type="button" class="locale-option" data-lang="zh"><span class="locale-option-label">中文 (Chine)</span></button></li><li><button type="button" class="locale-option" data-lang="es"><span class="locale-option-label">Español (Espagne)</span></button></li><li><button type="button" class="locale-option" data-lang="hi"><span class="locale-option-label">हिन्दी (Inde)</span></button></li><li><button type="button" class="locale-option" data-lang="wo"><span class="locale-option-label">Wolof (Sénégal)</span></button></li><li><button type="button" class="locale-option" data-lang="ee"><span class="locale-option-label">Ewe (Togo)</span></button></li><li><button type="button" class="locale-option" data-lang="sw"><span class="locale-option-label">Kiswahili (Tanzanie)</span></button></li></ul></div>
+                <div class="locale-tab-panel" id="locale-panel-devise" role="tabpanel" hidden><p class="locale-panel-label">Choisissez votre devise pour les prix</p><ul class="locale-options" role="list"><li><button type="button" class="locale-option selected" data-currency="XOF"><span class="locale-option-label">FCFA (Franc CFA)</span></button></li><li><button type="button" class="locale-option" data-currency="EUR"><span class="locale-option-label">Euro (EUR)</span></button></li><li><button type="button" class="locale-option" data-currency="USD"><span class="locale-option-label">Dollar américain (USD)</span></button></li><li><button type="button" class="locale-option" data-currency="GBP"><span class="locale-option-label">Livre sterling (GBP)</span></button></li><li><button type="button" class="locale-option" data-currency="JPY"><span class="locale-option-label">Yen (JPY)</span></button></li></ul></div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL LANGUE / DEVISE ========== -->
+    <!-- ========== MODAL FILTRAGE (PAYS / DOMAINE / TARIF) ========== -->
+    <div class="locale-modal-overlay news-filter-modal-overlay" id="news-filter-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="news-filter-modal" role="dialog" aria-labelledby="news-filter-modal-title" aria-modal="true">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="news-filter-modal-title">Filtrage</h2>
+                    <p class="news-filter-modal-hint">Filtrez par pays, domaine et participation (gratuit ou payant).</p>
+                </div>
+                <button type="button" class="locale-modal-close" id="news-filter-modal-close" aria-label="Fermer le filtrage">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+            <div class="locale-modal-body news-filter-modal-body">
+                <div class="locale-modal-field">
+                    <label class="locale-panel-label news-filter-field-label" for="news-filter-input-pays">Pays</label>
+                    <input type="text" class="news-filter-text-input" id="news-filter-input-pays" name="filter-pays" autocomplete="country-name" placeholder="Ex. Sénégal, France…">
+                </div>
+                <div class="locale-modal-field">
+                    <label class="locale-panel-label news-filter-field-label" for="news-filter-input-domaine">Domaine</label>
+                    <input type="text" class="news-filter-text-input" id="news-filter-input-domaine" name="filter-domaine" placeholder="Ex. Formation, numérique, santé…">
+                </div>
+                <div class="locale-modal-field">
+                    <label class="locale-panel-label news-filter-field-label" for="news-filter-tarif">Participation</label>
+                    <select class="news-filter-text-input news-filter-select" id="news-filter-tarif" name="filter-tarif" aria-describedby="news-filter-tarif-hint">
+                        <option value="">Tous</option>
+                        <option value="gratuit">Gratuit</option>
+                        <option value="payant">Payant</option>
+                    </select>
+                    <span id="news-filter-tarif-hint" class="news-filter-tarif-hint">Concours sans frais d’inscription ou avec inscription payante.</span>
+                </div>
+                <div class="locale-modal-actions">
+                    <button type="button" class="locale-modal-btn locale-modal-btn--secondary" id="news-filter-modal-reset">Réinitialiser</button>
+                    <button type="button" class="locale-modal-btn locale-modal-btn--primary" id="news-filter-modal-apply">Appliquer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL FILTRAGE ========== -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+    <script src="assets/js/concours.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+

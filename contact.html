@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Formation | Contactez-nous pour vos besoins en formation</title>
+    <meta name="description" content="Contactez Formation pour toute question sur nos formations, nos experts ou nos services. Notre équipe est là pour vous accompagner dans votre parcours d'apprentissage.">
+    <meta name="keywords" content="contact, formation, support, assistance, aide, questions, informations, service client">
+    <meta name="author" content="PROXIMA">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logo/favicon.png">
+    <!-- Open Graph / Facebook, Instagram, LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://formation.proxima.com/contact">
+    <meta property="og:title" content="Contact - Formation | Contactez-nous pour vos besoins en formation">
+    <meta property="og:description" content="Contactez Formation pour toute question sur nos formations, nos experts ou nos services. Notre équipe est là pour vous accompagner dans votre parcours d'apprentissage.">
+    <meta property="og:image" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:secure_url" content="https://formation.proxima.com/assets/images/logo/favicon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo Formation - Plateforme d'apprentissage">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Formation">
+    <!-- Facebook spécifique -->
+    <meta property="fb:app_id" content="">
+    <!-- LinkedIn spécifique -->
+    <meta property="linkedin:owner" content="PROXIMA">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<body>
+    <!-- ========== DÉBUT NAVBAR ========== -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo/academia.png" alt="Logo" class="logo">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li>
+                    <a href="formations.html" class="nav-link-with-badge">
+                        Formations
+                        <span class="nav-notif-badge" aria-label="Plus de 700 formations">+700</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="concours.html" class="nav-link-with-badge nav-link-with-badge-infos">
+                        Concours
+                        <span class="nav-notif-badge" aria-label="3 notifications">3</span>
+                    </a>
+                </li>
+                <li><a href="abonnement.html">Abonnement</a></li>
+                <li>
+                    <a href="carriere.html" class="nav-link-with-badge nav-link-with-badge-career">
+                        Carrière
+                        <span class="nav-notif-badge nav-notif-badge-career" aria-label="Plus de 10 offres">+10 offres</span>
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right-actions">
+                <a href="#" class="language-btn" aria-label="Changer la langue">
+                    <img src="assets/images/index/translate.svg" alt="Langue" class="language-icon" loading="lazy" decoding="async">
+                </a>
+                <a href="creation_compte.html" class="connexion-btn">
+                    <span class="green-circle"></span>
+                    <span class="btn-text">Créer un compte</span>
+                    <span class="arrow-circle-btn">
+                        <img src="assets/images/svg/fleche boutton.svg" alt="Flèche" class="arrow-icon">
+                    </span>
+                </a>
+            </div>
+            <div class="mobile-icons">
+                <a href="#" class="linkedin-icon">
+                    <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="linkedin-img">
+                </a>
+                <button class="menu-toggle" aria-label="Menu">
+                    <img src="assets/images/svg/menu burger.svg" alt="Menu" class="menu-icon">
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- ========== FIN NAVBAR ========== -->
+
+    <!-- ========== DÉBUT SECTION CONTACT ========== -->
+    <section class="contact-section section-animate">
+        <div class="contact-header">
+            <h1 class="contact-title">
+                Entrez en contact<br>
+                <span class="contact-title-badge">avec nous aujourd'hui</span>
+            </h1>
+        </div>
+        <div class="contact-container">
+            <div class="contact-content-wrapper">
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                    <div class="contact-form-row">
+                        <div class="contact-form-group">
+                            <label for="fullname" class="contact-label">Nom complet</label>
+                            <input type="text" id="fullname" name="fullname" class="contact-input" placeholder="Amadou Diallo" required>
+                        </div>
+                        <div class="contact-form-group">
+                            <label for="email" class="contact-label">Adresse e-mail</label>
+                            <input type="email" id="email" name="email" class="contact-input" placeholder="Academia@email.com" required>
+                        </div>
+                    </div>
+                    <div class="contact-form-row">
+                        <div class="contact-form-group">
+                            <label for="phone" class="contact-label">Numéro de téléphone</label>
+                            <input type="tel" id="phone" name="phone" class="contact-input" placeholder="+221775889009" required>
+                        </div>
+                        <div class="contact-form-group">
+                            <label for="subject" class="contact-label">Sujet</label>
+                            <input type="text" id="subject" name="subject" class="contact-input" placeholder="ex. Web design" required>
+                        </div>
+                    </div>
+                    <div class="contact-form-row">
+                        <div class="contact-form-group contact-form-group-full">
+                            <label for="message" class="contact-label">Message</label>
+                            <textarea id="message" name="message" class="contact-textarea" placeholder="Parlez-nous plus de votre projet..." rows="6" required></textarea>
+                        </div>
+                    </div>
+                    <div class="contact-form-row">
+                        <button type="submit" class="contact-submit-btn">Envoyer le message</button>
+                    </div>
+                </form>
+                </div>
+                <div class="contact-info-wrapper">
+                    <h2 class="contact-info-title">Plus d'informations de contact</h2>
+                    <p class="contact-info-description">Trouvez d'autres moyens de nous contacter, notamment par e-mail direct et numéros de téléphone de nos bureaux.</p>
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <span class="contact-icon contact-icon--lottie" id="contact-mail-anim" aria-hidden="true"></span>
+                            </div>
+                            <div class="contact-card-content">
+                                <h3 class="contact-card-title">Envoyez-nous un e-mail</h3>
+                                <p class="contact-card-value">Academia@email.com</p>
+                            </div>
+                            <a href="mailto:Academia@email.com" class="contact-card-link" aria-label="Envoyer un e-mail">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5 15L15 5M15 5H8M15 5V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <span class="contact-icon contact-icon--lottie" id="contact-telephone-anim" aria-hidden="true"></span>
+                            </div>
+                            <div class="contact-card-content">
+                                <h3 class="contact-card-title">Appelez-nous</h3>
+                                <p class="contact-card-value">+221775889009</p>
+                            </div>
+                            <a href="tel:+221775889009" class="contact-card-link" aria-label="Appeler">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5 15L15 5M15 5H8M15 5V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-social-wrapper">
+                        <h2 class="contact-social-title">Suivez-nous sur les réseaux sociaux</h2>
+                        <p class="contact-social-description">Connectez-vous avec nous sur vos plateformes préférées pour voir nos derniers travaux, mises à jour de l'entreprise et insights.</p>
+                        <div class="contact-social-icons">
+                            <a href="#" class="contact-social-icon-link" aria-label="LinkedIn">
+                                <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="contact-social-icon-img" loading="lazy" decoding="async">
+                            </a>
+                            <a href="#" class="contact-social-icon-link" aria-label="Facebook">
+                                <img src="assets/images/svg/facebook.svg" alt="Facebook" class="contact-social-icon-img" loading="lazy" decoding="async">
+                            </a>
+                            <a href="#" class="contact-social-icon-link" aria-label="Instagram">
+                                <img src="assets/images/svg/instagram.svg" alt="Instagram" class="contact-social-icon-img" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-map-wrapper">
+                <div class="contact-map-container">
+                    <img src="assets/images/contact/maps carte.svg" alt="Carte" class="contact-map" loading="lazy" decoding="async">
+                    <div class="contact-map-markers">
+                        <div class="contact-marker-wrapper contact-marker-wrapper-1">
+                            <img src="assets/images/contact/adresse 1.svg" alt="Adresse Togo" class="contact-marker contact-marker-1" loading="lazy" decoding="async">
+                            <div class="contact-marker-card">
+                                <div class="contact-marker-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="10" fill="#3B82F6"/>
+                                        <path d="M12 6V18M6 12H18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-marker-content">
+                                    <div class="contact-marker-section">
+                                        <p class="contact-marker-label">Emplacement</p>
+                                        <p class="contact-marker-value">Lomé, Togo</p>
+                                    </div>
+                                    <div class="contact-marker-section">
+                                        <p class="contact-marker-label">Adresse e-mail</p>
+                                        <p class="contact-marker-value">togo@Academia.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-marker-wrapper contact-marker-wrapper-2">
+                            <img src="assets/images/contact/adresse 2.svg" alt="Adresse Sénégal" class="contact-marker contact-marker-2" loading="lazy" decoding="async">
+                            <div class="contact-marker-card">
+                                <div class="contact-marker-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="10" fill="#3B82F6"/>
+                                        <path d="M12 6V18M6 12H18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <div class="contact-marker-content">
+                                    <div class="contact-marker-section">
+                                        <p class="contact-marker-label">Emplacement</p>
+                                        <p class="contact-marker-value">Dakar, Sénégal</p>
+                                    </div>
+                                    <div class="contact-marker-section">
+                                        <p class="contact-marker-label">Adresse e-mail</p>
+                                        <p class="contact-marker-value">senegal@Academia.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN SECTION CONTACT ========== -->
+
+    <!-- ========== DÉBUT SECTION FAQ ========== -->
+    <section class="faq-section section-animate">
+        <div class="faq-header">
+            <div class="faq-title-badge"> les Questions </div>
+            <h1 class="faq-title">fréquemment posées</h1>
+            <p class="faq-description">Trouvez des réponses aux questions courantes concernant nos formations et nos services.</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-item-header">
+                        <div class="faq-number">01</div>
+                        <div class="faq-question">Comment fonctionnent les formations ?</div>
+                        <div class="faq-arrow">
+                            <svg width="20" height="20"><use href="#faq-arrow-icon"></use></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Notre plateforme vous aide à trouver les meilleurs centres de formation adaptés à vos besoins. Vous pouvez rechercher des formations par domaine, localisation ou niveau, et contacter directement les centres pour plus d'informations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-item-header">
+                        <div class="faq-number">02</div>
+                        <div class="faq-question">Les formations sont-elles vraiment illimitées ?</div>
+                        <div class="faq-arrow">
+                            <svg width="20" height="20"><use href="#faq-arrow-icon"></use></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, avec notre plateforme, vous avez accès à un catalogue illimité de centres de formation. Vous pouvez explorer autant de formations que vous le souhaitez et trouver celle qui correspond parfaitement à vos objectifs professionnels.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-item-header">
+                        <div class="faq-number">03</div>
+                        <div class="faq-question">Comment trouver un expert pour m'accompagner ?</div>
+                        <div class="faq-arrow">
+                            <svg width="20" height="20"><use href="#faq-arrow-icon"></use></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Notre section Experts vous permet de rechercher et de contacter des professionnels qualifiés dans différents domaines. Vous pouvez filtrer par compétences, localisation et disponibilité pour trouver l'expert idéal pour vous accompagner dans votre parcours.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-item-header">
+                        <div class="faq-number">04</div>
+                        <div class="faq-question">Les formations sont-elles certifiées ?</div>
+                        <div class="faq-arrow">
+                            <svg width="20" height="20"><use href="#faq-arrow-icon"></use></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Les centres de formation que nous référençons proposent des formations certifiées. Chaque centre indique clairement les certifications et accréditations de ses programmes. Vous pouvez consulter ces informations directement sur les pages des centres.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-item-header">
+                        <div class="faq-number">05</div>
+                        <div class="faq-question">Comment fonctionne l'abonnement ?</div>
+                        <div class="faq-arrow">
+                            <svg width="20" height="20"><use href="#faq-arrow-icon"></use></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Notre abonnement vous donne accès à des fonctionnalités premium comme la recherche avancée, le contact direct avec les centres de formation, l'accès à notre réseau d'experts, et bien plus encore. Consultez notre page Abonnement pour découvrir tous les avantages.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-item-header">
+                        <div class="faq-number">06</div>
+                        <div class="faq-question">Comment puis-je contacter un centre de formation ?</div>
+                        <div class="faq-arrow">
+                            <svg width="20" height="20"><use href="#faq-arrow-icon"></use></svg>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Une fois que vous avez trouvé un centre de formation qui vous intéresse, vous pouvez le contacter directement via notre plateforme. Chaque centre dispose de ses coordonnées (email, téléphone) et vous pouvez également utiliser notre formulaire de contact pour envoyer une demande d'information.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== FIN SECTION FAQ ========== -->
+
+    <!-- ========== DÉBUT FOOTER ========== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-brand">
+                    <img src="assets/images/logo/academia 2 footer.png" alt="Logo" class="footer-logo">
+                    <span class="brand-tm">™</span>
+                </div>
+                <p class="footer-description">Formation est une plateforme d'apprentissage qui vous aide à développer vos compétences avec des formations de qualité et à trouver des experts qui vous accompagnent.</p>
+                <div class="newsletter">
+                    <form class="newsletter-form">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" placeholder="Votre e-mail" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/linkdin.svg" alt="LinkedIn" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/facebook.svg" alt="Facebook" class="social-img">
+                    </a>
+                    <a href="#" class="social-icon">
+                        <img src="assets/images/svg/instagram.svg" alt="Instagram" class="social-img">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-center-wrapper">
+                <div class="footer-center">
+                    <h3 class="footer-title">Liens</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="abonnement.html">Abonnement</a></li>
+                        <li><a href="carriere.html">Carrière</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Qui sommes-nous</a></li>
+                        <li><a href="about.html">Partenaires</a></li>
+                        <li><a href="legale_aide.html">Soutien</a></li>
+                        <li><a href="carriere.html">Carrières</a></li>
+                        <li><a href="concours.html">Concours</a></li>
+                        <li><a href="concours.html">Academia news</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">ASSISTANCE</h3>
+                    <ul class="footer-links">
+                        <li><a href="legale_aide.html">Retours et <br> remboursements</a></li>
+                        <li><a href="legale_aide.html">Réduction Étudiants</a></li>
+                        <li><a href="contact.html">Academia TEAM</a></li>
+                        <li><a href="legale_aide.html">Résolution des litiges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-title">Juridique</h3>
+                    <ul class="footer-links">
+                        <li><a href="legale_aide.html">Politique de confidentialité</a></li>
+                        <li><a href="legale_aide.html">Conditions <br> générales</a></li>
+                        <li><a href="legale_aide.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>@2026 FORMATION. TOUS DROITS RÉSERVÉS.</p>
+                <p>PRODUIT PAR : PROXIMA</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== FIN FOOTER ========== -->
+    <!-- ========== MODAL LANGUE / DEVISE ========== -->
+    <div class="locale-modal-overlay" id="locale-modal-overlay" aria-hidden="true">
+        <div class="locale-modal" id="locale-modal" role="dialog" aria-labelledby="locale-modal-title">
+            <div class="locale-modal-header">
+                <div class="locale-modal-title-row">
+                    <h2 class="locale-modal-title" id="locale-modal-title">Langue & Devise</h2>
+                    <span class="locale-modal-badge" title="Fonctionnalité à venir" role="status" aria-label="Fonctionnalité à venir">
+                        <svg class="locale-badge-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <g clip-path="url(#clip0_locale_badge)"><path d="M7.25999 6.94L6.19999 7.17999C5.43999 7.34999 4.84999 7.95 4.66999 8.71L4.41999 9.77C4.39999 9.88 4.22999 9.88 4.20999 9.77L3.96999 8.71C3.79999 7.95 3.19999 7.35999 2.43999 7.17999L1.37999 6.92999C1.26999 6.90999 1.26999 6.73999 1.37999 6.71999L2.43999 6.48C3.19999 6.31 3.78999 5.70999 3.96999 4.94999L4.21999 3.89C4.23999 3.78 4.40999 3.78 4.42999 3.89L4.66999 4.94999C4.83999 5.70999 5.43999 6.3 6.19999 6.48L7.25999 6.73C7.36999 6.75 7.36999 6.92 7.25999 6.94Z" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/><path d="M7.17001 2.92004C7.49001 2.43004 7.86001 1.97004 8.29001 1.54004L20.73 13.98C20.2696 14.4405 19.7665 14.8401 19.2333 15.1779M14.51 16.55C12.27 16.55 9.99001 15.68 8.29001 13.98C7.56001 13.25 6.99001 12.42 6.57001 11.54" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.57002 11.61L4.27002 19L11.09 16.07" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 11.74V5.52002" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.76 3.72998H10.48" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.54 5.51007C19.52 5.51007 20.32 4.71007 20.32 3.73007C20.32 2.75007 19.52 1.95007 18.54 1.95007C17.56 1.95007 16.76 2.75007 16.76 3.73007C16.76 4.71007 17.56 5.51007 18.54 5.51007Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.02 22H20.99C21.55 22 22.01 21.54 22.01 20.98V20.01C22.01 19.45 21.55 18.99 20.99 18.99H3.02C2.46 18.99 2 19.45 2 20.01V20.98C2 21.54 2.46 22 3.02 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+                            <defs><clipPath id="clip0_locale_badge"><rect width="24" height="24" fill="white"/></clipPath></defs>
+                        </svg>
+                        <span class="locale-badge-text">Fonctionnalité à venir</span>
+                    </span>
+                </div>
+                <button type="button" class="locale-modal-close" id="locale-modal-close" aria-label="Fermer">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M6 6 C 12 8 12 16 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 6 C 12 8 12 16 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+            <div class="locale-modal-tabs">
+                <button type="button" class="locale-tab active" data-tab="langue" aria-selected="true">Langue</button>
+                <button type="button" class="locale-tab" data-tab="devise" aria-selected="false">Devise</button>
+            </div>
+            <div class="locale-modal-body">
+                <div class="locale-tab-panel active" id="locale-panel-langue" role="tabpanel">
+                    <p class="locale-panel-label">Choisissez votre langue</p>
+                    <ul class="locale-options" role="list">
+                        <li><button type="button" class="locale-option selected" data-lang="fr"><span class="locale-option-label">Français (France)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="en"><span class="locale-option-label">English (Royaume-Uni)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="zh"><span class="locale-option-label">中文 (Chine)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="es"><span class="locale-option-label">Español (Espagne)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="hi"><span class="locale-option-label">हिन्दी (Inde)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="wo"><span class="locale-option-label">Wolof (Sénégal)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="ee"><span class="locale-option-label">Ewe (Togo)</span></button></li>
+                        <li><button type="button" class="locale-option" data-lang="sw"><span class="locale-option-label">Kiswahili (Tanzanie)</span></button></li>
+                    </ul>
+                </div>
+                <div class="locale-tab-panel" id="locale-panel-devise" role="tabpanel" hidden>
+                    <p class="locale-panel-label">Choisissez votre devise pour les prix</p>
+                    <ul class="locale-options" role="list">
+                        <li><button type="button" class="locale-option selected" data-currency="XOF"><span class="locale-option-label">FCFA (Franc CFA)</span></button></li>
+                        <li><button type="button" class="locale-option" data-currency="EUR"><span class="locale-option-label">Euro (EUR)</span></button></li>
+                        <li><button type="button" class="locale-option" data-currency="USD"><span class="locale-option-label">Dollar américain (USD)</span></button></li>
+                        <li><button type="button" class="locale-option" data-currency="GBP"><span class="locale-option-label">Livre sterling (GBP)</span></button></li>
+                        <li><button type="button" class="locale-option" data-currency="JPY"><span class="locale-option-label">Yen (JPY)</span></button></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ========== FIN MODAL LANGUE / DEVISE ========== -->
+    <svg style="display:none">
+        <symbol id="faq-arrow-icon" viewBox="0 0 20 20">
+            <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" defer></script>
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/sw-register.js"></script>
+</body>
+</html>
+
